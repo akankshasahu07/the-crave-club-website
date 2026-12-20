@@ -207,7 +207,7 @@ export const BlogPage: React.FC<BlogPageProps> = ({
             </a>
             <button
               type="button"
-              onClick={() => navClick('home', 'contact')}
+              onClick={() => navClick('contact')}
               className="text-[15px] font-bold tracking-[0.2px] text-ink-muted hover:text-brand-navy transition-colors pb-1 whitespace-nowrap shrink-0 cursor-pointer"
             >
               Contact Us
@@ -293,7 +293,7 @@ export const BlogPage: React.FC<BlogPageProps> = ({
             </a>
             <button
               type="button"
-              onClick={() => navClick('home', 'contact')}
+              onClick={() => navClick('contact')}
               className="text-left text-[15px] font-bold text-ink-muted py-1.5 cursor-pointer"
             >
               Contact Us
@@ -647,7 +647,7 @@ export const BlogPage: React.FC<BlogPageProps> = ({
               </a>
               <button
                 type="button"
-                onClick={() => navClick('home', 'contact')}
+                onClick={() => navClick('contact')}
                 className="text-left text-brand-cream hover:text-brand-gold cursor-pointer"
               >
                 Contact Us

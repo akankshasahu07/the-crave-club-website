@@ -1,4 +1,4 @@
-export type PageRoute = 'home' | 'menu' | 'offers' | 'about' | 'blog';
+export type PageRoute = 'home' | 'menu' | 'offers' | 'about' | 'blog' | 'contact';
 
 export type MenuChapterCategory =
   | 'Burgers'

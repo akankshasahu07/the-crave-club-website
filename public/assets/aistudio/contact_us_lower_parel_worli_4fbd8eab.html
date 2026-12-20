@@ -1,0 +1,581 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us — Lower Parel &amp; Worli — The Crave Club</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'brand-navy': '#0D2240',
+        'brand-gold': '#F9B21A',
+        'brand-red': '#E32619',
+        'brand-cream': '#FDF6EC',
+        'brand-espresso': '#3D2314',
+        'light-primary': '#0D2240',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#D6E3FF',
+        'light-on-primary-container': '#051B39',
+        'light-secondary': '#7E5700',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FEB720',
+        'light-on-secondary-container': '#281900',
+        'light-tertiary': '#C00001',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#FFDAD4',
+        'light-on-tertiary-container': '#410000',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FDF6EC',
+        'light-on-background': '#261910',
+        'light-surface': '#FDF6EC',
+        'light-surface-dim': '#EED5C7',
+        'light-surface-bright': '#FFF8F5',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#FFF1EA',
+        'light-surface-container': '#FFEADE',
+        'light-surface-container-high': '#FDE3D4',
+        'light-surface-container-highest': '#F7DECF',
+        'light-on-surface': '#261910',
+        'light-surface-variant': '#E1E2EB',
+        'light-on-surface-variant': '#44474E',
+        'light-outline': '#75777E',
+        'light-outline-variant': '#C4C6CE',
+        'light-inverse-surface': '#0D2240',
+        'light-inverse-on-surface': '#FDF6EC',
+        'light-inverse-primary': '#B4C7ED',
+        'light-shadow': '#000000',
+        'light-scrim': '#000000',
+        'dark-primary': '#B4C7ED',
+        'dark-on-primary': '#0D2240',
+        'dark-primary-container': '#1D314F',
+        'dark-on-primary-container': '#D6E3FF',
+        'dark-secondary': '#FFC253',
+        'dark-on-secondary': '#422C00',
+        'dark-secondary-container': '#E8A400',
+        'dark-on-secondary-container': '#281900',
+        'dark-tertiary': '#FFB4A8',
+        'dark-on-tertiary': '#690000',
+        'dark-tertiary-container': '#930001',
+        'dark-on-tertiary-container': '#FFDAD4',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#1D1108',
+        'dark-on-background': '#F7DECF',
+        'dark-surface': '#1D1108',
+        'dark-surface-dim': '#1D1108',
+        'dark-surface-bright': '#45362C',
+        'dark-surface-container-lowest': '#170C05',
+        'dark-surface-container-low': '#261910',
+        'dark-surface-container': '#2A1D14',
+        'dark-surface-container-high': '#35271D',
+        'dark-surface-container-highest': '#413228',
+        'dark-on-surface': '#F7DECF',
+        'dark-surface-variant': '#44474E',
+        'dark-on-surface-variant': '#C4C6CE',
+        'dark-outline': '#8E9098',
+        'dark-outline-variant': '#44474E',
+        'dark-inverse-surface': '#F7DECF',
+        'dark-inverse-on-surface': '#3C2D23',
+        'dark-inverse-primary': '#4C5F80',
+        'dark-shadow': '#000000',
+        'dark-scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '12px',
+        'md': '14px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Fredoka"', 'sans-serif'],
+        'headline': ['"Fredoka"', 'sans-serif'],
+        'title': ['"Cabin"', 'sans-serif'],
+        'body': ['"Cabin"', 'sans-serif'],
+        'label': ['"Cabin"', 'sans-serif'],
+        'mono': ['"Fragment Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '62px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'display-md': ['44px', { lineHeight: '50px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '30px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'headline-sm': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0.1px', fontWeight: '700' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['16px', { lineHeight: '24px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'body-sm': ['14px', { lineHeight: '20px', letterSpacing: '0.15px', fontWeight: '400' }],
+        'label-lg': ['15px', { lineHeight: '20px', letterSpacing: '0.2px', fontWeight: '700' }],
+        'label-md': ['13px', { lineHeight: '18px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '240ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <script>
+    if (globalThis.tailwind && globalThis.tailwind.config && globalThis.tailwind.config.theme && globalThis.tailwind.config.theme.extend) {
+      globalThis.tailwind.config.theme.extend.fontFamily = {
+        display: ['"Fraunces"', 'serif'],
+        headline: ['"Fraunces"', 'serif'],
+        title: ['"Plus Jakarta Sans"', 'sans-serif'],
+        body: ['"Plus Jakarta Sans"', 'sans-serif'],
+        label: ['"Plus Jakarta Sans"', 'sans-serif'],
+        mono: ['"Fragment Mono"', 'monospace'],
+      };
+    }
+  </script>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cabin:wght@400;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Fragment+Mono&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <div class="bg-brand-navy text-brand-cream py-2 px-gutter-lg text-center">
+      <p class="font-body text-body-sm flex items-center justify-center gap-gutter-sm flex-wrap">
+        <span data-component-id="badge-dot" data-component-type="badge" data-component-variant="dot" role="status" aria-label="Kitchen Open" class="inline-block w-2.5 h-2.5 rounded-full bg-brand-gold"></span>
+        <span data-design-text-token="body-sm">Kitchen Open Daily 11:00 AM – 11:30 PM • Direct Email &amp; Catering Enquiries Welcome</span>
+      </p>
+    </div>
+
+    <header class="sticky top-0 z-30 bg-light-surface border-b border-light-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-lg lg:px-gutter-xl py-3 flex items-center justify-between gap-gutter-md">
+        <a href="../home-editorial/HomeEditorial.html" class="flex items-center gap-gutter-sm shrink-0 focus-visible:outline focus-visible:outline-2 focus-visible:outline-brand-navy rounded">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrBlBgWs76UfVQGkPojku5Dc-MMzH9kb0gLMdtqhyfXvBsk0D0iMO1yRU67evEVu4VsboQFxM2Jh5FDYz_QDiODQDukLNv0wS73x4fabbcjDGi6iK6gZD38srFaC-Bs8LOlL-aikuGb54OOKw1G894PTowd5yCBIlwAhvCUPcg7E-4pKgy5W4uBVGRTvJJyqlVQpnxfe5A8Ehd1chVgZZp6riF2UX3EgDYZEbeH3YspJbcGxbWXpvwYl7Vs" alt="The Crave Club Logo" class="h-12 w-auto object-contain">
+          <div class="hidden sm:flex flex-col">
+            <span data-design-text-token="title-lg" class="font-headline text-title-lg text-brand-navy leading-none">The Crave Club</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Cloud Kitchen</span>
+          </div>
+        </a>
+
+        <nav aria-label="Main navigation" class="hidden lg:flex items-center gap-gutter-lg">
+          <a href="../home-editorial/HomeEditorial.html" class="font-label text-label-lg text-light-on-surface-variant hover:text-brand-navy transition-colors duration-state-change pb-1"><span data-design-text-token="label-lg">Home</span></a>
+          <a href="../menu/Menu.html" class="font-label text-label-lg text-light-on-surface-variant hover:text-brand-navy transition-colors duration-state-change pb-1"><span data-design-text-token="label-lg">Menu</span></a>
+          <a href="../offers/OffersAndCombos.html" class="font-label text-label-lg text-light-on-surface-variant hover:text-brand-navy transition-colors duration-state-change pb-1"><span data-design-text-token="label-lg">Offers &amp; Combos</span></a>
+          <a href="../about/AboutUs.html" class="font-label text-label-lg text-light-on-surface-variant hover:text-brand-navy transition-colors duration-state-change pb-1"><span data-design-text-token="label-lg">About Us</span></a>
+          <a href="../blog/Blog.html" class="font-label text-label-lg text-light-on-surface-variant hover:text-brand-navy transition-colors duration-state-change pb-1"><span data-design-text-token="label-lg">Blog</span></a>
+          <a href="#top" aria-current="page" class="font-label text-label-lg text-brand-navy border-b-2 border-brand-gold pb-1"><span data-design-text-token="label-lg">Contact Us</span></a>
+        </nav>
+
+        <div class="flex items-center gap-gutter-sm">
+          <a href="#enquiry-form" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-md sm:px-gutter-lg py-2.5 rounded-full bg-brand-gold text-brand-navy font-label shadow-sm hover:bg-light-secondary-container transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">mail</span>
+            <span data-design-text-token="label-lg" class="text-label-lg font-label">Order Enquiry</span>
+            <span data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" role="status" class="inline-flex items-center justify-center min-w-6 h-6 px-2 rounded-full bg-brand-red text-light-on-tertiary font-label">
+              <span data-design-text-token="label-sm" class="text-label-sm font-label tabular-nums">2</span>
+            </span>
+          </a>
+          <button id="mobile-menu-btn" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Toggle navigation menu" aria-expanded="false" class="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded-full bg-light-surface-container-low text-brand-navy border border-light-outline-variant">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">menu</span>
+          </button>
+        </div>
+      </div>
+
+      <nav id="mobile-nav" hidden="" aria-label="Mobile navigation" class="lg:hidden border-t border-light-outline-variant bg-light-surface-container-lowest px-gutter-lg py-gutter-md flex flex-col gap-gutter-sm">
+        <a href="../home-editorial/HomeEditorial.html" class="font-label text-label-lg text-light-on-surface-variant py-1.5"><span data-design-text-token="label-lg">Home</span></a>
+        <a href="../menu/Menu.html" class="font-label text-label-lg text-light-on-surface-variant py-1.5"><span data-design-text-token="label-lg">Menu</span></a>
+        <a href="../offers/OffersAndCombos.html" class="font-label text-label-lg text-light-on-surface-variant py-1.5"><span data-design-text-token="label-lg">Offers &amp; Combos</span></a>
+        <a href="../about/AboutUs.html" class="font-label text-label-lg text-light-on-surface-variant py-1.5"><span data-design-text-token="label-lg">About Us</span></a>
+        <a href="../blog/Blog.html" class="font-label text-label-lg text-light-on-surface-variant py-1.5"><span data-design-text-token="label-lg">Blog</span></a>
+        <a href="#top" class="font-label text-label-lg text-brand-navy py-1.5"><span data-design-text-token="label-lg">Contact Us</span></a>
+      </nav>
+    </header>
+
+    <main id="top" class="flex-1">
+
+      <!-- 1. Dark Navy Hero & Prominent Order Hotline -->
+      <section class="max-w-7xl mx-auto px-gutter-lg lg:px-gutter-xl pt-gutter-xl pb-section">
+        <div class="rounded-xl bg-brand-navy text-brand-cream p-gutter-xl lg:p-12 grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+          <div class="lg:col-span-7 flex flex-col gap-gutter-md">
+            <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="self-start inline-flex items-center gap-gutter-xs px-3.5 py-1 rounded-full bg-brand-red text-light-on-tertiary font-label">
+              <span class="inline-block w-2 h-2 rounded-full bg-brand-gold"></span>
+              <span data-design-text-token="label-sm" class="text-label-sm font-label">Direct Kitchen Desk • Live Service</span>
+            </span>
+            <h1 class="font-headline text-display-md-mobile lg:text-display-md text-brand-cream text-balance">
+              <span data-design-text-token="display-md">Craving Something Now? Talk to the Kitchen.</span>
+            </h1>
+            <p class="font-body text-body-lg text-brand-cream opacity-90 max-w-xl">
+              <span data-design-text-token="body-lg">Call our order hotline for instant dispatch updates, custom party trays, or allergen checks—our kitchen lead picks up directly.</span>
+            </p>
+          </div>
+
+          <div class="lg:col-span-5 rounded-xl bg-dark-primary-container border border-dark-outline-variant p-gutter-xl flex flex-col gap-gutter-md">
+            <div class="flex items-center justify-between gap-gutter-sm">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-brand-gold uppercase">24/7 Order &amp; Dispatch Hotline</span>
+              <span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-brand-navy text-brand-gold font-mono text-mono-md">
+                <span class="w-2 h-2 rounded-full bg-brand-gold"></span> Live
+              </span>
+            </div>
+            <a href="tel:+919833061890" class="font-headline text-headline-lg-mobile lg:text-headline-lg text-brand-cream hover:text-brand-gold transition-colors duration-state-change tabular-nums">9658374XXX</a>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-brand-cream opacity-80">Direct line to our Lower Parel pass for urgent orders, rider coordination, and bulk quotes.</p>
+            <div class="flex flex-wrap items-center gap-gutter-sm pt-1">
+              <a href="tel:+919833061890" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-lg py-3 rounded-full bg-brand-gold text-brand-navy font-label hover:bg-light-secondary-container transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">call</span>
+                <span data-design-text-token="label-md" class="text-label-md font-label">Call Hotline</span>
+              </a>
+              <a href="#enquiry-form" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-lg py-3 rounded-full border border-brand-cream/40 text-brand-cream font-label hover:bg-brand-cream/10 transition-colors duration-state-change">
+                <span data-design-text-token="label-md" class="text-label-md font-label">Send Inquiry</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 2. Operating Hours, Location Details & Customer Inquiry Form -->
+      <section class="max-w-7xl mx-auto px-gutter-lg lg:px-gutter-xl pb-section grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+
+        <!-- Left Column: Hours & Location Details -->
+        <div class="lg:col-span-5 flex flex-col gap-gutter-lg">
+          <div class="rounded-xl bg-light-surface-container-lowest border border-light-outline-variant p-gutter-xl shadow-sm flex flex-col gap-gutter-md">
+            <div class="flex items-center gap-gutter-sm border-b border-light-outline-variant pb-gutter-sm">
+              <span class="material-symbols-outlined text-title-lg text-brand-navy" aria-hidden="true">schedule</span>
+              <h2 class="font-headline text-headline-md text-brand-navy"><span data-design-text-token="headline-md">Operating Hours</span></h2>
+            </div>
+            <div class="flex flex-col gap-gutter-sm">
+              <div class="flex items-center justify-between gap-gutter-sm py-1.5 border-b border-light-outline-variant/50">
+                <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">Monday – Thursday</span>
+                <span data-design-text-token="mono-md" class="font-mono text-mono-md text-brand-navy tabular-nums">11:00 AM – 11:30 PM</span>
+              </div>
+              <div class="flex items-center justify-between gap-gutter-sm py-1.5 border-b border-light-outline-variant/50">
+                <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">Friday – Sunday</span>
+                <span data-design-text-token="mono-md" class="font-mono text-mono-md text-brand-navy tabular-nums">11:00 AM – 01:00 AM</span>
+              </div>
+              <div class="flex items-center justify-between gap-gutter-sm py-1.5">
+                <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Last Kitchen Ticket</span>
+                <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-tertiary tabular-nums">15 mins before close</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="rounded-xl bg-light-surface-container border border-light-outline-variant p-gutter-xl flex flex-col gap-gutter-md">
+            <div class="flex items-center gap-gutter-sm border-b border-light-outline-variant pb-gutter-sm">
+              <span class="material-symbols-outlined text-title-lg text-brand-navy" aria-hidden="true">storefront</span>
+              <h2 class="font-headline text-headline-md text-brand-navy"><span data-design-text-token="headline-md">Kitchen &amp; Pickup Hub</span></h2>
+            </div>
+            <div class="flex flex-col gap-gutter-md">
+              <div class="flex items-start gap-gutter-sm">
+                <span class="material-symbols-outlined text-title-md text-brand-navy pt-0.5" aria-hidden="true">location_on</span>
+                <div>
+                  <p class="font-label text-label-md text-brand-navy">The Crave Club — Lower Parel Kitchen</p>
+                  <p class="font-body text-body-sm text-light-on-surface-variant">Bay 22, Kamala Mills Compound, Senapati Bapat Marg, Lower Parel, Mumbai, Maharashtra 400013</p>
+                </div>
+              </div>
+              <div class="flex items-start gap-gutter-sm">
+                <span class="material-symbols-outlined text-title-md text-brand-navy pt-0.5" aria-hidden="true">mail</span>
+                <div>
+                  <p class="font-label text-label-md text-brand-navy">Order &amp; Catering Desk</p>
+                  <a href="mailto:craveclub.lowerparel@gmail.com" class="font-body text-body-sm text-brand-navy hover:underline">craveclub.lowerparel@gmail.com</a>
+                </div>
+              </div>
+              <div class="flex items-start gap-gutter-sm">
+                <span class="material-symbols-outlined text-title-md text-brand-navy pt-0.5" aria-hidden="true">takeout_dining</span>
+                <div>
+                  <p class="font-label text-label-md text-brand-navy">Curbside Takeaway</p>
+                  <p class="font-body text-body-sm text-light-on-surface-variant">10-minute express pickup bay available at Gate 2.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Column: Customer Inquiry Form -->
+        <div class="lg:col-span-7 rounded-xl bg-light-surface-container-lowest border border-light-outline-variant p-gutter-xl shadow-sm">
+          <form id="enquiry-form" class="flex flex-col gap-gutter-lg">
+            <div class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-tertiary uppercase">Fast Response • Under 15 Mins</span>
+              <h2 class="font-headline text-headline-md text-brand-navy"><span data-design-text-token="headline-md">Send a Customer Inquiry</span></h2>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+              <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-gutter-xs">
+                <span data-design-text-token="label-md" class="font-label text-label-md text-brand-navy">Your Name</span>
+                <input type="text" required="" placeholder="Alex Rivera" class="w-full rounded border border-light-outline-variant bg-light-surface-container-lowest px-gutter-md py-2.5 text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:border-brand-navy focus:ring-2 focus:ring-brand-gold">
+              </label>
+
+              <label data-component-id="input-field-icon" data-component-type="input-field" data-component-variant="with-icon" class="flex flex-col gap-gutter-xs">
+                <span data-design-text-token="label-md" class="font-label text-label-md text-brand-navy">Phone / WhatsApp</span>
+                <div class="relative flex items-center">
+                  <span aria-hidden="true" class="material-symbols-outlined text-title-md text-light-on-surface-variant absolute left-3 pointer-events-none">call</span>
+                  <input type="tel" required="" placeholder="+91 98330 00000" inputmode="tel" class="w-full rounded border border-light-outline-variant bg-light-surface-container-lowest pl-10 pr-gutter-md py-2.5 text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:border-brand-navy focus:ring-2 focus:ring-brand-gold">
+                </div>
+              </label>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+              <label data-component-id="input-field-icon" data-component-type="input-field" data-component-variant="with-icon" class="flex flex-col gap-gutter-xs">
+                <span data-design-text-token="label-md" class="font-label text-label-md text-brand-navy">Email Address</span>
+                <div class="relative flex items-center">
+                  <span aria-hidden="true" class="material-symbols-outlined text-title-md text-light-on-surface-variant absolute left-3 pointer-events-none">mail</span>
+                  <input type="email" required="" placeholder="rohan.sobo@gmail.com" inputmode="email" class="w-full rounded border border-light-outline-variant bg-light-surface-container-lowest pl-10 pr-gutter-md py-2.5 text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:border-brand-navy focus:ring-2 focus:ring-brand-gold">
+                </div>
+              </label>
+
+              <label class="flex flex-col gap-gutter-xs">
+                <span data-design-text-token="label-md" class="font-label text-label-md text-brand-navy">Inquiry Topic</span>
+                <select class="w-full rounded border border-light-outline-variant bg-light-surface-container-lowest px-gutter-md py-2.5 text-body-md text-light-on-surface focus:border-brand-navy focus:ring-2 focus:ring-brand-gold">
+                  <option>Live Order Support</option>
+                  <option>Combo Deal Booking</option>
+                  <option>Office / Party Catering</option>
+                  <option>Dietary or Allergen Question</option>
+                </select>
+              </label>
+            </div>
+
+            <label class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-brand-navy">Dishes, Delivery Area &amp; Notes</span>
+              <textarea rows="4" required="" placeholder="Share your order ID, combo selection, neighborhood, or dietary notes..." class="w-full rounded border border-light-outline-variant bg-light-surface-container-lowest px-gutter-md py-2.5 text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:border-brand-navy focus:ring-2 focus:ring-brand-gold"></textarea>
+            </label>
+
+            <div class="flex flex-wrap items-center justify-between gap-gutter-md">
+              <button type="submit" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-3 rounded-full bg-brand-gold text-brand-navy font-label shadow-sm hover:bg-light-secondary-container transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">send</span>
+                <span data-design-text-token="label-lg" class="text-label-lg font-label">Submit Inquiry</span>
+              </button>
+              <p id="enquiry-confirmation" hidden="" class="font-label text-label-md text-brand-navy"><span data-design-text-token="label-md">Inquiry received! Our kitchen desk will reply within 15 minutes.</span></p>
+            </div>
+          </form>
+        </div>
+      </section>
+
+      <!-- 3. Interactive Delivery Zone & Kitchen Map Placeholder -->
+      <section class="max-w-7xl mx-auto px-gutter-lg lg:px-gutter-xl pb-section">
+        <div class="rounded-xl bg-light-surface-container-lowest border border-light-outline-variant p-gutter-xl shadow-sm flex flex-col gap-gutter-xl">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md border-b border-light-outline-variant pb-gutter-lg">
+            <div class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-tertiary uppercase">Interactive Coverage Map</span>
+              <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-brand-navy"><span data-design-text-token="headline-lg">Delivery Zones &amp; Dispatch ETAs</span></h2>
+            </div>
+            <div class="flex flex-wrap items-center gap-gutter-xs" role="group" aria-label="Select delivery zone">
+              <button type="button" data-zone="bandra" data-eta="14 mins" data-dist="0.9 km" data-fee="Free over ₹499" aria-pressed="true" class="zone-btn px-gutter-md py-2 rounded-full bg-brand-navy text-light-on-primary font-label text-label-md transition-colors duration-state-change">Lower Parel</button>
+              <button type="button" data-zone="bkc" data-eta="18 mins" data-dist="2.3 km" data-fee="Free over ₹499" aria-pressed="false" class="zone-btn px-gutter-md py-2 rounded-full bg-light-surface-container text-brand-navy border border-light-outline-variant hover:bg-light-surface-container-low font-label text-label-md transition-colors duration-state-change">Worli Sea Face</button>
+              <button type="button" data-zone="parel" data-eta="21 mins" data-dist="3.4 km" data-fee="₹30 flat fee" aria-pressed="false" class="zone-btn px-gutter-md py-2 rounded-full bg-light-surface-container text-brand-navy border border-light-outline-variant hover:bg-light-surface-container-low font-label text-label-md transition-colors duration-state-change">Prabhadevi</button>
+              <button type="button" data-zone="andheri" data-eta="28 mins" data-dist="7.4 km" data-fee="₹40 flat fee" aria-pressed="false" class="zone-btn px-gutter-md py-2 rounded-full bg-light-surface-container text-brand-navy border border-light-outline-variant hover:bg-light-surface-container-low font-label text-label-md transition-colors duration-state-change">Nariman Point</button>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-stretch">
+            <!-- Stylized Interactive Map Canvas -->
+            <div class="lg:col-span-8 relative rounded-xl bg-brand-navy text-brand-cream min-h-[300px] overflow-hidden p-gutter-lg flex flex-col justify-between">
+              <div class="absolute inset-0 opacity-20" style="background-image: radial-gradient(#F3D14E 1px, transparent 1px); background-size: 24px 24px;"></div>
+
+              <!-- Map Pins -->
+              <div class="relative z-10 flex items-center justify-between gap-gutter-sm">
+                <span class="inline-flex items-center gap-gutter-xs px-3 py-1 rounded-full bg-dark-primary-container text-brand-gold font-mono text-mono-md">
+                  <span class="material-symbols-outlined text-label-lg" aria-hidden="true">my_location</span>
+                  South Mumbai Kitchen • Lower Parel, Mumbai
+                </span>
+                <button id="copy-address-btn" type="button" class="inline-flex items-center gap-gutter-xs px-3.5 py-1.5 rounded-full bg-brand-gold text-brand-navy font-label text-label-sm hover:bg-light-secondary-container transition-colors duration-state-change">
+                  <span class="material-symbols-outlined text-label-lg" aria-hidden="true">content_copy</span>
+                  <span id="copy-address-label">Copy Address</span>
+                </button>
+              </div>
+
+              <!-- Interactive Zone Nodes on Map -->
+              <div class="relative z-10 my-auto grid grid-cols-2 sm:grid-cols-4 gap-gutter-md py-gutter-lg">
+                <div data-pin="bandra" class="map-pin rounded-lg bg-brand-gold text-brand-navy p-gutter-md shadow-md flex flex-col gap-1 transition-all">
+                  <span class="material-symbols-outlined text-title-lg" aria-hidden="true">local_shipping</span>
+                  <span class="font-label text-label-md">Lower Parel</span>
+                  <span class="font-mono text-mono-md opacity-80">14 mins</span>
+                </div>
+                <div data-pin="bkc" class="map-pin rounded-lg bg-dark-primary-container text-brand-cream border border-dark-outline-variant p-gutter-md flex flex-col gap-1 transition-all">
+                  <span class="material-symbols-outlined text-title-lg text-brand-gold" aria-hidden="true">location_on</span>
+                  <span class="font-label text-label-md">Worli Sea Face</span>
+                  <span class="font-mono text-mono-md opacity-80">18 mins</span>
+                </div>
+                <div data-pin="parel" class="map-pin rounded-lg bg-dark-primary-container text-brand-cream border border-dark-outline-variant p-gutter-md flex flex-col gap-1 transition-all">
+                  <span class="material-symbols-outlined text-title-lg text-brand-gold" aria-hidden="true">location_on</span>
+                  <span class="font-label text-label-md">Prabhadevi</span>
+                  <span class="font-mono text-mono-md opacity-80">21 mins</span>
+                </div>
+                <div data-pin="andheri" class="map-pin rounded-lg bg-dark-primary-container text-brand-cream border border-dark-outline-variant p-gutter-md flex flex-col gap-1 transition-all">
+                  <span class="material-symbols-outlined text-title-lg text-brand-gold" aria-hidden="true">location_on</span>
+                  <span class="font-label text-label-md">Nariman Point</span>
+                  <span class="font-mono text-mono-md opacity-80">28 mins</span>
+                </div>
+              </div>
+
+              <div class="relative z-10 flex items-center justify-between text-brand-cream/80 font-body text-body-sm">
+                <span>Thermal-sealed dispatch • 8 km radius</span>
+                <span class="font-mono text-mono-md text-brand-gold">19.0048° N, 72.8273° E</span>
+              </div>
+            </div>
+
+            <!-- Selected Zone Summary Card -->
+            <div class="lg:col-span-4 rounded-xl bg-light-surface-container border border-light-outline-variant p-gutter-xl flex flex-col justify-between gap-gutter-md">
+              <div class="flex flex-col gap-gutter-sm">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-tertiary uppercase">Selected Delivery Zone</span>
+                <h3 id="zone-title" class="font-headline text-headline-md text-brand-navy">Lower Parel</h3>
+                <p class="font-body text-body-sm text-light-on-surface-variant">Dispatched hot from our Kamala Mills cloud kitchen in Mumbai in insulated kraft boxes.</p>
+              </div>
+              <div class="flex flex-col gap-gutter-sm border-t border-light-outline-variant pt-gutter-md">
+                <div class="flex items-center justify-between">
+                  <span class="font-label text-label-md text-light-on-surface-variant">Estimated Arrival</span>
+                  <span id="zone-eta" class="font-mono text-mono-md text-brand-navy font-bold">14 mins</span>
+                </div>
+                <div class="flex items-center justify-between">
+                  <span class="font-label text-label-md text-light-on-surface-variant">Kitchen Distance</span>
+                  <span id="zone-dist" class="font-mono text-mono-md text-brand-navy">0.9 km</span>
+                </div>
+                <div class="flex items-center justify-between">
+                  <span class="font-label text-label-md text-light-on-surface-variant">Delivery Fee</span>
+                  <span id="zone-fee" class="font-mono text-mono-md text-brand-navy">Free over ₹499</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <footer class="bg-brand-navy text-brand-cream border-t border-light-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-lg lg:px-gutter-xl py-gutter-xl grid grid-cols-1 md:grid-cols-12 gap-gutter-xl">
+        <div class="md:col-span-5 flex flex-col gap-gutter-sm">
+          <div class="flex items-center gap-gutter-sm">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBlBgWs76UfVQGkPojku5Dc-MMzH9kb0gLMdtqhyfXvBsk0D0iMO1yRU67evEVu4VsboQFxM2Jh5FDYz_QDiODQDukLNv0wS73x4fabbcjDGi6iK6gZD38srFaC-Bs8LOlL-aikuGb54OOKw1G894PTowd5yCBIlwAhvCUPcg7E-4pKgy5W4uBVGRTvJJyqlVQpnxfe5A8Ehd1chVgZZp6riF2UX3EgDYZEbeH3YspJbcGxbWXpvwYl7Vs" alt="The Crave Club" class="h-10 w-auto object-contain">
+            <span data-design-text-token="title-lg" class="font-headline text-title-lg text-brand-cream">The Crave Club</span>
+          </div>
+          <p class="font-body text-body-sm text-brand-cream opacity-85 max-w-sm"><span data-design-text-token="body-sm">Good Food. Great Mood. Cloud kitchen serving fresh burgers, pizza, pasta, loaded fries, and house desserts.</span></p>
+        </div>
+        <div class="md:col-span-4 flex flex-col gap-gutter-sm">
+          <p class="font-title text-title-md text-brand-gold"><span data-design-text-token="title-md">Pages</span></p>
+          <div class="grid grid-cols-2 gap-gutter-xs">
+            <a href="../home-editorial/HomeEditorial.html" class="font-body text-body-sm text-brand-cream hover:text-brand-gold"><span data-design-text-token="body-sm">Home</span></a>
+            <a href="../menu/Menu.html" class="font-body text-body-sm text-brand-cream hover:text-brand-gold"><span data-design-text-token="body-sm">Menu</span></a>
+            <a href="../offers/OffersAndCombos.html" class="font-body text-body-sm text-brand-cream hover:text-brand-gold"><span data-design-text-token="body-sm">Offers &amp; Combos</span></a>
+            <a href="../about/AboutUs.html" class="font-body text-body-sm text-brand-cream hover:text-brand-gold"><span data-design-text-token="body-sm">About Us</span></a>
+            <a href="../blog/Blog.html" class="font-body text-body-sm text-brand-cream hover:text-brand-gold"><span data-design-text-token="body-sm">Blog</span></a>
+            <a href="#top" class="font-body text-body-sm text-brand-cream hover:text-brand-gold"><span data-design-text-token="body-sm">Contact Us</span></a>
+          </div>
+        </div>
+        <div class="md:col-span-3 flex flex-col gap-gutter-sm">
+          <p class="font-title text-title-md text-brand-gold"><span data-design-text-token="title-md">Order Enquiries</span></p>
+          <a href="mailto:craveclub.lowerparel@gmail.com" class="font-body text-body-sm text-brand-cream hover:text-brand-gold"><span data-design-text-token="body-sm">craveclub.lowerparel@gmail.com</span></a>
+          <p class="font-body text-body-sm text-brand-cream opacity-80"><span data-design-text-token="body-sm">© 2026 The Crave Club</span></p>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+  <script>
+    (function () {
+      const mobileBtn = document.getElementById('mobile-menu-btn');
+      const mobileNav = document.getElementById('mobile-nav');
+      if (mobileBtn && mobileNav) {
+        mobileBtn.addEventListener('click', () => {
+          const isHidden = mobileNav.hasAttribute('hidden');
+          if (isHidden) { mobileNav.removeAttribute('hidden'); mobileBtn.setAttribute('aria-expanded', 'true'); }
+          else { mobileNav.setAttribute('hidden', ''); mobileBtn.setAttribute('aria-expanded', 'false'); }
+        });
+      }
+      const form = document.getElementById('enquiry-form');
+      const conf = document.getElementById('enquiry-confirmation');
+      if (form && conf) form.addEventListener('submit', (e) => { e.preventDefault(); conf.removeAttribute('hidden'); form.reset(); });
+
+      const zoneBtns = document.querySelectorAll('.zone-btn');
+      const mapPins = document.querySelectorAll('.map-pin');
+      const zoneTitle = document.getElementById('zone-title');
+      const zoneEta = document.getElementById('zone-eta');
+      const zoneDist = document.getElementById('zone-dist');
+      const zoneFee = document.getElementById('zone-fee');
+
+      zoneBtns.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const targetZone = btn.getAttribute('data-zone');
+          zoneBtns.forEach((b) => {
+            const active = b === btn;
+            b.setAttribute('aria-pressed', active ? 'true' : 'false');
+            b.classList.toggle('bg-brand-navy', active);
+            b.classList.toggle('text-light-on-primary', active);
+            b.classList.toggle('bg-light-surface-container', !active);
+            b.classList.toggle('text-brand-navy', !active);
+            b.classList.toggle('border', !active);
+            b.classList.toggle('border-light-outline-variant', !active);
+          });
+          mapPins.forEach((pin) => {
+            const active = pin.getAttribute('data-pin') === targetZone;
+            pin.classList.toggle('bg-brand-gold', active);
+            pin.classList.toggle('text-brand-navy', active);
+            pin.classList.toggle('shadow-md', active);
+            pin.classList.toggle('bg-dark-primary-container', !active);
+            pin.classList.toggle('text-brand-cream', !active);
+            pin.classList.toggle('border', !active);
+            pin.classList.toggle('border-dark-outline-variant', !active);
+            const icon = pin.querySelector('.material-symbols-outlined');
+            if (icon) {
+              icon.textContent = active ? 'local_shipping' : 'location_on';
+              icon.classList.toggle('text-brand-gold', !active);
+            }
+          });
+          if (zoneTitle) zoneTitle.textContent = btn.textContent.trim();
+          if (zoneEta) zoneEta.textContent = btn.getAttribute('data-eta') || '20 mins';
+          if (zoneDist) zoneDist.textContent = btn.getAttribute('data-dist') || '2.0 km';
+          if (zoneFee) zoneFee.textContent = btn.getAttribute('data-fee') || 'Free over ₹499';
+        });
+      });
+
+      const copyBtn = document.getElementById('copy-address-btn');
+      const copyLabel = document.getElementById('copy-address-label');
+      if (copyBtn && copyLabel) {
+        copyBtn.addEventListener('click', () => {
+          if (navigator.clipboard) {
+            navigator.clipboard.writeText('Bay 22, Kamala Mills Compound, Senapati Bapat Marg, Lower Parel, Mumbai, Maharashtra 400013').catch(() => {});
+          }
+          copyLabel.textContent = 'Copied!';
+          setTimeout(() => { copyLabel.textContent = 'Copy Address'; }, 2000);
+        });
+      }
+    })();
+  </script>
+
+
+<div data-snapdom-internal="" id="snapdom-sandbox" data-snapdom-sandbox="true" aria-hidden="true" style="position: absolute; left: -9999px; top: -9999px; width: 0px; height: 0px; overflow: hidden;"></div></body></html>

@@ -27,6 +27,7 @@ import { MenuPage } from './pages/MenuPage';
 import { OffersPage } from './pages/OffersPage';
 import { AboutPage } from './pages/AboutPage';
 import { BlogPage } from './pages/BlogPage';
+import { ContactPage } from './pages/ContactPage';
 
 const STORAGE_KEY = 'crave-club-enquiry-v1';
 
@@ -45,6 +46,7 @@ function readRouteFromHash(): PageRoute {
   if (hash === '#/offers' || hash === '#offers-page') return 'offers';
   if (hash === '#/about' || hash === '#about-page') return 'about';
   if (hash === '#/blog' || hash === '#blog-page') return 'blog';
+  if (hash === '#/contact' || hash === '#contact-page') return 'contact';
   return 'home';
 }
 
@@ -102,7 +104,7 @@ export default function App() {
   useEffect(() => {
     if (currentPage !== 'home') return;
 
-    const sectionIds = ['top', 'contact'];
+    const sectionIds = ['top'];
     const elements = sectionIds
       .map((id) => document.getElementById(id))
       .filter((el): el is HTMLElement => Boolean(el));
@@ -137,6 +139,8 @@ export default function App() {
         ? '#/about'
         : page === 'blog'
         ? '#/blog'
+        : page === 'contact'
+        ? '#/contact'
         : '#/';
 
     if (window.location.hash !== targetHash) {
@@ -279,6 +283,12 @@ export default function App() {
         />
       ) : currentPage === 'blog' ? (
         <BlogPage
+          totalItems={totalItems}
+          onOpenDrawer={() => setDrawerOpen(true)}
+          onNavigate={handleNavigate}
+        />
+      ) : currentPage === 'contact' ? (
+        <ContactPage
           totalItems={totalItems}
           onOpenDrawer={() => setDrawerOpen(true)}
           onNavigate={handleNavigate}

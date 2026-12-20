@@ -78,7 +78,7 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate }) => {
             </button>
             <button
               type="button"
-              onClick={() => onNavigate('home', 'contact')}
+              onClick={() => onNavigate('contact')}
               className="text-left text-sm text-brand-cream/90 hover:text-brand-gold transition-colors cursor-pointer"
             >
               Contact Us

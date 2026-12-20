@@ -161,7 +161,7 @@ export const AboutPage: React.FC<AboutPageProps> = ({
               href="#contact"
               onClick={(e) => {
                 e.preventDefault();
-                navClick('home', 'contact');
+                navClick('contact');
               }}
               className="text-[15px] font-bold text-about-muted hover:text-brand-gold transition-colors pb-1 whitespace-nowrap"
             >
@@ -220,7 +220,7 @@ export const AboutPage: React.FC<AboutPageProps> = ({
             <button type="button" onClick={() => navClick('blog')} className="text-left text-[15px] font-bold text-about-muted py-1.5 cursor-pointer">
               Blog
             </button>
-            <button type="button" onClick={() => navClick('home', 'contact')} className="text-left text-[15px] font-bold text-about-muted py-1.5 cursor-pointer">
+            <button type="button" onClick={() => navClick('contact')} className="text-left text-[15px] font-bold text-about-muted py-1.5 cursor-pointer">
               Contact Us
             </button>
           </nav>
@@ -372,7 +372,7 @@ export const AboutPage: React.FC<AboutPageProps> = ({
               </div>
               <button
                 type="button"
-                onClick={() => navClick('home', 'contact')}
+                onClick={() => navClick('contact')}
                 className="text-[15px] font-bold text-brand-gold hover:underline cursor-pointer self-start md:self-auto"
               >
                 Book Group Catering →
@@ -444,7 +444,7 @@ export const AboutPage: React.FC<AboutPageProps> = ({
               <button type="button" onClick={() => navClick('blog')} className="text-left text-brand-cream hover:text-brand-gold cursor-pointer">
                 Blog
               </button>
-              <button type="button" onClick={() => navClick('home', 'contact')} className="text-left text-brand-cream hover:text-brand-gold cursor-pointer">
+              <button type="button" onClick={() => navClick('contact')} className="text-left text-brand-cream hover:text-brand-gold cursor-pointer">
                 Contact Us
               </button>
             </div>

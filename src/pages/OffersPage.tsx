@@ -196,7 +196,7 @@ export const OffersPage: React.FC<OffersPageProps> = ({
             </button>
             <button
               type="button"
-              onClick={() => navClick('home', 'contact')}
+              onClick={() => navClick('contact')}
               className="text-[15px] font-bold text-ink-muted hover:text-brand-navy transition-colors pb-1 cursor-pointer"
             >
               Contact Us
@@ -254,7 +254,7 @@ export const OffersPage: React.FC<OffersPageProps> = ({
             <button type="button" onClick={() => navClick('blog')} className="text-left text-[15px] font-bold text-ink-muted py-1.5 cursor-pointer">
               Blog
             </button>
-            <button type="button" onClick={() => navClick('home', 'contact')} className="text-left text-[15px] font-bold text-ink-muted py-1.5 cursor-pointer">
+            <button type="button" onClick={() => navClick('contact')} className="text-left text-[15px] font-bold text-ink-muted py-1.5 cursor-pointer">
               Contact Us
             </button>
           </nav>
@@ -290,7 +290,7 @@ export const OffersPage: React.FC<OffersPageProps> = ({
               </a>
               <button
                 type="button"
-                onClick={() => navClick('home', 'contact')}
+                onClick={() => navClick('contact')}
                 className="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-full border border-brand-cream text-brand-cream font-bold text-[15px] hover:bg-offers-dark-container transition-colors whitespace-nowrap cursor-pointer"
               >
                 <span>Custom Party Quote</span>
@@ -812,7 +812,7 @@ export const OffersPage: React.FC<OffersPageProps> = ({
               <button type="button" onClick={() => navClick('blog')} className="text-left text-brand-cream hover:text-brand-gold cursor-pointer">
                 Blog
               </button>
-              <button type="button" onClick={() => navClick('home', 'contact')} className="text-left text-brand-cream hover:text-brand-gold cursor-pointer">
+              <button type="button" onClick={() => navClick('contact')} className="text-left text-brand-cream hover:text-brand-gold cursor-pointer">
                 Contact Us
               </button>
             </div>

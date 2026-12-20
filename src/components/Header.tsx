@@ -3,6 +3,7 @@ import { Mail, Menu, X } from 'lucide-react';
 import { BRAND_LOGO_URL } from '../data/kitchenData';
 import { BrandEmblem } from './BrandEmblem';
 import type { PageRoute } from '../data/pagesData';
+import { ROUTE_PATHS } from '../data/seoData';
 
 interface HeaderProps {
   totalItems: number;
@@ -61,6 +62,8 @@ export const Header: React.FC<HeaderProps> = ({
                 src={BRAND_LOGO_URL}
                 alt="The Crave Club Logo"
                 referrerPolicy="no-referrer"
+                loading="eager"
+                decoding="async"
                 onError={() => setLogoError(true)}
                 className="h-11 w-auto object-contain shrink-0"
               />
@@ -78,20 +81,9 @@ export const Header: React.FC<HeaderProps> = ({
           <nav aria-label="Main navigation" className="hidden md:flex items-center gap-4 lg:gap-7">
             {NAV_LINKS.map((link) => {
               const isActive = activeSection === link.id;
-              const href =
-                link.page === 'menu'
-                  ? '#/menu'
-                  : link.page === 'offers'
-                  ? '#/offers'
-                  : link.page === 'about'
-                  ? '#/about'
-                  : link.page === 'blog'
-                  ? '#/blog'
-                  : link.page === 'contact'
-                  ? '#/contact'
-                  : link.sectionId
-                  ? `#${link.sectionId}`
-                  : '#/';
+              const href = link.sectionId
+                ? `${ROUTE_PATHS[link.page]}#${link.sectionId}`
+                : ROUTE_PATHS[link.page];
               return (
                 <a
                   key={link.id}
@@ -152,20 +144,9 @@ export const Header: React.FC<HeaderProps> = ({
           >
             {NAV_LINKS.map((link) => {
               const isActive = activeSection === link.id;
-              const href =
-                link.page === 'menu'
-                  ? '#/menu'
-                  : link.page === 'offers'
-                  ? '#/offers'
-                  : link.page === 'about'
-                  ? '#/about'
-                  : link.page === 'blog'
-                  ? '#/blog'
-                  : link.page === 'contact'
-                  ? '#/contact'
-                  : link.sectionId
-                  ? `#${link.sectionId}`
-                  : '#/';
+              const href = link.sectionId
+                ? `${ROUTE_PATHS[link.page]}#${link.sectionId}`
+                : ROUTE_PATHS[link.page];
               return (
                 <a
                   key={link.id}

@@ -16,8 +16,10 @@ export const AboutSection: React.FC = () => {
           {!logoError ? (
             <img
               src={BRAND_LOGO_URL}
-              alt="The Crave Club Emblem"
+              alt="The Crave Club cloud kitchen emblem"
               referrerPolicy="no-referrer"
+              loading="lazy"
+              decoding="async"
               onError={() => setLogoError(true)}
               className="w-44 h-auto object-contain"
             />

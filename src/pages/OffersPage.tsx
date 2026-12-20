@@ -11,6 +11,8 @@ import {
   type PageRoute,
 } from '../data/pagesData';
 import { BrandEmblem } from '../components/BrandEmblem';
+import { FaqSection } from '../components/FaqSection';
+import { PAGE_SEO } from '../data/seoData';
 import type { EnquiryItem } from '../components/EnquirySection';
 
 interface OffersPageProps {
@@ -299,8 +301,11 @@ export const OffersPage: React.FC<OffersPageProps> = ({
             <div className="w-full pt-4">
               <img
                 src={OFFERS_PAGE_HERO_IMAGE}
-                alt="The Crave Club combo meal spread"
+                alt="The Crave Club combo meal spread featuring burgers, pizzas, loaded fries, and desserts"
                 referrerPolicy="no-referrer"
+                loading="eager"
+                decoding="async"
+                fetchPriority="high"
                 className="w-full h-64 sm:h-80 object-cover rounded-3xl border border-outline-strong"
               />
             </div>
@@ -392,6 +397,8 @@ export const OffersPage: React.FC<OffersPageProps> = ({
                     src={craveBox.image}
                     alt={craveBox.imageAlt}
                     referrerPolicy="no-referrer"
+                  loading="lazy"
+                  decoding="async"
                     className="w-full h-72 sm:h-80 lg:h-[400px] object-cover rounded-3xl shadow-md border border-outline-soft"
                   />
                   {craveBox.badge && (
@@ -439,6 +446,8 @@ export const OffersPage: React.FC<OffersPageProps> = ({
                     src={italianNight.image}
                     alt={italianNight.imageAlt}
                     referrerPolicy="no-referrer"
+                  loading="lazy"
+                  decoding="async"
                     className="w-full h-60 sm:h-64 object-cover rounded-2xl"
                   />
                   {italianNight.badge && (
@@ -485,6 +494,8 @@ export const OffersPage: React.FC<OffersPageProps> = ({
                       src={middayMelt.image}
                       alt={middayMelt.imageAlt}
                       referrerPolicy="no-referrer"
+                  loading="lazy"
+                  decoding="async"
                       className="w-full h-52 object-cover rounded-3xl shadow-md border border-outline-soft"
                     />
                     {middayMelt.badge && (
@@ -531,6 +542,8 @@ export const OffersPage: React.FC<OffersPageProps> = ({
                     src={pastaDuo.image}
                     alt={pastaDuo.imageAlt}
                     referrerPolicy="no-referrer"
+                  loading="lazy"
+                  decoding="async"
                     className="w-full h-64 object-cover rounded-3xl border border-outline-soft"
                   />
                   {pastaDuo.badge && (
@@ -575,6 +588,8 @@ export const OffersPage: React.FC<OffersPageProps> = ({
                   src={sweetFinale.image}
                   alt={sweetFinale.imageAlt}
                   referrerPolicy="no-referrer"
+                  loading="lazy"
+                  decoding="async"
                   className="w-full h-56 object-cover"
                 />
                 <div className="relative z-10 -mt-5 mx-4 rounded-full bg-brand-navy text-brand-cream px-4 py-1.5 flex items-center justify-between gap-2 shadow-sm">
@@ -613,6 +628,8 @@ export const OffersPage: React.FC<OffersPageProps> = ({
                     src={officeSpread.image}
                     alt={officeSpread.imageAlt}
                     referrerPolicy="no-referrer"
+                  loading="lazy"
+                  decoding="async"
                     className="w-full h-64 sm:h-80 lg:h-96 object-cover rounded-3xl shadow-md border border-outline-soft"
                   />
                   {officeSpread.badge && (
@@ -768,6 +785,16 @@ export const OffersPage: React.FC<OffersPageProps> = ({
             </div>
           </div>
         </section>
+
+        <FaqSection
+          heading="Offers, Promo Codes & Party Combo FAQ"
+          subtitle="Helpful details on redeeming CRAVE20, LUNCH15, group spreads, and weekend drops."
+          items={PAGE_SEO.offers.faqs}
+          relatedLinks={PAGE_SEO.offers.relatedLinks}
+          onNavigate={navClick}
+          variant="light"
+          displayFontVar="var(--font-offers-display)"
+        />
       </main>
 
       {/* Footer */}
@@ -778,8 +805,10 @@ export const OffersPage: React.FC<OffersPageProps> = ({
               {!logoError ? (
                 <img
                   src={OFFERS_PAGE_LOGO_URL}
-                  alt="The Crave Club"
+                  alt="The Crave Club cloud kitchen logo"
                   referrerPolicy="no-referrer"
+                  loading="lazy"
+                  decoding="async"
                   onError={() => setLogoError(true)}
                   className="h-10 w-auto object-contain"
                 />

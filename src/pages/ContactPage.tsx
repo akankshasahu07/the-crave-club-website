@@ -14,6 +14,8 @@ import {
   X,
 } from 'lucide-react';
 import { BrandEmblem } from '../components/BrandEmblem';
+import { FaqSection } from '../components/FaqSection';
+import { PAGE_SEO } from '../data/seoData';
 import type { PageRoute } from '../data/pagesData';
 
 interface ContactPageProps {
@@ -211,7 +213,7 @@ export const ContactPage: React.FC<ContactPageProps> = ({
               Blog
             </button>
             <a
-              href="#top"
+              href="/contact-us"
               aria-current="page"
               onClick={(e) => {
                 e.preventDefault();
@@ -297,7 +299,7 @@ export const ContactPage: React.FC<ContactPageProps> = ({
               Blog
             </button>
             <a
-              href="#top"
+              href="/contact-us"
               onClick={(e) => {
                 e.preventDefault();
                 setMobileOpen(false);
@@ -789,6 +791,16 @@ export const ContactPage: React.FC<ContactPageProps> = ({
             </div>
           </div>
         </section>
+
+        <FaqSection
+          heading="Delivery Zones & Pickup FAQ"
+          subtitle="Everything to know about Lower Parel delivery times, fees, and express takeaway."
+          items={PAGE_SEO.contact.faqs}
+          relatedLinks={PAGE_SEO.contact.relatedLinks}
+          onNavigate={navClick}
+          variant="light"
+          displayFontVar="var(--font-headline)"
+        />
       </main>
 
       {/* Footer */}
@@ -799,8 +811,10 @@ export const ContactPage: React.FC<ContactPageProps> = ({
               {!logoError ? (
                 <img
                   src={CONTACT_LOGO_URL}
-                  alt="The Crave Club"
+                  alt="The Crave Club cloud kitchen logo"
                   referrerPolicy="no-referrer"
+                  loading="lazy"
+                  decoding="async"
                   onError={() => setLogoError(true)}
                   className="h-10 w-auto object-contain shrink-0"
                 />
@@ -859,7 +873,7 @@ export const ContactPage: React.FC<ContactPageProps> = ({
                 Blog
               </button>
               <a
-                href="#top"
+                href="/contact-us"
                 onClick={(e) => {
                   e.preventDefault();
                   window.scrollTo({ top: 0, behavior: 'smooth' });

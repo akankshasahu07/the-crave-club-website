@@ -2,6 +2,8 @@ import React, { useState } from 'react';
 import { Mail, Menu, X } from 'lucide-react';
 import type { PageRoute } from '../data/pagesData';
 import { BrandEmblem } from '../components/BrandEmblem';
+import { FaqSection } from '../components/FaqSection';
+import { PAGE_SEO } from '../data/seoData';
 
 interface AboutPageProps {
   totalItems: number;
@@ -107,7 +109,7 @@ export const AboutPage: React.FC<AboutPageProps> = ({
 
           <nav aria-label="Main navigation" className="hidden md:flex items-center gap-4 lg:gap-7">
             <a
-              href="#/"
+              href="/"
               onClick={(e) => {
                 e.preventDefault();
                 navClick('home');
@@ -117,7 +119,7 @@ export const AboutPage: React.FC<AboutPageProps> = ({
               Home
             </a>
             <a
-              href="#/menu"
+              href="/menu"
               onClick={(e) => {
                 e.preventDefault();
                 navClick('menu');
@@ -127,7 +129,7 @@ export const AboutPage: React.FC<AboutPageProps> = ({
               Menu
             </a>
             <a
-              href="#/offers"
+              href="/offers-and-combos"
               onClick={(e) => {
                 e.preventDefault();
                 navClick('offers');
@@ -137,7 +139,7 @@ export const AboutPage: React.FC<AboutPageProps> = ({
               Offers &amp; Combos
             </a>
             <a
-              href="#/about"
+              href="/about-us"
               aria-current="page"
               onClick={(e) => {
                 e.preventDefault();
@@ -148,7 +150,7 @@ export const AboutPage: React.FC<AboutPageProps> = ({
               About Us
             </a>
             <a
-              href="#blog"
+              href="/blog"
               onClick={(e) => {
                 e.preventDefault();
                 navClick('blog');
@@ -158,7 +160,7 @@ export const AboutPage: React.FC<AboutPageProps> = ({
               Blog
             </a>
             <a
-              href="#contact"
+              href="/contact-us"
               onClick={(e) => {
                 e.preventDefault();
                 navClick('contact');
@@ -248,8 +250,11 @@ export const AboutPage: React.FC<AboutPageProps> = ({
           <div className="w-full relative pt-2">
             <img
               src={ABOUT_HERO_IMAGE}
-              alt="Signature Crave Club feast spread in warm bistro lighting"
+              alt="Signature Crave Club feast spread in warm bistro lighting with smash burgers, pizza, and fries"
               referrerPolicy="no-referrer"
+              loading="eager"
+              decoding="async"
+              fetchPriority="high"
               className="w-full h-72 sm:h-96 lg:h-[460px] object-cover rounded-3xl border border-about-outline shadow-lg"
             />
           </div>
@@ -264,6 +269,8 @@ export const AboutPage: React.FC<AboutPageProps> = ({
                 src={CHAPTER_1_IMAGE}
                 alt="Fresh heirloom tomatoes, basil, garlic, and brioche buns"
                 referrerPolicy="no-referrer"
+                loading="lazy"
+                decoding="async"
                 className="w-full h-72 sm:h-80 object-cover rounded-3xl border border-about-outline"
               />
             </div>
@@ -400,6 +407,16 @@ export const AboutPage: React.FC<AboutPageProps> = ({
             </div>
           </div>
         </section>
+
+        <FaqSection
+          heading="About Our Kitchen & Standards"
+          subtitle="Learn more about our Lower Parel studio, daily small-batch prep, and team."
+          items={PAGE_SEO.about.faqs}
+          relatedLinks={PAGE_SEO.about.relatedLinks}
+          onNavigate={navClick}
+          variant="about"
+          displayFontVar="var(--font-about-display)"
+        />
       </main>
 
       {/* Footer */}
@@ -410,8 +427,10 @@ export const AboutPage: React.FC<AboutPageProps> = ({
               {!logoError ? (
                 <img
                   src={ABOUT_LOGO_URL}
-                  alt="The Crave Club"
+                  alt="The Crave Club cloud kitchen logo"
                   referrerPolicy="no-referrer"
+                  loading="lazy"
+                  decoding="async"
                   onError={() => setLogoError(true)}
                   className="h-10 w-auto object-contain"
                 />

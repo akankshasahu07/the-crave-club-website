@@ -24,6 +24,8 @@ import {
 } from '../data/pagesData';
 import { BrandEmblem } from '../components/BrandEmblem';
 import { SlideReveal } from '../components/SlideReveal';
+import { FaqSection } from '../components/FaqSection';
+import { PAGE_SEO } from '../data/seoData';
 import type { EnquiryItem } from '../components/EnquirySection';
 
 interface MenuPageProps {
@@ -323,8 +325,11 @@ export const MenuPage: React.FC<MenuPageProps> = ({
         <section className="relative w-full min-h-[540px] lg:min-h-[640px] flex items-end overflow-hidden border-b border-mag-border">
           <img
             src={MENU_PAGE_HERO_IMAGE}
-            alt="The Crave Club signature culinary feast spread"
+            alt="The Crave Club signature culinary feast spread with smash burgers, stone-baked pizza, loaded fries, and pasta"
             referrerPolicy="no-referrer"
+            loading="eager"
+            decoding="async"
+            fetchPriority="high"
             className="absolute inset-0 w-full h-full object-cover object-center contrast-105"
           />
           <div className="absolute inset-0 bg-gradient-to-t from-mag-obsidian via-mag-obsidian/70 to-mag-obsidian/25" />
@@ -598,6 +603,8 @@ export const MenuPage: React.FC<MenuPageProps> = ({
                       src={ch03.image}
                       alt={ch03.imageAlt}
                       referrerPolicy="no-referrer"
+                      loading="lazy"
+                      decoding="async"
                       className="w-full h-full object-cover"
                     />
                     <div className="absolute inset-0 bg-gradient-to-t from-mag-obsidian via-mag-obsidian/80 to-transparent" />
@@ -643,6 +650,8 @@ export const MenuPage: React.FC<MenuPageProps> = ({
                       src={ch04.image}
                       alt={ch04.imageAlt}
                       referrerPolicy="no-referrer"
+                      loading="lazy"
+                      decoding="async"
                       className="w-full h-full object-cover"
                     />
                     <div className="absolute inset-0 bg-gradient-to-t from-mag-obsidian via-mag-obsidian/80 to-transparent" />
@@ -750,6 +759,8 @@ export const MenuPage: React.FC<MenuPageProps> = ({
                       src={ch06.image}
                       alt={ch06.imageAlt}
                       referrerPolicy="no-referrer"
+                      loading="lazy"
+                      decoding="async"
                       className="w-full h-full object-cover"
                     />
                   </SlideReveal>
@@ -824,6 +835,8 @@ export const MenuPage: React.FC<MenuPageProps> = ({
                       src={ch07.image}
                       alt={ch07.imageAlt}
                       referrerPolicy="no-referrer"
+                      loading="lazy"
+                      decoding="async"
                       className="w-full h-full object-cover"
                     />
                   </SlideReveal>
@@ -911,6 +924,8 @@ export const MenuPage: React.FC<MenuPageProps> = ({
                         src={ch09.image}
                         alt={ch09.imageAlt}
                         referrerPolicy="no-referrer"
+                      loading="lazy"
+                      decoding="async"
                         className="w-full h-full object-cover"
                       />
                       <div className="absolute inset-0 bg-gradient-to-t from-mag-obsidian via-mag-obsidian/80 to-transparent" />
@@ -956,6 +971,8 @@ export const MenuPage: React.FC<MenuPageProps> = ({
                         src={ch10.image}
                         alt={ch10.imageAlt}
                         referrerPolicy="no-referrer"
+                      loading="lazy"
+                      decoding="async"
                         className="w-full h-full object-cover"
                       />
                       <div className="absolute inset-0 bg-gradient-to-t from-mag-obsidian via-mag-obsidian/80 to-transparent" />
@@ -1054,6 +1071,16 @@ export const MenuPage: React.FC<MenuPageProps> = ({
             </div>
           </div>
         </section>
+
+        <FaqSection
+          heading="Menu & Dietary Questions"
+          subtitle="Common questions about vegetarian dishes, spice levels, and fresh-to-order preparation."
+          items={PAGE_SEO.menu.faqs}
+          relatedLinks={PAGE_SEO.menu.relatedLinks}
+          onNavigate={navClick}
+          variant="navy"
+          displayFontVar="var(--font-mag-display)"
+        />
       </main>
 
       {/* Editorial Footer */}
@@ -1064,8 +1091,10 @@ export const MenuPage: React.FC<MenuPageProps> = ({
               {!logoError ? (
                 <img
                   src={MENU_PAGE_LOGO_URL}
-                  alt="The Crave Club"
+                  alt="The Crave Club cloud kitchen logo"
                   referrerPolicy="no-referrer"
+                  loading="lazy"
+                  decoding="async"
                   onError={() => setLogoError(true)}
                   className="h-10 w-auto object-contain"
                 />

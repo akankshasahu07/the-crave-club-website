@@ -133,6 +133,8 @@ export const MenuSection: React.FC<MenuSectionProps> = ({
                           src={activeSrc}
                           alt={dish.imageAlt || dish.name}
                           referrerPolicy="no-referrer"
+                          loading="lazy"
+                          decoding="async"
                           onError={() =>
                             setImageStage((prev) => ({
                               ...prev,

@@ -28,6 +28,13 @@ import { OffersPage } from './pages/OffersPage';
 import { AboutPage } from './pages/AboutPage';
 import { BlogPage } from './pages/BlogPage';
 import { ContactPage } from './pages/ContactPage';
+import { FaqSection } from './components/FaqSection';
+import {
+  applySeoForRoute,
+  PAGE_SEO,
+  resolveRouteFromLocation,
+  ROUTE_PATHS,
+} from './data/seoData';
 
 const STORAGE_KEY = 'crave-club-enquiry-v1';
 
@@ -39,15 +46,8 @@ const CATALOG_PRICE_BY_ID = new Map<string, number>([
   [WEEKEND_DROP_OFFER.id, WEEKEND_DROP_OFFER.price],
 ]);
 
-function readRouteFromHash(): PageRoute {
-  if (typeof window === 'undefined') return 'home';
-  const hash = window.location.hash.toLowerCase();
-  if (hash === '#/menu' || hash === '#menu-page') return 'menu';
-  if (hash === '#/offers' || hash === '#offers-page') return 'offers';
-  if (hash === '#/about' || hash === '#about-page') return 'about';
-  if (hash === '#/blog' || hash === '#blog-page') return 'blog';
-  if (hash === '#/contact' || hash === '#contact-page') return 'contact';
-  return 'home';
+function readRouteFromUrl(): PageRoute {
+  return resolveRouteFromLocation().route;
 }
 
 function loadInitialItems(): EnquiryItem[] {
@@ -77,7 +77,7 @@ function loadInitialItems(): EnquiryItem[] {
 }
 
 export default function App() {
-  const [currentPage, setCurrentPage] = useState<PageRoute>(readRouteFromHash);
+  const [currentPage, setCurrentPage] = useState<PageRoute>(readRouteFromUrl);
   const [selectedCategory, setSelectedCategory] = useState<MenuCategory>('All');
   const [enquiryItems, setEnquiryItems] = useState<EnquiryItem[]>(loadInitialItems);
   const [drawerOpen, setDrawerOpen] = useState(false);
@@ -94,12 +94,27 @@ export default function App() {
   }, [enquiryItems]);
 
   useEffect(() => {
-    const handleHashChange = () => {
-      setCurrentPage(readRouteFromHash());
+    const resolved = resolveRouteFromLocation();
+    if (resolved.needsRedirect) {
+      const targetPath = ROUTE_PATHS[resolved.route];
+      window.history.replaceState({}, '', targetPath);
+    }
+
+    const handlePopState = () => {
+      const next = resolveRouteFromLocation();
+      if (next.needsRedirect) {
+        window.history.replaceState({}, '', ROUTE_PATHS[next.route]);
+      }
+      setCurrentPage(next.route);
     };
-    window.addEventListener('hashchange', handleHashChange);
-    return () => window.removeEventListener('hashchange', handleHashChange);
+
+    window.addEventListener('popstate', handlePopState);
+    return () => window.removeEventListener('popstate', handlePopState);
   }, []);
+
+  useEffect(() => {
+    applySeoForRoute(currentPage);
+  }, [currentPage]);
 
   useEffect(() => {
     if (currentPage !== 'home') return;
@@ -130,21 +145,15 @@ export default function App() {
   }, [currentPage]);
 
   const handleNavigate = useCallback((page: PageRoute, sectionId?: string) => {
-    const targetHash =
-      page === 'menu'
-        ? '#/menu'
-        : page === 'offers'
-        ? '#/offers'
-        : page === 'about'
-        ? '#/about'
-        : page === 'blog'
-        ? '#/blog'
-        : page === 'contact'
-        ? '#/contact'
-        : '#/';
+    const targetPath = ROUTE_PATHS[page];
+    const hashPart = sectionId ? `#${sectionId}` : '';
+    const nextUrl = `${targetPath}${hashPart}`;
 
-    if (window.location.hash !== targetHash) {
-      window.location.hash = targetHash;
+    if (
+      window.location.pathname !== targetPath ||
+      window.location.hash !== hashPart
+    ) {
+      window.history.pushState({}, '', nextUrl);
     }
     setCurrentPage(page);
 
@@ -326,6 +335,15 @@ export default function App() {
               onUpdateQty={handleUpdateQty}
               onRemoveItem={handleRemoveItem}
               onClearItems={handleClearItems}
+            />
+
+            <FaqSection
+              heading="Ordering & Kitchen Questions"
+              subtitle="Quick answers about The Crave Club menu, delivery times, and email enquiries."
+              items={PAGE_SEO.home.faqs}
+              relatedLinks={PAGE_SEO.home.relatedLinks}
+              onNavigate={handleNavigate}
+              variant="light"
             />
           </main>
 

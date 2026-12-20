@@ -18,8 +18,10 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate }) => {
             {!logoError ? (
               <img
                 src={BRAND_LOGO_URL}
-                alt="The Crave Club"
+                alt="The Crave Club cloud kitchen logo"
                 referrerPolicy="no-referrer"
+                loading="lazy"
+                decoding="async"
                 onError={() => setLogoError(true)}
                 className="h-10 w-auto object-contain shrink-0"
               />

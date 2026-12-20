@@ -1,0 +1,386 @@
+import type { PageRoute } from './pagesData';
+
+export interface FaqItem {
+  question: string;
+  answer: string;
+}
+
+export interface RelatedLink {
+  label: string;
+  route: PageRoute;
+  href: string;
+}
+
+export interface PageSeoConfig {
+  route: PageRoute;
+  path: string;
+  title: string;
+  description: string;
+  schemaType: 'Restaurant' | 'Menu' | 'OfferCatalog' | 'AboutPage' | 'ContactPage' | 'Blog';
+  faqs: FaqItem[];
+  relatedLinks: RelatedLink[];
+}
+
+export const ROUTE_PATHS: Record<PageRoute, string> = {
+  home: '/',
+  menu: '/menu',
+  offers: '/offers-and-combos',
+  about: '/about-us',
+  contact: '/contact-us',
+  blog: '/blog',
+};
+
+const PATH_TO_ROUTE: Record<string, PageRoute> = {
+  '/': 'home',
+  '/home': 'home',
+  '/menu': 'menu',
+  '/offers-and-combos': 'offers',
+  '/offers': 'offers',
+  '/about-us': 'about',
+  '/about': 'about',
+  '/contact-us': 'contact',
+  '/contact': 'contact',
+  '/blog': 'blog',
+};
+
+const HASH_TO_ROUTE: Record<string, PageRoute> = {
+  '#/': 'home',
+  '#top': 'home',
+  '#/menu': 'menu',
+  '#menu-page': 'menu',
+  '#/offers': 'offers',
+  '#offers-page': 'offers',
+  '#/offers-and-combos': 'offers',
+  '#/about': 'about',
+  '#about-page': 'about',
+  '#/about-us': 'about',
+  '#/blog': 'blog',
+  '#blog-page': 'blog',
+  '#/contact': 'contact',
+  '#contact-page': 'contact',
+  '#/contact-us': 'contact',
+};
+
+export function normalizePathname(pathname: string): string {
+  const cleaned = pathname.toLowerCase().replace(/\/+$/, '');
+  return cleaned === '' ? '/' : cleaned;
+}
+
+export function resolveRouteFromLocation(): {
+  route: PageRoute;
+  needsRedirect: boolean;
+} {
+  if (typeof window === 'undefined') {
+    return { route: 'home', needsRedirect: false };
+  }
+
+  const hash = window.location.hash.toLowerCase();
+  if (hash && HASH_TO_ROUTE[hash]) {
+    return { route: HASH_TO_ROUTE[hash], needsRedirect: true };
+  }
+
+  const normalizedPath = normalizePathname(window.location.pathname);
+  const matched = PATH_TO_ROUTE[normalizedPath];
+  if (matched) {
+    const canonical = ROUTE_PATHS[matched];
+    return { route: matched, needsRedirect: normalizedPath !== canonical };
+  }
+
+  return { route: 'home', needsRedirect: normalizedPath !== '/' };
+}
+
+export const PAGE_SEO: Record<PageRoute, PageSeoConfig> = {
+  home: {
+    route: 'home',
+    path: '/',
+    title: 'The Crave Club | Cloud Kitchen Burgers, Pizza & Pasta',
+    description:
+      'Order fresh smash burgers, stone-baked pizzas, loaded fries, creamy pasta, and tiramisu from The Crave Club cloud kitchen in Mumbai. Explore our menu today.',
+    schemaType: 'Restaurant',
+    faqs: [
+      {
+        question: 'What kind of food does The Crave Club serve?',
+        answer:
+          'We are a delivery-first cloud kitchen serving double smash burgers, sourdough sandwiches, loaded fries, garlic bread, 48-hour fermented stone-baked pizzas, bronze-die pastas, baked lasagna, cold brews, tiramisu, and fudge brownies.',
+      },
+      {
+        question: 'How do I place an order enquiry with The Crave Club?',
+        answer:
+          'Add your favourite dishes or combo boxes to your enquiry list and submit the email enquiry form. Our kitchen desk confirms availability, prep time, and delivery details within 15 minutes during service hours.',
+      },
+      {
+        question: 'What are The Crave Club kitchen hours?',
+        answer:
+          'Our kitchen operates daily from 11:00 AM to 11:30 PM on weekdays, with extended late-night service until 1:00 AM on Friday through Sunday for cravings and group orders.',
+      },
+    ],
+    relatedLinks: [
+      { label: 'Explore Our Food Menu', route: 'menu', href: '/menu' },
+      { label: 'Discover Our Latest Offers', route: 'offers', href: '/offers-and-combos' },
+      { label: 'Learn About Crave Club', route: 'about', href: '/about-us' },
+    ],
+  },
+  menu: {
+    route: 'menu',
+    path: '/menu',
+    title: 'Cloud Kitchen Menu: Burgers & Pizza | The Crave Club',
+    description:
+      'Explore The Crave Club menu featuring 20 handcrafted dishes across burgers, sandwiches, loaded fries, stone-baked pizza, pasta, and desserts. Order fresh today.',
+    schemaType: 'Menu',
+    faqs: [
+      {
+        question: 'Do you have vegetarian options on the menu?',
+        answer:
+          'Yes. Use the Vegetarian filter at the top of the menu to view meat-free picks including the Pesto Mozzarella Panini, Cheddar Bomb Loaded Fries, Burrata Margherita Pie, Truffle Garlic Penne Alfredo, Spinach & Ricotta Bake, and desserts.',
+      },
+      {
+        question: 'Are dishes cooked fresh to order?',
+        answer:
+          'Every burger patty is smashed to order on a 450°F flat-top, pizza dough is stretched fresh after 48-hour cold fermentation, and loaded fries are double-fried right before packing.',
+      },
+      {
+        question: 'Can I filter spicy dishes or chef recommendations?',
+        answer:
+          'Yes. You can search by dish name or ingredient and toggle between All Dishes, Vegetarian, Spicy, and Chef’s Pick across all 10 menu chapters.',
+      },
+    ],
+    relatedLinks: [
+      { label: 'Discover Our Latest Offers', route: 'offers', href: '/offers-and-combos' },
+      { label: 'Read Our Food Stories', route: 'blog', href: '/blog' },
+      { label: 'Get in Touch With Us', route: 'contact', href: '/contact-us' },
+    ],
+  },
+  offers: {
+    route: 'offers',
+    path: '/offers-and-combos',
+    title: 'Food Combo Deals & Offers in Mumbai | The Crave Club',
+    description:
+      'Save on meal combos for solo lunches, date nights, families, and office parties at The Crave Club. Use promo codes CRAVE20 or LUNCH15 and enquire online today.',
+    schemaType: 'OfferCatalog',
+    faqs: [
+      {
+        question: 'How do I apply a promo code like CRAVE20 or LUNCH15?',
+        answer:
+          'Click any promo code on this page to copy it, add your chosen combo box to your enquiry list, and mention the code inside your email enquiry notes so our kitchen desk applies the perk.',
+      },
+      {
+        question: 'Do you offer combo boxes for office lunches or house parties?',
+        answer:
+          'Yes. Our Office & Party Spread serves 6 to 8 guests with smash burgers, stone-baked pizzas, large loaded fries, garlic bread, and assorted desserts, saving 25% compared to individual items.',
+      },
+      {
+        question: 'When is the Late-Night Fries & Brownie Drop available?',
+        answer:
+          'The ₹699 weekend drop runs every Friday through Sunday from 7:00 PM to 11:30 PM, featuring Peri-Peri Smash Fries, two Biscoff Swirl Blondie Brownies, and two Sparkling Blood Orange Fizzes.',
+      },
+    ],
+    relatedLinks: [
+      { label: 'Explore Our Food Menu', route: 'menu', href: '/menu' },
+      { label: 'Learn About Crave Club', route: 'about', href: '/about-us' },
+      { label: 'Get in Touch With Us', route: 'contact', href: '/contact-us' },
+    ],
+  },
+  about: {
+    route: 'about',
+    path: '/about-us',
+    title: 'About The Crave Club | Craft Cloud Kitchen in Mumbai',
+    description:
+      'Meet the chefs behind The Crave Club, our 48-hour cold-fermented pizza dough, 450°F smash burgers, and delivery-first kitchen standards. Read our story today.',
+    schemaType: 'AboutPage',
+    faqs: [
+      {
+        question: 'What makes The Crave Club different from a regular takeaway kitchen?',
+        answer:
+          'We design every recipe and package specifically for travel—using 48-hour cold-fermented dough, vented fry boxes, separate sauce cups, and tamper-sealed thermal sleeves so food arrives crisp and hot.',
+      },
+      {
+        question: 'Where are your sauces and dough made?',
+        answer:
+          'All sauces, roasted garlic confit butter, cold-fermented pizza dough balls, and layered tiramisu trays are prepared in small batches inside our Lower Parel kitchen each morning.',
+      },
+      {
+        question: 'Who leads The Crave Club kitchen team?',
+        answer:
+          'Executive Chef Aarav Mehta oversees the menu and griddle craft, Head Pastry Chef Nadia Kapoor leads desserts and beverages, and Operations Lead Rohan Deshmukh manages packaging and dispatch.',
+      },
+    ],
+    relatedLinks: [
+      { label: 'Explore Our Food Menu', route: 'menu', href: '/menu' },
+      { label: 'Get in Touch With Us', route: 'contact', href: '/contact-us' },
+      { label: 'Read Our Food Stories', route: 'blog', href: '/blog' },
+    ],
+  },
+  contact: {
+    route: 'contact',
+    path: '/contact-us',
+    title: 'Contact The Crave Club | Lower Parel Delivery & Help',
+    description:
+      'Call our Lower Parel kitchen desk, check Mumbai delivery zones and ETAs, or send catering and order enquiries directly. Reach The Crave Club team right now.',
+    schemaType: 'ContactPage',
+    faqs: [
+      {
+        question: 'Which Mumbai areas does The Crave Club deliver to?',
+        answer:
+          'We deliver within an 8 km radius from our Kamala Mills hub in Lower Parel, covering Lower Parel (14 mins), Worli Sea Face (18 mins), Prabhadevi (21 mins), and Nariman Point (28 mins).',
+      },
+      {
+        question: 'Is free delivery available?',
+        answer:
+          'Yes. Delivery is free on orders over ₹499 to Lower Parel and Worli Sea Face, with a ₹30 flat fee for Prabhadevi and ₹40 flat fee for Nariman Point.',
+      },
+      {
+        question: 'Can I pick up my order directly from the Lower Parel kitchen?',
+        answer:
+          'Yes. Express 10-minute curbside takeaway pickup is available at Gate 2, Bay 22, Kamala Mills Compound, Lower Parel, Mumbai 400013.',
+      },
+    ],
+    relatedLinks: [
+      { label: 'Explore Our Food Menu', route: 'menu', href: '/menu' },
+      { label: 'Discover Our Latest Offers', route: 'offers', href: '/offers-and-combos' },
+      { label: 'Learn About Crave Club', route: 'about', href: '/about-us' },
+    ],
+  },
+  blog: {
+    route: 'blog',
+    path: '/blog',
+    title: 'Food Blog & Kitchen Stories | The Crave Club Journal',
+    description:
+      'Read The Crave Club blog for smash burger craft, crispy fries packaging notes, pizza fermentation tips, and pairing guides straight from our chefs. Dive in now.',
+    schemaType: 'Blog',
+    faqs: [
+      {
+        question: 'What is the best way to reheat pizza and loaded fries at home?',
+        answer:
+          'Re-crisp loaded fries and garlic bread in an air fryer at 375°F for 3 minutes, and warm leftover stone-baked pizza slices in a covered cast-iron skillet over medium-low heat for 4 minutes.',
+      },
+      {
+        question: 'Why does The Crave Club cold-ferment pizza dough for 48 hours?',
+        answer:
+          'Slow fermentation in the walk-in cooler develops deeper flavour and airy gluten structure, resulting in blistered edges that stay crisp from our deck oven to your table.',
+      },
+      {
+        question: 'What does the Weekly Crave Dispatch newsletter include?',
+        answer:
+          'One concise email each week covering weekend flash combos, limited dessert batches, sauce notes, and behind-the-scenes recipes from our kitchen team.',
+      },
+    ],
+    relatedLinks: [
+      { label: 'Explore Our Food Menu', route: 'menu', href: '/menu' },
+      { label: 'Discover Our Latest Offers', route: 'offers', href: '/offers-and-combos' },
+      { label: 'Learn About Crave Club', route: 'about', href: '/about-us' },
+    ],
+  },
+};
+
+function upsertMeta(selector: string, attrs: Record<string, string>) {
+  let el = document.head.querySelector(selector);
+  if (!el) {
+    el = document.createElement('meta');
+    document.head.appendChild(el);
+  }
+  for (const [key, value] of Object.entries(attrs)) {
+    el.setAttribute(key, value);
+  }
+}
+
+function upsertLink(rel: string, href: string) {
+  let el = document.head.querySelector(`link[rel="${rel}"]`);
+  if (!el) {
+    el = document.createElement('link');
+    el.setAttribute('rel', rel);
+    document.head.appendChild(el);
+  }
+  el.setAttribute('href', href);
+}
+
+export function applySeoForRoute(route: PageRoute): void {
+  if (typeof document === 'undefined' || typeof window === 'undefined') return;
+
+  const config = PAGE_SEO[route];
+  const canonicalUrl = `${window.location.origin}${config.path}`;
+
+  document.title = config.title;
+
+  upsertMeta('meta[name="description"]', {
+    name: 'description',
+    content: config.description,
+  });
+  upsertMeta('meta[property="og:type"]', {
+    property: 'og:type',
+    content: 'website',
+  });
+  upsertMeta('meta[property="og:site_name"]', {
+    property: 'og:site_name',
+    content: 'The Crave Club',
+  });
+  upsertMeta('meta[property="og:title"]', {
+    property: 'og:title',
+    content: config.title,
+  });
+  upsertMeta('meta[property="og:description"]', {
+    property: 'og:description',
+    content: config.description,
+  });
+  upsertMeta('meta[property="og:url"]', {
+    property: 'og:url',
+    content: canonicalUrl,
+  });
+  upsertMeta('meta[name="twitter:card"]', {
+    name: 'twitter:card',
+    content: 'summary_large_image',
+  });
+  upsertMeta('meta[name="twitter:title"]', {
+    name: 'twitter:title',
+    content: config.title,
+  });
+  upsertMeta('meta[name="twitter:description"]', {
+    name: 'twitter:description',
+    content: config.description,
+  });
+
+  upsertLink('canonical', canonicalUrl);
+
+  const schemaGraph = [
+    {
+      '@type': 'Restaurant',
+      name: 'The Crave Club',
+      url: window.location.origin,
+      servesCuisine: ['American', 'Italian', 'Burgers', 'Pizza', 'Pasta', 'Desserts'],
+      priceRange: '₹₹',
+      address: {
+        '@type': 'PostalAddress',
+        streetAddress: 'Bay 22, Kamala Mills Compound, Senapati Bapat Marg, Lower Parel',
+        addressLocality: 'Mumbai',
+        addressRegion: 'MH',
+        postalCode: '400013',
+        addressCountry: 'IN',
+      },
+      openingHours: ['Mo-Th 11:00-23:30', 'Fr-Su 11:00-01:00'],
+      email: 'craveclub.lowerparel@gmail.com',
+    },
+    {
+      '@type': 'FAQPage',
+      mainEntity: config.faqs.map((item) => ({
+        '@type': 'Question',
+        name: item.question,
+        acceptedAnswer: {
+          '@type': 'Answer',
+          text: item.answer,
+        },
+      })),
+    },
+  ];
+
+  const jsonLdId = 'crave-club-jsonld';
+  let script = document.getElementById(jsonLdId) as HTMLScriptElement | null;
+  if (!script) {
+    script = document.createElement('script');
+    script.id = jsonLdId;
+    script.type = 'application/ld+json';
+    document.head.appendChild(script);
+  }
+  script.textContent = JSON.stringify({
+    '@context': 'https://schema.org',
+    '@graph': schemaGraph,
+  });
+}

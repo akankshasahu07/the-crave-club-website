@@ -1,6 +1,8 @@
 import React, { useState } from 'react';
 import { ArrowRight, Mail, Menu, X } from 'lucide-react';
 import { BrandEmblem } from '../components/BrandEmblem';
+import { FaqSection } from '../components/FaqSection';
+import { PAGE_SEO } from '../data/seoData';
 import { OFFERS_PAGE_LOGO_URL, type PageRoute } from '../data/pagesData';
 
 interface BlogPageProps {
@@ -195,7 +197,7 @@ export const BlogPage: React.FC<BlogPageProps> = ({
               About Us
             </button>
             <a
-              href="#top"
+              href="/blog"
               aria-current="page"
               onClick={(e) => {
                 e.preventDefault();
@@ -281,7 +283,7 @@ export const BlogPage: React.FC<BlogPageProps> = ({
               About Us
             </button>
             <a
-              href="#top"
+              href="/blog"
               onClick={(e) => {
                 e.preventDefault();
                 setMobileOpen(false);
@@ -331,8 +333,11 @@ export const BlogPage: React.FC<BlogPageProps> = ({
             <div className="lg:col-span-7 relative rounded-[24px] overflow-hidden shadow-lg h-72 sm:h-96 lg:h-[420px]">
               <img
                 src={COVER_STORY_IMAGE}
-                alt="Double smash burger with crisp lace edges"
+                alt="Double smash burger with crisp lace edges seared fresh at The Crave Club"
                 referrerPolicy="no-referrer"
+                loading="eager"
+                decoding="async"
+                fetchPriority="high"
                 className="w-full h-full object-cover"
               />
               <span
@@ -439,6 +444,8 @@ export const BlogPage: React.FC<BlogPageProps> = ({
                       src={post.image}
                       alt={post.imageAlt}
                       referrerPolicy="no-referrer"
+                      loading="lazy"
+                      decoding="async"
                       className="w-full h-52 object-cover"
                     />
                     <span className="absolute top-3 left-3 px-3 py-1 rounded-full bg-brand-navy/90 text-brand-cream text-[12px] font-semibold tracking-[0.3px]">
@@ -573,6 +580,16 @@ export const BlogPage: React.FC<BlogPageProps> = ({
             </div>
           </div>
         </section>
+
+        <FaqSection
+          heading="Kitchen Craft & Reheating FAQ"
+          subtitle="Answers from our chefs on reheating leftovers, fermentation, and weekly dispatches."
+          items={PAGE_SEO.blog.faqs}
+          relatedLinks={PAGE_SEO.blog.relatedLinks}
+          onNavigate={navClick}
+          variant="light"
+          displayFontVar="var(--font-blog-display)"
+        />
       </main>
 
       {/* Footer */}
@@ -583,8 +600,10 @@ export const BlogPage: React.FC<BlogPageProps> = ({
               {!logoError ? (
                 <img
                   src={OFFERS_PAGE_LOGO_URL}
-                  alt="The Crave Club"
+                  alt="The Crave Club cloud kitchen logo"
                   referrerPolicy="no-referrer"
+                  loading="lazy"
+                  decoding="async"
                   onError={() => setLogoError(true)}
                   className="h-10 w-auto object-contain shrink-0"
                 />
@@ -636,7 +655,7 @@ export const BlogPage: React.FC<BlogPageProps> = ({
                 About Us
               </button>
               <a
-                href="#top"
+                href="/blog"
                 onClick={(e) => {
                   e.preventDefault();
                   window.scrollTo({ top: 0, behavior: 'smooth' });

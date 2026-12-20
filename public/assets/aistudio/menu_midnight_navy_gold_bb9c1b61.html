@@ -1,0 +1,794 @@
+<!DOCTYPE html><html lang="en" class="dark"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Menu — Culinary Magazine | The Crave Club</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            'mag-obsidian': '#071326',
+            'mag-roast': '#0D2240',
+            'mag-charcoal': '#152E52',
+            'mag-elevated': '#1D3B66',
+            'mag-ivory': '#FDF6EC',
+            'mag-sand': '#B8C7DE',
+            'mag-gold': '#F9B21A',
+            'mag-gold-hover': '#FFC645',
+            'mag-crimson': '#C00001',
+            'mag-border': 'rgba(253, 246, 236, 0.16)',
+          },
+          fontFamily: {
+            display: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+            headline: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+            title: ['"Plus Jakarta Sans"', 'sans-serif'],
+            body: ['"Plus Jakarta Sans"', 'sans-serif'],
+            label: ['"Plus Jakarta Sans"', 'sans-serif'],
+            mono: ['"Fragment Mono"', 'monospace'],
+          },
+        },
+      },
+    };
+  </script>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Fragment+Mono&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-mag-obsidian text-mag-ivory font-body antialiased selection:bg-mag-gold selection:text-mag-obsidian">
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Editorial Top Strip -->
+    <div class="bg-mag-roast border-b border-mag-border py-2 px-6 text-center">
+      <p class="font-mono text-xs tracking-widest uppercase text-mag-sand flex items-center justify-center gap-3 flex-wrap">
+        <span class="inline-block w-2 h-2 rounded-full bg-mag-gold"></span>
+        <span>Issue No. 04 • Kitchen Open 11:00 AM – 11:30 PM • Direct Email &amp; Catering Enquiries</span>
+      </p>
+    </div>
+
+    <!-- Masthead Header -->
+    <header class="sticky top-0 z-40 bg-mag-obsidian/95 backdrop-blur-md border-b border-mag-border">
+      <div class="max-w-7xl mx-auto px-6 lg:px-12 py-4 flex items-center justify-between gap-4">
+        <a href="../home-editorial/HomeEditorial.html" class="flex items-center gap-3 shrink-0 focus-visible:outline focus-visible:outline-2 focus-visible:outline-mag-gold rounded">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrCHetAqq-sYDkW5qvfK7y2OP64ks9dvzgkXkzLSfY9usqBsmRp95sQ6p8hQKtkT9h9AwmFmdCMnDe7KFmL6kUk72uHilI3C0ojbEd5MQVARuxjd9E57PQCwoJt_HvTzn2-tTpVQ1gWDSDvBpVrdES87d_37KeDnKkshCKaEy8_-HE1mdtsHTEzIGDwrtyu2RuguOxMY9ELeZyihCxcQjG-3XQJaoq6mkzYhzk0lvz6TNqY58kM98tzE5Og" alt="The Crave Club Logo" class="h-11 w-auto object-contain">
+          <div class="hidden sm:flex flex-col">
+            <span class="font-display text-xl font-bold tracking-tight text-mag-ivory leading-none">The Crave Club</span>
+            <span class="font-mono text-[11px] uppercase tracking-widest text-mag-gold mt-1">Culinary Journal</span>
+          </div>
+        </a>
+
+        <nav aria-label="Main navigation" class="hidden lg:flex items-center gap-7">
+          <a href="../home-editorial/HomeEditorial.html" class="font-label text-sm font-medium text-mag-sand hover:text-mag-ivory transition-colors pb-1">Home</a>
+          <a href="#top" aria-current="page" class="font-label text-sm font-semibold text-mag-gold border-b border-mag-gold pb-1">Menu</a>
+          <a href="../offers/OffersAndCombos.html" class="font-label text-sm font-medium text-mag-sand hover:text-mag-ivory transition-colors pb-1">Offers &amp; Combos</a>
+          <a href="../about/AboutUs.html" class="font-label text-sm font-medium text-mag-sand hover:text-mag-ivory transition-colors pb-1">About Us</a>
+          <a href="../blog/Blog.html" class="font-label text-sm font-medium text-mag-sand hover:text-mag-ivory transition-colors pb-1">Blog</a>
+          <a href="../contact/ContactUs.html" class="font-label text-sm font-medium text-mag-sand hover:text-mag-ivory transition-colors pb-1">Contact Us</a>
+        </nav>
+
+        <div class="flex items-center gap-3">
+          <a href="#enquiry-ledger" class="inline-flex items-center justify-center gap-2 px-4 sm:px-5 py-2.5 rounded-full bg-mag-gold text-mag-obsidian font-label text-sm font-bold hover:bg-mag-gold-hover transition-colors">
+            <span class="material-symbols-outlined text-base" aria-hidden="true">mail</span>
+            <span>Order Enquiry</span>
+            <span id="enquiry-count-badge" role="status" class="inline-flex items-center justify-center min-w-6 h-6 px-2 rounded-full bg-mag-obsidian text-mag-ivory font-mono text-xs font-bold tabular-nums">
+              <span id="enquiry-count-text">2</span>
+            </span>
+          </a>
+          <button id="mobile-menu-btn" type="button" aria-label="Toggle navigation menu" aria-expanded="false" class="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded-full bg-mag-charcoal text-mag-ivory border border-mag-border">
+            <span class="material-symbols-outlined text-xl" aria-hidden="true">menu</span>
+          </button>
+        </div>
+      </div>
+
+      <nav id="mobile-nav" hidden aria-label="Mobile navigation" class="lg:hidden border-t border-mag-border bg-mag-roast px-6 py-4 flex flex-col gap-2">
+        <a href="../home-editorial/HomeEditorial.html" class="font-label text-sm text-mag-sand py-1.5">Home</a>
+        <a href="#top" class="font-label text-sm font-semibold text-mag-gold py-1.5">Menu</a>
+        <a href="../offers/OffersAndCombos.html" class="font-label text-sm text-mag-sand py-1.5">Offers &amp; Combos</a>
+        <a href="../about/AboutUs.html" class="font-label text-sm text-mag-sand py-1.5">About Us</a>
+        <a href="../blog/Blog.html" class="font-label text-sm text-mag-sand py-1.5">Blog</a>
+        <a href="../contact/ContactUs.html" class="font-label text-sm text-mag-sand py-1.5">Contact Us</a>
+      </nav>
+    </header>
+
+    <main id="top" class="flex-1">
+
+      <!-- FULL-BLEED MAGAZINE COVER HERO -->
+      <section class="relative w-full min-h-[540px] lg:min-h-[640px] flex items-end overflow-hidden border-b border-mag-border">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrBwzlAKtorswdrTFjgp4lj9eMLIPbkNCihoyoKFEA1MKokA6Fukn0ug8hQzotiZfnsaqgsaVSsEDy7UHUuyGc0U2hdUAq2LW-Xhj6O3mblaR163XmnwoJgo4Xk-ogHZ3ppzsBeTe-s8u0lgRPuZehHAo4rj7P0K0avbQNGewes55SkYzP1C_f-LrAUdwb5NVZIwxTt3dMJtk3h4tkdN1cftvp3kct1moNQVelbjIFgomuPUpA" alt="The Crave Club signature culinary feast spread" class="absolute inset-0 w-full h-full object-cover object-center contrast-105">
+        <div class="absolute inset-0 bg-gradient-to-t from-mag-obsidian via-mag-obsidian/70 to-mag-obsidian/25"></div>
+        <div class="absolute inset-0 bg-gradient-to-r from-mag-obsidian/90 via-mag-obsidian/45 to-transparent"></div>
+
+        <div class="relative z-10 w-full max-w-7xl mx-auto px-6 lg:px-12 py-12 lg:py-20 grid grid-cols-1 lg:grid-cols-12 gap-8 items-end">
+          <div class="lg:col-span-8 flex flex-col gap-4">
+            <div class="flex items-center gap-3">
+              <span class="font-mono text-xs uppercase tracking-widest text-mag-gold">The Tasting Issue</span>
+              <span class="h-px w-10 bg-mag-gold/60"></span>
+              <span class="font-mono text-xs uppercase tracking-widest text-mag-sand">10 Chapters • 20 Dishes</span>
+            </div>
+            <h1 class="font-display text-5xl sm:text-6xl lg:text-7xl font-bold text-mag-ivory leading-none tracking-tight">
+              Ten Crave-Worthy <span class="italic font-medium text-mag-gold">Categories</span>, Cooked to Order.
+            </h1>
+            <p class="font-body text-base sm:text-lg text-mag-sand max-w-2xl leading-relaxed">
+              An editorial tasting guide to our cloud kitchen—from double-seared smash burgers and 48-hour fermented stone-baked pies to truffle-kissed pastas and dark chocolate desserts.
+            </p>
+          </div>
+          <div class="lg:col-span-4 flex flex-wrap lg:justify-end gap-3">
+            <a href="#chapters" class="inline-flex items-center gap-2 px-6 py-3.5 rounded-full bg-mag-gold text-mag-obsidian font-label text-sm font-bold hover:bg-mag-gold-hover transition-colors">
+              <span>Read the Menu</span>
+              <span class="material-symbols-outlined text-base" aria-hidden="true">south</span>
+            </a>
+            <a href="../offers/OffersAndCombos.html" class="inline-flex items-center gap-2 px-6 py-3.5 rounded-full border border-mag-ivory/30 bg-mag-obsidian/60 text-mag-ivory font-label text-sm font-semibold hover:border-mag-gold hover:text-mag-gold transition-colors">
+              <span>Combo Editions</span>
+              <span class="material-symbols-outlined text-base" aria-hidden="true">east</span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- STICKY EDITORIAL FILTER & CHAPTER INDEX -->
+      <section id="chapters" class="bg-mag-roast border-b border-mag-border">
+        <div class="max-w-7xl mx-auto px-6 lg:px-12 py-6 flex flex-col gap-5">
+          <div class="flex flex-col md:flex-row items-stretch md:items-center justify-between gap-4">
+            <label class="relative flex items-center flex-1 max-w-md">
+              <span aria-hidden="true" class="material-symbols-outlined text-lg text-mag-sand absolute left-4 pointer-events-none">search</span>
+              <input id="menu-search" type="search" placeholder="Search dishes, ingredients, or courses..." aria-label="Search menu items" class="w-full rounded-full border border-mag-border bg-mag-charcoal pl-11 pr-4 py-2.5 text-sm text-mag-ivory placeholder:text-mag-sand/70 focus:border-mag-gold focus:ring-1 focus:ring-mag-gold">
+            </label>
+
+            <div class="flex flex-wrap items-center gap-2" role="group" aria-label="Dietary and highlight filters">
+              <button type="button" data-tag="All" aria-pressed="true" class="tag-chip px-4 py-2 rounded-full bg-mag-gold text-mag-obsidian font-label text-xs font-bold tracking-wide transition-colors">All Dishes</button>
+              <button type="button" data-tag="Vegetarian" aria-pressed="false" class="tag-chip px-4 py-2 rounded-full bg-mag-charcoal text-mag-ivory border border-mag-border hover:border-mag-gold font-label text-xs font-semibold tracking-wide transition-colors">Vegetarian</button>
+              <button type="button" data-tag="Spicy" aria-pressed="false" class="tag-chip px-4 py-2 rounded-full bg-mag-charcoal text-mag-ivory border border-mag-border hover:border-mag-gold font-label text-xs font-semibold tracking-wide transition-colors">Spicy</button>
+              <button type="button" data-tag="Chef&#39;s Pick" aria-pressed="false" class="tag-chip px-4 py-2 rounded-full bg-mag-charcoal text-mag-ivory border border-mag-border hover:border-mag-gold font-label text-xs font-semibold tracking-wide transition-colors">Chef&#39;s Pick</button>
+            </div>
+          </div>
+
+          <div id="category-filters" class="flex flex-wrap items-center gap-2 pt-2 border-t border-mag-border" role="group" aria-label="Menu chapters">
+            <button data-category="All" aria-pressed="true" type="button" class="category-chip px-3.5 py-1.5 rounded-full bg-mag-ivory text-mag-obsidian font-mono text-xs font-bold transition-colors">All 10 Chapters</button>
+            <button data-category="Burgers" aria-pressed="false" type="button" class="category-chip px-3.5 py-1.5 rounded-full bg-mag-charcoal text-mag-sand border border-mag-border hover:text-mag-ivory hover:border-mag-gold font-mono text-xs transition-colors">01 Burgers</button>
+            <button data-category="Sandwiches" aria-pressed="false" type="button" class="category-chip px-3.5 py-1.5 rounded-full bg-mag-charcoal text-mag-sand border border-mag-border hover:text-mag-ivory hover:border-mag-gold font-mono text-xs transition-colors">02 Sandwiches</button>
+            <button data-category="Loaded Fries" aria-pressed="false" type="button" class="category-chip px-3.5 py-1.5 rounded-full bg-mag-charcoal text-mag-sand border border-mag-border hover:text-mag-ivory hover:border-mag-gold font-mono text-xs transition-colors">03 Loaded Fries</button>
+            <button data-category="Garlic Bread" aria-pressed="false" type="button" class="category-chip px-3.5 py-1.5 rounded-full bg-mag-charcoal text-mag-sand border border-mag-border hover:text-mag-ivory hover:border-mag-gold font-mono text-xs transition-colors">04 Garlic Bread</button>
+            <button data-category="Pizza" aria-pressed="false" type="button" class="category-chip px-3.5 py-1.5 rounded-full bg-mag-charcoal text-mag-sand border border-mag-border hover:text-mag-ivory hover:border-mag-gold font-mono text-xs transition-colors">05 Pizza</button>
+            <button data-category="Pasta" aria-pressed="false" type="button" class="category-chip px-3.5 py-1.5 rounded-full bg-mag-charcoal text-mag-sand border border-mag-border hover:text-mag-ivory hover:border-mag-gold font-mono text-xs transition-colors">06 Pasta</button>
+            <button data-category="Lasagna" aria-pressed="false" type="button" class="category-chip px-3.5 py-1.5 rounded-full bg-mag-charcoal text-mag-sand border border-mag-border hover:text-mag-ivory hover:border-mag-gold font-mono text-xs transition-colors">07 Lasagna</button>
+            <button data-category="Beverages" aria-pressed="false" type="button" class="category-chip px-3.5 py-1.5 rounded-full bg-mag-charcoal text-mag-sand border border-mag-border hover:text-mag-ivory hover:border-mag-gold font-mono text-xs transition-colors">08 Beverages</button>
+            <button data-category="Tiramisu" aria-pressed="false" type="button" class="category-chip px-3.5 py-1.5 rounded-full bg-mag-charcoal text-mag-sand border border-mag-border hover:text-mag-ivory hover:border-mag-gold font-mono text-xs transition-colors">09 Tiramisu</button>
+            <button data-category="Brownies" aria-pressed="false" type="button" class="category-chip px-3.5 py-1.5 rounded-full bg-mag-charcoal text-mag-sand border border-mag-border hover:text-mag-ivory hover:border-mag-gold font-mono text-xs transition-colors">10 Brownies</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- CHAPTER 01: BURGERS — Full-Bleed Asymmetric Split Feature -->
+      <section class="chapter-section border-b border-mag-border bg-mag-obsidian">
+        <div class="grid grid-cols-1 lg:grid-cols-12 items-stretch">
+          <div class="lg:col-span-7 relative min-h-[380px] lg:min-h-[560px] overflow-hidden">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCZ4JqzcU4UosCg0CSttOop8sHp6gwri81StyPL-6JtOroKh_lMHuz4fGR8i-i4QAjFjljmIi8MS-sBpKeT_J5-XoTUlZgrhUDHMmzZpWeDIMuPq_Rc5Rb5PBBoabT2tJgMVALx89wkFyc8UY-GLjHyW4_hZyHGlKw3ioTaMHdw3A-qALU9gfXE1abWkfr0bfdeHl_iT86cFXi5E_KOP1i4f0_rDbKw3AxHPUyIN0QGOPW9jx8" alt="Double Smash Classic burger" class="w-full h-full object-cover">
+            <div class="absolute inset-0 bg-gradient-to-t from-mag-obsidian/80 via-transparent to-transparent"></div>
+            <div class="absolute bottom-6 left-6 lg:bottom-10 lg:left-10">
+              <span class="inline-block px-3 py-1 rounded-full bg-mag-gold text-mag-obsidian font-mono text-xs font-bold uppercase tracking-widest mb-2">Cover Feature • 01</span>
+              <p class="font-display text-2xl sm:text-3xl italic text-mag-ivory">Seared on cast iron at 450°F for lace-crisp edges.</p>
+            </div>
+          </div>
+
+          <div class="lg:col-span-5 p-8 lg:p-14 flex flex-col justify-between gap-8 bg-mag-roast">
+            <div>
+              <span class="font-mono text-xs uppercase tracking-widest text-mag-gold">Chapter 01 / Burgers</span>
+              <h2 class="font-display text-4xl lg:text-5xl font-bold text-mag-ivory mt-2">The Griddle &amp; Brioche</h2>
+            </div>
+
+            <div class="flex flex-col divide-y divide-mag-border">
+              <article data-dish-category="Burgers" data-dish-tag="Chef&#39;s Pick" data-dish-name="Double Smash Classic" data-dish-price="13.50" class="dish-card py-6 first:pt-0 flex flex-col gap-3">
+                <div class="flex items-center justify-between gap-4">
+                  <h3 class="font-display text-2xl font-bold text-mag-ivory">Double Smash Classic</h3>
+                  <span class="font-mono text-base font-bold text-mag-gold tabular-nums shrink-0">$13.50</span>
+                </div>
+                <p class="font-body text-sm text-mag-sand leading-relaxed">Two seared beef patties, aged cheddar, house pickles, and smoky club sauce on toasted brioche.</p>
+                <div class="flex items-center justify-between pt-1">
+                  <span class="px-3 py-1 rounded-full bg-mag-gold/15 border border-mag-gold/40 text-mag-gold font-mono text-xs">Chef&#39;s Pick</span>
+                  <button type="button" class="add-enquiry-btn inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-mag-ivory text-mag-obsidian font-label text-xs font-bold hover:bg-mag-gold transition-colors">
+                    <span>Add to Enquiry</span>
+                    <span class="material-symbols-outlined text-sm" aria-hidden="true">add</span>
+                  </button>
+                </div>
+              </article>
+
+              <article data-dish-category="Burgers" data-dish-tag="Spicy" data-dish-name="Nashville Hot Crunch Burger" data-dish-price="14.00" class="dish-card py-6 last:pb-0 flex flex-col gap-3">
+                <div class="flex items-center justify-between gap-4">
+                  <h3 class="font-display text-2xl font-bold text-mag-ivory">Nashville Hot Crunch Burger</h3>
+                  <span class="font-mono text-base font-bold text-mag-gold tabular-nums shrink-0">$14.00</span>
+                </div>
+                <p class="font-body text-sm text-mag-sand leading-relaxed">Crispy spiced chicken thigh, chili oil glaze, tangy slaw, and dill pickles on buttered brioche.</p>
+                <div class="flex items-center justify-between pt-1">
+                  <span class="px-3 py-1 rounded-full bg-mag-crimson text-white font-mono text-xs font-semibold">Spicy</span>
+                  <button type="button" class="add-enquiry-btn inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-mag-ivory text-mag-obsidian font-label text-xs font-bold hover:bg-mag-gold transition-colors">
+                    <span>Add to Enquiry</span>
+                    <span class="material-symbols-outlined text-sm" aria-hidden="true">add</span>
+                  </button>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CHAPTER 02: SANDWICHES — Reversed Editorial Spread -->
+      <section class="chapter-section border-b border-mag-border bg-mag-obsidian">
+        <div class="grid grid-cols-1 lg:grid-cols-12 items-stretch">
+          <div class="lg:col-span-5 order-2 lg:order-1 p-8 lg:p-14 flex flex-col justify-between gap-8 bg-mag-obsidian">
+            <div>
+              <span class="font-mono text-xs uppercase tracking-widest text-mag-gold">Chapter 02 / Sandwiches</span>
+              <h2 class="font-display text-4xl lg:text-5xl font-bold text-mag-ivory mt-2">Sourdough &amp; Ciabatta</h2>
+              <blockquote class="mt-4 pl-4 border-l-2 border-mag-gold font-display italic text-lg text-mag-sand">
+                “Layered for structural crunch—golden sourdough toasted in herb butter.”
+              </blockquote>
+            </div>
+
+            <div class="flex flex-col divide-y divide-mag-border">
+              <article data-dish-category="Sandwiches" data-dish-tag="Chef&#39;s Pick" data-dish-name="Crispy Chicken Club Melt" data-dish-price="12.00" class="dish-card py-6 first:pt-0 flex flex-col gap-3">
+                <div class="flex items-center justify-between gap-4">
+                  <h3 class="font-display text-2xl font-bold text-mag-ivory">Crispy Chicken Club Melt</h3>
+                  <span class="font-mono text-base font-bold text-mag-gold tabular-nums shrink-0">$12.00</span>
+                </div>
+                <p class="font-body text-sm text-mag-sand leading-relaxed">Buttermilk-fried chicken breast, smoked turkey bacon, provolone, and herb aioli on toasted sourdough.</p>
+                <div class="flex items-center justify-between pt-1">
+                  <span class="px-3 py-1 rounded-full bg-mag-gold/15 border border-mag-gold/40 text-mag-gold font-mono text-xs">Chef&#39;s Pick</span>
+                  <button type="button" class="add-enquiry-btn inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-mag-ivory text-mag-obsidian font-label text-xs font-bold hover:bg-mag-gold transition-colors">
+                    <span>Add to Enquiry</span>
+                    <span class="material-symbols-outlined text-sm" aria-hidden="true">add</span>
+                  </button>
+                </div>
+              </article>
+
+              <article data-dish-category="Sandwiches" data-dish-tag="Vegetarian" data-dish-name="Pesto Mozzarella Panini" data-dish-price="11.25" class="dish-card py-6 last:pb-0 flex flex-col gap-3">
+                <div class="flex items-center justify-between gap-4">
+                  <h3 class="font-display text-2xl font-bold text-mag-ivory">Pesto Mozzarella Panini</h3>
+                  <span class="font-mono text-base font-bold text-mag-gold tabular-nums shrink-0">$11.25</span>
+                </div>
+                <p class="font-body text-sm text-mag-sand leading-relaxed">Fresh basil pesto, melted mozzarella, roasted heirloom tomatoes, and balsamic glaze on ciabatta.</p>
+                <div class="flex items-center justify-between pt-1">
+                  <span class="px-3 py-1 rounded-full bg-mag-charcoal border border-mag-border text-mag-sand font-mono text-xs">Vegetarian</span>
+                  <button type="button" class="add-enquiry-btn inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-mag-ivory text-mag-obsidian font-label text-xs font-bold hover:bg-mag-gold transition-colors">
+                    <span>Add to Enquiry</span>
+                    <span class="material-symbols-outlined text-sm" aria-hidden="true">add</span>
+                  </button>
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <div class="lg:col-span-7 order-1 lg:order-2 relative min-h-[380px] lg:min-h-[560px] overflow-hidden">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrA8MBzSd9c4Tlz1d-H60kDNgpcRnx2e8VUgwyofVKqmBVYXMb8kkgjSTYMVewcC2zd2EA8AtCSRONwpIQoW-zxTGLSLxDI3SY4g5Y7KCq69S9nUFVHIcmXyueeDMMqDqAOwOkSi4U-QR_JmPzpGwoYUXWaTAO8XULf5KTR2wfmVqV24p0uwTw21ufl2s_KsxKhHW6dDZJ2uS9gYuW81LckWtBICxdSLI7sniKfJ81ldA7uxUf8Kjg" alt="Crispy Chicken Club Melt sandwich" class="w-full h-full object-cover">
+            <div class="absolute inset-0 bg-gradient-to-t from-mag-obsidian/70 via-transparent to-transparent"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CHAPTERS 03 & 04: LOADED FRIES + GARLIC BREAD — Full-Bleed Diptych -->
+      <section class="chapter-section border-b border-mag-border bg-mag-roast">
+        <div class="max-w-7xl mx-auto px-6 lg:px-12 py-14 lg:py-20 grid grid-cols-1 lg:grid-cols-2 gap-10">
+
+          <!-- Chapter 03: Loaded Fries -->
+          <div class="flex flex-col gap-6">
+            <div class="relative h-72 sm:h-80 rounded-2xl overflow-hidden border border-mag-border">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBIu_v6bTKpvnQgvQDUiq0y8wFUzbhhWnfNIjqdlrWV0kbjO0CS8PHaoruzg-0AR5kp702J9ouHj0DolGfRwy3ytr9sUQ4U7VrVE167LOYQgBw9e_m429XzAg9cJnNq4-DPv01HE74u8QnHvjWXrYXath2XRS4AN4DAGp5nnSrKWkPl1ezrhoA7UkCFwd2fKJW6XilulOyDNYYx28njXj4xCdDGCf9QmUTo9JmH_qesKqeQfA" alt="Loaded Fries" class="w-full h-full object-cover">
+              <div class="absolute inset-0 bg-gradient-to-t from-mag-obsidian via-mag-obsidian/80 to-transparent"></div>
+              <div class="absolute bottom-5 left-6 right-6">
+                <span class="font-mono text-xs uppercase tracking-widest text-mag-gold">Chapter 03</span>
+                <h2 class="font-display text-3xl sm:text-4xl font-bold text-mag-ivory">Loaded Fries</h2>
+              </div>
+            </div>
+
+            <div class="flex flex-col divide-y divide-mag-border bg-mag-charcoal rounded-2xl p-6 border border-mag-border">
+              <article data-dish-category="Loaded Fries" data-dish-tag="Vegetarian" data-dish-name="Cheddar Bomb Loaded Fries" data-dish-price="8.75" class="dish-card pb-5 flex flex-col gap-2.5">
+                <div class="flex items-center justify-between gap-4">
+                  <h3 class="font-display text-2xl font-bold text-mag-ivory">Cheddar Bomb Loaded Fries</h3>
+                  <span class="font-mono text-base font-bold text-mag-gold tabular-nums">$8.75</span>
+                </div>
+                <p class="font-body text-sm text-mag-sand">Double-fried skin-on shoestring fries smothered in warm aged cheddar sauce, scallions, and chipotle mayo.</p>
+                <div class="flex items-center justify-between pt-1">
+                  <span class="px-3 py-1 rounded-full bg-mag-roast border border-mag-border text-mag-sand font-mono text-xs">Vegetarian</span>
+                  <button type="button" class="add-enquiry-btn inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-mag-ivory text-mag-obsidian font-label text-xs font-bold hover:bg-mag-gold transition-colors">Add to Enquiry +</button>
+                </div>
+              </article>
+
+              <article data-dish-category="Loaded Fries" data-dish-tag="Spicy" data-dish-name="Peri-Peri Smash Fries" data-dish-price="9.50" class="dish-card pt-5 flex flex-col gap-2.5">
+                <div class="flex items-center justify-between gap-4">
+                  <h3 class="font-display text-2xl font-bold text-mag-ivory">Peri-Peri Smash Fries</h3>
+                  <span class="font-mono text-base font-bold text-mag-gold tabular-nums">$9.50</span>
+                </div>
+                <p class="font-body text-sm text-mag-sand">Crinkle fries dusted with house peri-peri spice, pickled jalapenos, garlic crema, and crispy shallots.</p>
+                <div class="flex items-center justify-between pt-1">
+                  <span class="px-3 py-1 rounded-full bg-mag-crimson text-white font-mono text-xs font-semibold">Spicy</span>
+                  <button type="button" class="add-enquiry-btn inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-mag-ivory text-mag-obsidian font-label text-xs font-bold hover:bg-mag-gold transition-colors">Add to Enquiry +</button>
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <!-- Chapter 04: Garlic Bread -->
+          <div class="flex flex-col gap-6">
+            <div class="relative h-72 sm:h-80 rounded-2xl overflow-hidden border border-mag-border">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCPmQeBLhph37xJXguuHPZjFYSHcem8U___jf4uYjey-0MS_QZ-UJodxgUxDHSVmqndRokOOJ81zpXJwexpcPvb8vmbcgn8Kj0Augi4PASELOGLJ2dXjN6JFK9JPNnfbRhvhm0YSIIymNrKCApasvBp_Ua9-I1oHmXEBrILSj470MRUIwPImwmjGNnbE_eGHkqdywAnPj6diz4ozhdnUV8FgUhvE4BpKDbP3bmXUSJQrrnINFNrnZPnvLlr" alt="Artisan Garlic Bread" class="w-full h-full object-cover">
+              <div class="absolute inset-0 bg-gradient-to-t from-mag-obsidian via-mag-obsidian/80 to-transparent"></div>
+              <div class="absolute bottom-5 left-6 right-6">
+                <span class="font-mono text-xs uppercase tracking-widest text-mag-gold">Chapter 04</span>
+                <h2 class="font-display text-3xl sm:text-4xl font-bold text-mag-ivory">Garlic Bread</h2>
+              </div>
+            </div>
+
+            <div class="flex flex-col divide-y divide-mag-border bg-mag-charcoal rounded-2xl p-6 border border-mag-border">
+              <article data-dish-category="Garlic Bread" data-dish-tag="Vegetarian" data-dish-name="Roasted Garlic Cheese Loaf" data-dish-price="6.50" class="dish-card pb-5 flex flex-col gap-2.5">
+                <div class="flex items-center justify-between gap-4">
+                  <h3 class="font-display text-2xl font-bold text-mag-ivory">Roasted Garlic Cheese Loaf</h3>
+                  <span class="font-mono text-base font-bold text-mag-gold tabular-nums">$6.50</span>
+                </div>
+                <p class="font-body text-sm text-mag-sand">Four thick artisan slices brushed with whipped confit garlic butter, mozzarella, and fresh parsley.</p>
+                <div class="flex items-center justify-between pt-1">
+                  <span class="px-3 py-1 rounded-full bg-mag-roast border border-mag-border text-mag-sand font-mono text-xs">Vegetarian</span>
+                  <button type="button" class="add-enquiry-btn inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-mag-ivory text-mag-obsidian font-label text-xs font-bold hover:bg-mag-gold transition-colors">Add to Enquiry +</button>
+                </div>
+              </article>
+
+              <article data-dish-category="Garlic Bread" data-dish-tag="Spicy" data-dish-name="Chili Herb Pull-Apart Bread" data-dish-price="7.25" class="dish-card pt-5 flex flex-col gap-2.5">
+                <div class="flex items-center justify-between gap-4">
+                  <h3 class="font-display text-2xl font-bold text-mag-ivory">Chili Herb Pull-Apart Bread</h3>
+                  <span class="font-mono text-base font-bold text-mag-gold tabular-nums">$7.25</span>
+                </div>
+                <p class="font-body text-sm text-mag-sand">Warm sourdough knots glazed with roasted garlic, Calabrian chili flakes, and aged parmesan.</p>
+                <div class="flex items-center justify-between pt-1">
+                  <span class="px-3 py-1 rounded-full bg-mag-crimson text-white font-mono text-xs font-semibold">Spicy</span>
+                  <button type="button" class="add-enquiry-btn inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-mag-ivory text-mag-obsidian font-label text-xs font-bold hover:bg-mag-gold transition-colors">Add to Enquiry +</button>
+                </div>
+              </article>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- CHAPTER 05: PIZZA — Full-Bleed Cinema Centerpiece -->
+      <section class="chapter-section border-b border-mag-border bg-mag-obsidian">
+        <div class="relative w-full h-[380px] sm:h-[460px] overflow-hidden">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrBhtCncjnTfJcA_CEW6-64z1x2nUWjvZOhw0ZZEQFNualnuRTpG9PM9qxF3d9PAlqobf0pUhi2uK0s-m9P4GTi2cOFAJWIgAMlog9vXfAoIM0rBOYIfRXk0Nylk39VyfZw-tUBhOHnnqTgb52OBclgnsGr-lpwPl9ctKgpVsy7tB61io6X2iFSOsPY4ZWDDuAT8jXG1tBTFYkMlvkKZsavrOqBKeFuC8x1GkPBX-U1Wxg8D" alt="Stone-Baked Pizza" class="w-full h-full object-cover">
+          <div class="absolute inset-0 bg-gradient-to-t from-mag-obsidian via-mag-obsidian/80 to-transparent"></div>
+          <div class="absolute bottom-8 left-0 right-0 max-w-7xl mx-auto px-6 lg:px-12 flex flex-col sm:flex-row sm:items-end justify-between gap-4">
+            <div>
+              <span class="font-mono text-xs uppercase tracking-widest text-mag-gold">Chapter 05 / Stone-Baked</span>
+              <h2 class="font-display text-4xl sm:text-5xl lg:text-6xl font-bold text-mag-ivory mt-1">48-Hour Fermented Pies</h2>
+            </div>
+            <p class="font-display italic text-xl text-mag-sand max-w-sm">Blistered deck-oven crusts, San Marzano tomatoes, and cold-pressed oil.</p>
+          </div>
+        </div>
+
+        <div class="max-w-7xl mx-auto px-6 lg:px-12 py-10 grid grid-cols-1 md:grid-cols-2 gap-8">
+          <article data-dish-category="Pizza" data-dish-tag="Spicy" data-dish-name="Firehouse Pepperoni Pie" data-dish-price="16.00" class="dish-card p-6 rounded-2xl bg-mag-roast border border-mag-border flex flex-col justify-between gap-4">
+            <div class="flex flex-col gap-2">
+              <div class="flex items-center justify-between gap-4">
+                <h3 class="font-display text-2xl font-bold text-mag-ivory">Firehouse Pepperoni Pie</h3>
+                <span class="font-mono text-base font-bold text-mag-gold tabular-nums">$16.00</span>
+              </div>
+              <p class="font-body text-sm text-mag-sand leading-relaxed">48-hour fermented dough, crushed San Marzano tomatoes, crispy cup pepperoni, and hot honey drizzle.</p>
+            </div>
+            <div class="flex items-center justify-between pt-2 border-t border-mag-border">
+              <span class="px-3 py-1 rounded-full bg-mag-crimson text-white font-mono text-xs font-semibold">Spicy</span>
+              <button type="button" class="add-enquiry-btn inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-mag-ivory text-mag-obsidian font-label text-xs font-bold hover:bg-mag-gold transition-colors">Add to Enquiry +</button>
+            </div>
+          </article>
+
+          <article data-dish-category="Pizza" data-dish-tag="Vegetarian" data-dish-name="Burrata Margherita Pie" data-dish-price="15.00" class="dish-card p-6 rounded-2xl bg-mag-roast border border-mag-border flex flex-col justify-between gap-4">
+            <div class="flex flex-col gap-2">
+              <div class="flex items-center justify-between gap-4">
+                <h3 class="font-display text-2xl font-bold text-mag-ivory">Burrata Margherita Pie</h3>
+                <span class="font-mono text-base font-bold text-mag-gold tabular-nums">$15.00</span>
+              </div>
+              <p class="font-body text-sm text-mag-sand leading-relaxed">Stone-baked blistered crust topped with creamy burrata, sweet basil leaves, and cold-pressed olive oil.</p>
+            </div>
+            <div class="flex items-center justify-between pt-2 border-t border-mag-border">
+              <span class="px-3 py-1 rounded-full bg-mag-charcoal border border-mag-border text-mag-sand font-mono text-xs">Vegetarian</span>
+              <button type="button" class="add-enquiry-btn inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-mag-ivory text-mag-obsidian font-label text-xs font-bold hover:bg-mag-gold transition-colors">Add to Enquiry +</button>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- CHAPTERS 06 & 07: PASTA & LASAGNA — Editorial Tasting Columns -->
+      <section class="chapter-section border-b border-mag-border bg-mag-roast">
+        <div class="max-w-7xl mx-auto px-6 lg:px-12 py-14 lg:py-20 flex flex-col gap-16">
+
+          <!-- Chapter 06: Pasta -->
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+            <div class="lg:col-span-6 relative h-80 lg:h-96 rounded-2xl overflow-hidden border border-mag-border">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCcs4DrSItfY3N2vmaWXE0xVVix5XqGWaFsym42hK_z-Oi1mTOCU2NvXt2oI1AU2aeTcQUcTpXe4z4bhXXzEETC9Xd7tqg6mMf1PnsOlcgoUVif4UM9qvsmB658spRoQnS2g3rPW7Gk9QmQTJyDRxULc55l5kF7iyULHHsdlFBfJtfs-uTBfck-PGvc2R6Qioe_ORreIhtlrjLR0d4K9Y_DZjqBGavdGYz9EQ6RMKHm9hUnew" alt="Bronze-die Pasta" class="w-full h-full object-cover">
+            </div>
+            <div class="lg:col-span-6 flex flex-col gap-6">
+              <div>
+                <span class="font-mono text-xs uppercase tracking-widest text-mag-gold">Chapter 06 / Pasta</span>
+                <h2 class="font-display text-4xl font-bold text-mag-ivory mt-1">Bronze-Die Classics</h2>
+              </div>
+              <div class="flex flex-col divide-y divide-mag-border">
+                <article data-dish-category="Pasta" data-dish-tag="Vegetarian" data-dish-name="Truffle Garlic Penne Alfredo" data-dish-price="14.25" class="dish-card pb-5 flex flex-col gap-2.5">
+                  <div class="flex items-center justify-between gap-4">
+                    <h3 class="font-display text-2xl font-bold text-mag-ivory">Truffle Garlic Penne Alfredo</h3>
+                    <span class="font-mono text-base font-bold text-mag-gold tabular-nums">$14.25</span>
+                  </div>
+                  <p class="font-body text-sm text-mag-sand">Al dente bronze-die penne tossed in roasted garlic cream, aged parmigiano, and cracked black pepper.</p>
+                  <div class="flex items-center justify-between pt-1">
+                    <span class="px-3 py-1 rounded-full bg-mag-charcoal border border-mag-border text-mag-sand font-mono text-xs">Vegetarian</span>
+                    <button type="button" class="add-enquiry-btn inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-mag-ivory text-mag-obsidian font-label text-xs font-bold hover:bg-mag-gold transition-colors">Add to Enquiry +</button>
+                  </div>
+                </article>
+                <article data-dish-category="Pasta" data-dish-tag="Spicy" data-dish-name="Spicy Vodka Rigatoni" data-dish-price="14.75" class="dish-card pt-5 flex flex-col gap-2.5">
+                  <div class="flex items-center justify-between gap-4">
+                    <h3 class="font-display text-2xl font-bold text-mag-ivory">Spicy Vodka Rigatoni</h3>
+                    <span class="font-mono text-base font-bold text-mag-gold tabular-nums">$14.75</span>
+                  </div>
+                  <p class="font-body text-sm text-mag-sand">Silky Calabrian chili tomato cream sauce, caramelized shallots, and toasted garlic breadcrumbs.</p>
+                  <div class="flex items-center justify-between pt-1">
+                    <span class="px-3 py-1 rounded-full bg-mag-crimson text-white font-mono text-xs font-semibold">Spicy</span>
+                    <button type="button" class="add-enquiry-btn inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-mag-ivory text-mag-obsidian font-label text-xs font-bold hover:bg-mag-gold transition-colors">Add to Enquiry +</button>
+                  </div>
+                </article>
+              </div>
+            </div>
+          </div>
+
+          <!-- Chapter 07: Lasagna -->
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+            <div class="lg:col-span-6 order-2 lg:order-1 flex flex-col gap-6">
+              <div>
+                <span class="font-mono text-xs uppercase tracking-widest text-mag-gold">Chapter 07 / Lasagna</span>
+                <h2 class="font-display text-4xl font-bold text-mag-ivory mt-1">Five-Layer Hearth Bakes</h2>
+              </div>
+              <div class="flex flex-col divide-y divide-mag-border">
+                <article data-dish-category="Lasagna" data-dish-tag="Chef&#39;s Pick" data-dish-name="Slow-Simmered Beef Lasagna" data-dish-price="15.50" class="dish-card pb-5 flex flex-col gap-2.5">
+                  <div class="flex items-center justify-between gap-4">
+                    <h3 class="font-display text-2xl font-bold text-mag-ivory">Slow-Simmered Beef Lasagna</h3>
+                    <span class="font-mono text-base font-bold text-mag-gold tabular-nums">$15.50</span>
+                  </div>
+                  <p class="font-body text-sm text-mag-sand">Five layers of fresh pasta sheets, six-hour ragu, creamy bechamel, and blistered mozzarella crust.</p>
+                  <div class="flex items-center justify-between pt-1">
+                    <span class="px-3 py-1 rounded-full bg-mag-gold/15 border border-mag-gold/40 text-mag-gold font-mono text-xs">Chef&#39;s Pick</span>
+                    <button type="button" class="add-enquiry-btn inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-mag-ivory text-mag-obsidian font-label text-xs font-bold hover:bg-mag-gold transition-colors">Add to Enquiry +</button>
+                  </div>
+                </article>
+                <article data-dish-category="Lasagna" data-dish-tag="Vegetarian" data-dish-name="Spinach &amp; Ricotta Bake" data-dish-price="14.50" class="dish-card pt-5 flex flex-col gap-2.5">
+                  <div class="flex items-center justify-between gap-4">
+                    <h3 class="font-display text-2xl font-bold text-mag-ivory">Spinach &amp; Ricotta Bake</h3>
+                    <span class="font-mono text-base font-bold text-mag-gold tabular-nums">$14.50</span>
+                  </div>
+                  <p class="font-body text-sm text-mag-sand">Whipped lemon-nutmeg ricotta, roasted baby spinach, herb marinara, and golden parmesan top.</p>
+                  <div class="flex items-center justify-between pt-1">
+                    <span class="px-3 py-1 rounded-full bg-mag-charcoal border border-mag-border text-mag-sand font-mono text-xs">Vegetarian</span>
+                    <button type="button" class="add-enquiry-btn inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-mag-ivory text-mag-obsidian font-label text-xs font-bold hover:bg-mag-gold transition-colors">Add to Enquiry +</button>
+                  </div>
+                </article>
+              </div>
+            </div>
+            <div class="lg:col-span-6 order-1 lg:order-2 relative h-80 lg:h-96 rounded-2xl overflow-hidden border border-mag-border">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrC4gHCNuDp6ot67hFU9hGs0FZaCyZhUWUUklB8VoF45JD2BI-u-f5j6Zxt-i6M4exy2yKOwg_1dhctHGPFvVDbd31vK_pi7l-iIk9VwcmQZgXIhPoRtktlQj_6vGu15bNJwa9PXYzcrZMCRFFN1uwiJJbwSpI7FRDnRZNMAy96JIplDvk0uerX3SF6wTWTT3fRi3-P3T46Bh20s7lqFAegxHQRhiarY6prVGbuvh6CxiiTefKg6" alt="Slow-Simmered Lasagna" class="w-full h-full object-cover">
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- CHAPTER 08: BEVERAGES — Tasting Flight Bar -->
+      <section class="chapter-section border-b border-mag-border bg-mag-obsidian">
+        <div class="max-w-7xl mx-auto px-6 lg:px-12 py-14 lg:py-16 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+          <div class="lg:col-span-4 relative h-72 rounded-2xl overflow-hidden border border-mag-border">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBkK9jBOU55Q-h3o-bzb323ORlVAEYk8qZ-sIXK4ki56jXrT5qs0ErfdnnuJZj4GPPCwVYgo-XENIUVEla9ZGf3ijw9axf5o074XXqDv7KDpavcRgJODmsSHFqlNk4uf_hakc7qWkNpEo1g3lYtDEdo3yWl8VQ1Bw3XLZM-YJe9C9aQs3OePxvFzFo8M2W5vTKKYjwjZa6AMBM7HbOHkBjza2rHKkiC-MBoUMN3n6d3Z8791SI9cqXi" alt="Craft Beverages" class="w-full h-full object-cover">
+          </div>
+          <div class="lg:col-span-8 flex flex-col gap-6">
+            <div>
+              <span class="font-mono text-xs uppercase tracking-widest text-mag-gold">Chapter 08 / Cellar &amp; Pour</span>
+              <h2 class="font-display text-4xl font-bold text-mag-ivory mt-1">Craft Beverages</h2>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+              <article data-dish-category="Beverages" data-dish-tag="Vegetarian" data-dish-name="Vanilla Bean Cold Brew" data-dish-price="4.75" class="dish-card p-6 rounded-2xl bg-mag-roast border border-mag-border flex flex-col justify-between gap-4">
+                <div class="flex flex-col gap-2">
+                  <div class="flex items-center justify-between gap-4">
+                    <h3 class="font-display text-2xl font-bold text-mag-ivory">Vanilla Bean Cold Brew</h3>
+                    <span class="font-mono text-base font-bold text-mag-gold tabular-nums">$4.75</span>
+                  </div>
+                  <p class="font-body text-sm text-mag-sand">18-hour steeped single-origin cold brew finished with Madagascar vanilla sweet cream.</p>
+                </div>
+                <div class="flex items-center justify-between pt-2 border-t border-mag-border">
+                  <span class="font-mono text-xs text-mag-sand">Chilled 400ml</span>
+                  <button type="button" class="add-enquiry-btn inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-mag-ivory text-mag-obsidian font-label text-xs font-bold hover:bg-mag-gold transition-colors">Add to Enquiry +</button>
+                </div>
+              </article>
+
+              <article data-dish-category="Beverages" data-dish-tag="Vegetarian" data-dish-name="Sparkling Blood Orange Fizz" data-dish-price="4.50" class="dish-card p-6 rounded-2xl bg-mag-roast border border-mag-border flex flex-col justify-between gap-4">
+                <div class="flex flex-col gap-2">
+                  <div class="flex items-center justify-between gap-4">
+                    <h3 class="font-display text-2xl font-bold text-mag-ivory">Sparkling Blood Orange Fizz</h3>
+                    <span class="font-mono text-base font-bold text-mag-gold tabular-nums">$4.50</span>
+                  </div>
+                  <p class="font-body text-sm text-mag-sand">Pressed Sicilian blood orange juice, rosemary syrup, and crisp sparkling mineral water.</p>
+                </div>
+                <div class="flex items-center justify-between pt-2 border-t border-mag-border">
+                  <span class="px-3 py-1 rounded-full bg-mag-charcoal border border-mag-border text-mag-sand font-mono text-xs">Vegetarian</span>
+                  <button type="button" class="add-enquiry-btn inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-mag-ivory text-mag-obsidian font-label text-xs font-bold hover:bg-mag-gold transition-colors">Add to Enquiry +</button>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CHAPTERS 09 & 10: TIRAMISU & BROWNIES — The Sweet Finale -->
+      <section class="chapter-section border-b border-mag-border bg-mag-roast">
+        <div class="max-w-7xl mx-auto px-6 lg:px-12 py-14 lg:py-20 flex flex-col gap-10">
+          <div class="text-center max-w-2xl mx-auto">
+            <span class="font-mono text-xs uppercase tracking-widest text-mag-gold">Chapters 09 &amp; 10 / The Sweet Finale</span>
+            <h2 class="font-display text-4xl sm:text-5xl font-bold text-mag-ivory mt-2">Espresso, Mascarpone &amp; <span class="italic text-mag-gold">Dark Cacao</span></h2>
+          </div>
+
+          <div class="grid grid-cols-1 lg:grid-cols-2 gap-10">
+            <!-- Chapter 09: Tiramisu -->
+            <div class="flex flex-col gap-6">
+              <div class="relative h-72 rounded-2xl overflow-hidden border border-mag-border">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrANDsD1HLFoGmFK_WfuQXoobkvxRnEIVu4Nkj6V5A77kDToDxiuA55sV5gCGXKk3NOkGyyItrsi5dnbdsjh8JLX25C1roFGX4_emnW-5COu9N1ynN6Ll9tK6LpOQppRonM0aCcUKFNeautFUam9WkpLQSaKhS_V9S2adPYBMywiPxZQzsLWacCrXbYlFv2RAHl72lN_N8LIX_Nimjhk9AeJ9NMd6oeOUmVB_enV4uGaOr3_Si1XoA" alt="House Tiramisu" class="w-full h-full object-cover">
+                <div class="absolute inset-0 bg-gradient-to-t from-mag-obsidian via-mag-obsidian/80 to-transparent"></div>
+                <div class="absolute bottom-5 left-6">
+                  <span class="font-mono text-xs uppercase tracking-widest text-mag-gold">Chapter 09</span>
+                  <h3 class="font-display text-3xl font-bold text-mag-ivory">Tiramisu</h3>
+                </div>
+              </div>
+              <div class="flex flex-col divide-y divide-mag-border bg-mag-charcoal rounded-2xl p-6 border border-mag-border">
+                <article data-dish-category="Tiramisu" data-dish-tag="Chef&#39;s Pick" data-dish-name="Espresso Mascarpone Tiramisu" data-dish-price="7.50" class="dish-card pb-5 flex flex-col gap-2.5">
+                  <div class="flex items-center justify-between gap-4">
+                    <h4 class="font-display text-2xl font-bold text-mag-ivory">Espresso Mascarpone Tiramisu</h4>
+                    <span class="font-mono text-base font-bold text-mag-gold tabular-nums">$7.50</span>
+                  </div>
+                  <p class="font-body text-sm text-mag-sand">Espresso-soaked savoiardi layered with whipped mascarpone cream and Dutch-process cocoa.</p>
+                  <div class="flex items-center justify-between pt-1">
+                    <span class="px-3 py-1 rounded-full bg-mag-gold/15 border border-mag-gold/40 text-mag-gold font-mono text-xs">Chef&#39;s Pick</span>
+                    <button type="button" class="add-enquiry-btn inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-mag-ivory text-mag-obsidian font-label text-xs font-bold hover:bg-mag-gold transition-colors">Add to Enquiry +</button>
+                  </div>
+                </article>
+                <article data-dish-category="Tiramisu" data-dish-tag="Vegetarian" data-dish-name="Hazelnut Mocha Tiramisu" data-dish-price="8.00" class="dish-card pt-5 flex flex-col gap-2.5">
+                  <div class="flex items-center justify-between gap-4">
+                    <h4 class="font-display text-2xl font-bold text-mag-ivory">Hazelnut Mocha Tiramisu</h4>
+                    <span class="font-mono text-base font-bold text-mag-gold tabular-nums">$8.00</span>
+                  </div>
+                  <p class="font-body text-sm text-mag-sand">Piedmont hazelnut praline folded into mascarpone mousse with dark chocolate shavings.</p>
+                  <div class="flex items-center justify-between pt-1">
+                    <span class="px-3 py-1 rounded-full bg-mag-roast border border-mag-border text-mag-sand font-mono text-xs">Vegetarian</span>
+                    <button type="button" class="add-enquiry-btn inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-mag-ivory text-mag-obsidian font-label text-xs font-bold hover:bg-mag-gold transition-colors">Add to Enquiry +</button>
+                  </div>
+                </article>
+              </div>
+            </div>
+
+            <!-- Chapter 10: Brownies -->
+            <div class="flex flex-col gap-6">
+              <div class="relative h-72 rounded-2xl overflow-hidden border border-mag-border">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrAwO4PzkgF31GVsfSIzrOoCh9faXKJGTRSDY3gNuNJVPO42Sk30qwZ4B5io9cnUvDaacCnRi9iWnu3AAVAW2-jo4AlkNzbUOcNwK8WzDDqQTxns5WHOAiMEGPfzQ218xeowvZtx_mpatheeD0l2odSwIrEiDblJ6gZ4e1olm6f9ef2LZc1yK33tZflXHAoWJy0ZSH9DfJPwxtw9TFryqP_Vf81TAuRYgaIWfvaoazr2VAziPPB7" alt="Fudge Brownies" class="w-full h-full object-cover">
+                <div class="absolute inset-0 bg-gradient-to-t from-mag-obsidian via-mag-obsidian/80 to-transparent"></div>
+                <div class="absolute bottom-5 left-6">
+                  <span class="font-mono text-xs uppercase tracking-widest text-mag-gold">Chapter 10</span>
+                  <h3 class="font-display text-3xl font-bold text-mag-ivory">Brownies</h3>
+                </div>
+              </div>
+              <div class="flex flex-col divide-y divide-mag-border bg-mag-charcoal rounded-2xl p-6 border border-mag-border">
+                <article data-dish-category="Brownies" data-dish-tag="Vegetarian" data-dish-name="Salted Fudge Walnut Brownie" data-dish-price="5.75" class="dish-card pb-5 flex flex-col gap-2.5">
+                  <div class="flex items-center justify-between gap-4">
+                    <h4 class="font-display text-2xl font-bold text-mag-ivory">Salted Fudge Walnut Brownie</h4>
+                    <span class="font-mono text-base font-bold text-mag-gold tabular-nums">$5.75</span>
+                  </div>
+                  <p class="font-body text-sm text-mag-sand">70% dark chocolate ganache center, crinkly top crust, and flaky sea salt finish.</p>
+                  <div class="flex items-center justify-between pt-1">
+                    <span class="px-3 py-1 rounded-full bg-mag-roast border border-mag-border text-mag-sand font-mono text-xs">Vegetarian</span>
+                    <button type="button" class="add-enquiry-btn inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-mag-ivory text-mag-obsidian font-label text-xs font-bold hover:bg-mag-gold transition-colors">Add to Enquiry +</button>
+                  </div>
+                </article>
+                <article data-dish-category="Brownies" data-dish-tag="Chef&#39;s Pick" data-dish-name="Biscoff Swirl Blondie Brownie" data-dish-price="6.25" class="dish-card pt-5 flex flex-col gap-2.5">
+                  <div class="flex items-center justify-between gap-4">
+                    <h4 class="font-display text-2xl font-bold text-mag-ivory">Biscoff Swirl Blondie Brownie</h4>
+                    <span class="font-mono text-base font-bold text-mag-gold tabular-nums">$6.25</span>
+                  </div>
+                  <p class="font-body text-sm text-mag-sand">Caramelized spiced cookie butter marbled through rich cocoa batter and topped with crisp crumbs.</p>
+                  <div class="flex items-center justify-between pt-1">
+                    <span class="px-3 py-1 rounded-full bg-mag-gold/15 border border-mag-gold/40 text-mag-gold font-mono text-xs">Chef&#39;s Pick</span>
+                    <button type="button" class="add-enquiry-btn inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-mag-ivory text-mag-obsidian font-label text-xs font-bold hover:bg-mag-gold transition-colors">Add to Enquiry +</button>
+                  </div>
+                </article>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CURATED ENQUIRY LEDGER -->
+      <section id="enquiry-ledger" class="bg-mag-obsidian py-14 lg:py-16 border-b border-mag-border">
+        <div class="max-w-4xl mx-auto px-6 lg:px-12">
+          <div class="rounded-2xl bg-mag-charcoal border border-mag-gold/40 p-8 lg:p-10 flex flex-col gap-6">
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-b border-mag-border pb-5">
+              <div>
+                <span class="font-mono text-xs uppercase tracking-widest text-mag-gold">Order Desk</span>
+                <h2 class="font-display text-3xl font-bold text-mag-ivory mt-1">Your Enquiry List</h2>
+              </div>
+              <div class="text-left sm:text-right">
+                <span class="font-mono text-xs uppercase tracking-widest text-mag-sand block">Estimated Total</span>
+                <span id="tray-total" class="font-mono text-2xl font-bold text-mag-gold tabular-nums">$22.25</span>
+              </div>
+            </div>
+
+            <ul id="tray-items" class="flex flex-col divide-y divide-mag-border text-sm text-mag-ivory">
+              <li class="py-2.5 flex items-center justify-between gap-4"><span>Double Smash Classic</span><span class="font-mono text-mag-gold tabular-nums">$13.50</span></li>
+              <li class="py-2.5 flex items-center justify-between gap-4"><span>Cheddar Bomb Loaded Fries</span><span class="font-mono text-mag-gold tabular-nums">$8.75</span></li>
+            </ul>
+
+            <div class="flex flex-col sm:flex-row items-center justify-between gap-4 pt-2">
+              <p class="font-body text-xs text-mag-sand">Send your curated list directly to our kitchen at <span class="text-mag-ivory font-semibold">orders@thecraveclub.com</span>.</p>
+              <a href="../contact/ContactUs.html" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3 rounded-full bg-mag-gold text-mag-obsidian font-label text-sm font-bold hover:bg-mag-gold-hover transition-colors shrink-0">
+                <span class="material-symbols-outlined text-base" aria-hidden="true">send</span>
+                <span>Email Order Enquiry</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Editorial Footer -->
+    <footer class="bg-mag-roast text-mag-ivory">
+      <div class="max-w-7xl mx-auto px-6 lg:px-12 py-12 grid grid-cols-1 md:grid-cols-12 gap-8">
+        <div class="md:col-span-5 flex flex-col gap-3">
+          <div class="flex items-center gap-3">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCHetAqq-sYDkW5qvfK7y2OP64ks9dvzgkXkzLSfY9usqBsmRp95sQ6p8hQKtkT9h9AwmFmdCMnDe7KFmL6kUk72uHilI3C0ojbEd5MQVARuxjd9E57PQCwoJt_HvTzn2-tTpVQ1gWDSDvBpVrdES87d_37KeDnKkshCKaEy8_-HE1mdtsHTEzIGDwrtyu2RuguOxMY9ELeZyihCxcQjG-3XQJaoq6mkzYhzk0lvz6TNqY58kM98tzE5Og" alt="The Crave Club" class="h-10 w-auto object-contain">
+            <span class="font-display text-xl font-bold text-mag-ivory">The Crave Club</span>
+          </div>
+          <p class="font-body text-sm text-mag-sand max-w-sm">Good Food. Great Mood. Cloud kitchen serving fresh burgers, pizza, pasta, loaded fries, and house desserts.</p>
+        </div>
+        <div class="md:col-span-4 flex flex-col gap-3">
+          <p class="font-mono text-xs uppercase tracking-widest text-mag-gold">Pages</p>
+          <div class="grid grid-cols-2 gap-2 text-sm text-mag-sand">
+            <a href="../home-editorial/HomeEditorial.html" class="hover:text-mag-gold">Home</a>
+            <a href="#top" class="hover:text-mag-gold">Menu</a>
+            <a href="../offers/OffersAndCombos.html" class="hover:text-mag-gold">Offers &amp; Combos</a>
+            <a href="../about/AboutUs.html" class="hover:text-mag-gold">About Us</a>
+            <a href="../blog/Blog.html" class="hover:text-mag-gold">Blog</a>
+            <a href="../contact/ContactUs.html" class="hover:text-mag-gold">Contact Us</a>
+          </div>
+        </div>
+        <div class="md:col-span-3 flex flex-col gap-3">
+          <p class="font-mono text-xs uppercase tracking-widest text-mag-gold">Order Enquiries</p>
+          <a href="mailto:orders@thecraveclub.com" class="font-body text-sm text-mag-ivory hover:text-mag-gold">orders@thecraveclub.com</a>
+          <p class="font-mono text-xs text-mag-sand">© 2026 The Crave Club</p>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    (function () {
+      const mobileBtn = document.getElementById('mobile-menu-btn');
+      const mobileNav = document.getElementById('mobile-nav');
+      if (mobileBtn && mobileNav) {
+        mobileBtn.addEventListener('click', () => {
+          const isHidden = mobileNav.hasAttribute('hidden');
+          if (isHidden) { mobileNav.removeAttribute('hidden'); mobileBtn.setAttribute('aria-expanded', 'true'); }
+          else { mobileNav.setAttribute('hidden', ''); mobileBtn.setAttribute('aria-expanded', 'false'); }
+        });
+      }
+
+      let activeCategory = 'All';
+      let activeTag = 'All';
+      let searchQuery = '';
+
+      const cards = document.querySelectorAll('.dish-card');
+      const chapters = document.querySelectorAll('.chapter-section');
+
+      const applyFilters = () => {
+        cards.forEach((card) => {
+          const cat = card.getAttribute('data-dish-category') || '';
+          const tag = card.getAttribute('data-dish-tag') || '';
+          const text = card.textContent.toLowerCase();
+          const matchCat = activeCategory === 'All' || cat === activeCategory;
+          const matchTag = activeTag === 'All' || tag === activeTag;
+          const matchSearch = !searchQuery || text.includes(searchQuery);
+          if (matchCat && matchTag && matchSearch) card.removeAttribute('hidden');
+          else card.setAttribute('hidden', '');
+        });
+
+        chapters.forEach((sec) => {
+          const visibleCards = sec.querySelectorAll('.dish-card:not([hidden])');
+          if (visibleCards.length > 0) sec.removeAttribute('hidden');
+          else sec.setAttribute('hidden', '');
+        });
+      };
+
+      const catChips = document.querySelectorAll('.category-chip');
+      catChips.forEach((chip) => {
+        chip.addEventListener('click', () => {
+          activeCategory = chip.getAttribute('data-category') || 'All';
+          catChips.forEach((c) => {
+            const active = c === chip;
+            c.setAttribute('aria-pressed', active ? 'true' : 'false');
+            c.classList.toggle('bg-mag-ivory', active);
+            c.classList.toggle('text-mag-obsidian', active);
+            c.classList.toggle('font-bold', active);
+            c.classList.toggle('bg-mag-charcoal', !active);
+            c.classList.toggle('text-mag-sand', !active);
+            c.classList.toggle('border', !active);
+            c.classList.toggle('border-mag-border', !active);
+          });
+          applyFilters();
+        });
+      });
+
+      const tagChips = document.querySelectorAll('.tag-chip');
+      tagChips.forEach((chip) => {
+        chip.addEventListener('click', () => {
+          activeTag = chip.getAttribute('data-tag') || 'All';
+          tagChips.forEach((c) => {
+            const active = c === chip;
+            c.setAttribute('aria-pressed', active ? 'true' : 'false');
+            c.classList.toggle('bg-mag-gold', active);
+            c.classList.toggle('text-mag-obsidian', active);
+            c.classList.toggle('font-bold', active);
+            c.classList.toggle('bg-mag-charcoal', !active);
+            c.classList.toggle('text-mag-ivory', !active);
+            c.classList.toggle('border', !active);
+            c.classList.toggle('border-mag-border', !active);
+          });
+          applyFilters();
+        });
+      });
+
+      const searchInput = document.getElementById('menu-search');
+      if (searchInput) {
+        searchInput.addEventListener('input', (e) => {
+          searchQuery = (e.target.value || '').trim().toLowerCase();
+          applyFilters();
+        });
+      }
+
+      let count = 2;
+      let total = 22.25;
+      const countText = document.getElementById('enquiry-count-text');
+      const trayTotal = document.getElementById('tray-total');
+      const trayItems = document.getElementById('tray-items');
+
+      document.querySelectorAll('.add-enquiry-btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const card = btn.closest('[data-dish-name]');
+          const name = card ? card.getAttribute('data-dish-name') : 'Signature Dish';
+          const price = parseFloat((card ? card.getAttribute('data-dish-price') : '0') || '0');
+          count += 1;
+          total += price;
+          if (countText) countText.textContent = String(count);
+          if (trayTotal) trayTotal.textContent = `$${total.toFixed(2)}`;
+          if (trayItems) {
+            const li = document.createElement('li');
+            li.className = 'py-2.5 flex items-center justify-between gap-4';
+            li.innerHTML = `<span>${name}</span><span class="font-mono text-mag-gold tabular-nums">$${price.toFixed(2)}</span>`;
+            trayItems.appendChild(li);
+          }
+        });
+      });
+    })();
+  </script>
+
+
+</body></html>

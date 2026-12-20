@@ -1,0 +1,583 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Offers &amp; Combos — Bento Grid | The Crave Club</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'brand-navy': '#0D2240',
+        'brand-gold': '#F9B21A',
+        'brand-red': '#E32619',
+        'brand-cream': '#FDF6EC',
+        'brand-espresso': '#3D2314',
+        'light-primary': '#0D2240',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#D6E3FF',
+        'light-on-primary-container': '#051B39',
+        'light-secondary': '#7E5700',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FEB720',
+        'light-on-secondary-container': '#281900',
+        'light-tertiary': '#C00001',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#FFDAD4',
+        'light-on-tertiary-container': '#410000',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FDF6EC',
+        'light-on-background': '#261910',
+        'light-surface': '#FDF6EC',
+        'light-surface-dim': '#EED5C7',
+        'light-surface-bright': '#FFF8F5',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#FFF1EA',
+        'light-surface-container': '#FFEADE',
+        'light-surface-container-high': '#FDE3D4',
+        'light-surface-container-highest': '#F7DECF',
+        'light-on-surface': '#261910',
+        'light-surface-variant': '#E1E2EB',
+        'light-on-surface-variant': '#44474E',
+        'light-outline': '#75777E',
+        'light-outline-variant': '#C4C6CE',
+        'light-inverse-surface': '#0D2240',
+        'light-inverse-on-surface': '#FDF6EC',
+        'light-inverse-primary': '#B4C7ED',
+        'light-shadow': '#000000',
+        'light-scrim': '#000000',
+        'dark-primary': '#B4C7ED',
+        'dark-on-primary': '#0D2240',
+        'dark-primary-container': '#1D314F',
+        'dark-on-primary-container': '#D6E3FF',
+        'dark-secondary': '#FFC253',
+        'dark-on-secondary': '#422C00',
+        'dark-secondary-container': '#E8A400',
+        'dark-on-secondary-container': '#281900',
+        'dark-tertiary': '#FFB4A8',
+        'dark-on-tertiary': '#690000',
+        'dark-tertiary-container': '#930001',
+        'dark-on-tertiary-container': '#FFDAD4',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#1D1108',
+        'dark-on-background': '#F7DECF',
+        'dark-surface': '#1D1108',
+        'dark-surface-dim': '#1D1108',
+        'dark-surface-bright': '#45362C',
+        'dark-surface-container-lowest': '#170C05',
+        'dark-surface-container-low': '#261910',
+        'dark-surface-container': '#2A1D14',
+        'dark-surface-container-high': '#35271D',
+        'dark-surface-container-highest': '#413228',
+        'dark-on-surface': '#F7DECF',
+        'dark-surface-variant': '#44474E',
+        'dark-on-surface-variant': '#C4C6CE',
+        'dark-outline': '#8E9098',
+        'dark-outline-variant': '#44474E',
+        'dark-inverse-surface': '#F7DECF',
+        'dark-inverse-on-surface': '#3C2D23',
+        'dark-inverse-primary': '#4C5F80',
+        'dark-shadow': '#000000',
+        'dark-scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '12px',
+        'md': '14px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Fredoka"', 'sans-serif'],
+        'headline': ['"Fredoka"', 'sans-serif'],
+        'title': ['"Cabin"', 'sans-serif'],
+        'body': ['"Cabin"', 'sans-serif'],
+        'label': ['"Cabin"', 'sans-serif'],
+        'mono': ['"Fragment Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '62px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'display-md': ['44px', { lineHeight: '50px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '30px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'headline-sm': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0.1px', fontWeight: '700' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['16px', { lineHeight: '24px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'body-sm': ['14px', { lineHeight: '20px', letterSpacing: '0.15px', fontWeight: '400' }],
+        'label-lg': ['15px', { lineHeight: '20px', letterSpacing: '0.2px', fontWeight: '700' }],
+        'label-md': ['13px', { lineHeight: '18px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '240ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <script>
+    if (globalThis.tailwind && globalThis.tailwind.config && globalThis.tailwind.config.theme && globalThis.tailwind.config.theme.extend) {
+      globalThis.tailwind.config.theme.extend.fontFamily = {
+        display: ['"Outfit"', 'sans-serif'],
+        headline: ['"Outfit"', 'sans-serif'],
+        title: ['"Inter"', 'sans-serif'],
+        body: ['"Inter"', 'sans-serif'],
+        label: ['"Inter"', 'sans-serif'],
+        mono: ['"Fragment Mono"', 'monospace'],
+      };
+    }
+  </script>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cabin:wght@400;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Fragment+Mono&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <div class="bg-brand-navy text-brand-cream py-2 px-gutter-lg text-center">
+      <p class="font-body text-body-sm flex items-center justify-center gap-gutter-sm flex-wrap">
+        <span data-component-id="badge-dot" data-component-type="badge" data-component-variant="dot" role="status" aria-label="Kitchen Open" class="inline-block w-2.5 h-2.5 rounded-full bg-brand-gold"></span>
+        <span data-design-text-token="body-sm">Kitchen Open Daily 11:00 AM – 11:30 PM • Save Up to 25% on Curated Meal Bundles</span>
+      </p>
+    </div>
+
+    <header class="sticky top-0 z-30 bg-light-surface border-b border-light-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-lg lg:px-gutter-xl py-3 flex items-center justify-between gap-gutter-md">
+        <a href="../home-editorial/HomeEditorial.html" class="flex items-center gap-gutter-sm shrink-0 focus-visible:outline focus-visible:outline-2 focus-visible:outline-brand-navy rounded">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrCr3vZ8ksMk7W7BUsqRO37fQLEpHCZq6fndBL7nC2dwiye07HLhPa25QASpsXBU5RFBaY6EFoIVq8v2utMiZnZqQ37kOKgktIzKjhD2BM2sYKD_2E5w6amsVCn6Dtw8Ihy_pX82a2oNm0cn5Ols8-y7oUH1vr2ImorEz1h7CCgj5PoJ9-3KdP7rcwGIglgiAP6xzyX1BZKwkrND3wtIGMtKud9ZIr-qSotV0Z1FrNp0-KjeBU6KfAnKE6A" alt="The Crave Club Logo" class="h-12 w-auto object-contain">
+          <div class="hidden sm:flex flex-col">
+            <span data-design-text-token="title-lg" class="font-headline text-title-lg text-brand-navy leading-none">The Crave Club</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Cloud Kitchen</span>
+          </div>
+        </a>
+
+        <nav aria-label="Main navigation" class="hidden lg:flex items-center gap-gutter-lg">
+          <a href="../home-editorial/HomeEditorial.html" class="font-label text-label-lg text-light-on-surface-variant hover:text-brand-navy transition-colors duration-state-change pb-1"><span data-design-text-token="label-lg">Home</span></a>
+          <a href="../menu/Menu.html" class="font-label text-label-lg text-light-on-surface-variant hover:text-brand-navy transition-colors duration-state-change pb-1"><span data-design-text-token="label-lg">Menu</span></a>
+          <a href="#top" aria-current="page" class="font-label text-label-lg text-brand-navy border-b-2 border-brand-gold pb-1"><span data-design-text-token="label-lg">Offers &amp; Combos</span></a>
+          <a href="../about/AboutUs.html" class="font-label text-label-lg text-light-on-surface-variant hover:text-brand-navy transition-colors duration-state-change pb-1"><span data-design-text-token="label-lg">About Us</span></a>
+          <a href="../blog/Blog.html" class="font-label text-label-lg text-light-on-surface-variant hover:text-brand-navy transition-colors duration-state-change pb-1"><span data-design-text-token="label-lg">Blog</span></a>
+          <a href="../contact/ContactUs.html" class="font-label text-label-lg text-light-on-surface-variant hover:text-brand-navy transition-colors duration-state-change pb-1"><span data-design-text-token="label-lg">Contact Us</span></a>
+        </nav>
+
+        <div class="flex items-center gap-gutter-sm">
+          <a href="#enquiry-summary" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-md sm:px-gutter-lg py-2.5 rounded-full bg-brand-gold text-brand-navy font-label shadow-sm hover:bg-light-secondary-container transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">mail</span>
+            <span data-design-text-token="label-lg" class="text-label-lg font-label">Order Enquiry</span>
+            <span id="enquiry-count-badge" data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" role="status" class="inline-flex items-center justify-center min-w-6 h-6 px-2 rounded-full bg-brand-red text-light-on-tertiary font-label">
+              <span id="enquiry-count-text" data-design-text-token="label-sm" class="text-label-sm font-label tabular-nums">1</span>
+            </span>
+          </a>
+          <button id="mobile-menu-btn" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Toggle navigation menu" aria-expanded="false" class="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded-full bg-light-surface-container-low text-brand-navy border border-light-outline-variant">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">menu</span>
+          </button>
+        </div>
+      </div>
+
+      <nav id="mobile-nav" hidden aria-label="Mobile navigation" class="lg:hidden border-t border-light-outline-variant bg-light-surface-container-lowest px-gutter-lg py-gutter-md flex flex-col gap-gutter-sm">
+        <a href="../home-editorial/HomeEditorial.html" class="font-label text-label-lg text-light-on-surface-variant py-1.5"><span data-design-text-token="label-lg">Home</span></a>
+        <a href="../menu/Menu.html" class="font-label text-label-lg text-light-on-surface-variant py-1.5"><span data-design-text-token="label-lg">Menu</span></a>
+        <a href="#top" class="font-label text-label-lg text-brand-navy py-1.5"><span data-design-text-token="label-lg">Offers &amp; Combos</span></a>
+        <a href="../about/AboutUs.html" class="font-label text-label-lg text-light-on-surface-variant py-1.5"><span data-design-text-token="label-lg">About Us</span></a>
+        <a href="../blog/Blog.html" class="font-label text-label-lg text-light-on-surface-variant py-1.5"><span data-design-text-token="label-lg">Blog</span></a>
+        <a href="../contact/ContactUs.html" class="font-label text-label-lg text-light-on-surface-variant py-1.5"><span data-design-text-token="label-lg">Contact Us</span></a>
+      </nav>
+    </header>
+
+    <main id="top" class="flex-1">
+
+      <!-- Centered Masthead Hero + Wide Panoramic Banner -->
+      <section class="max-w-7xl mx-auto px-gutter-lg lg:px-gutter-xl pt-gutter-xl pb-gutter-lg">
+        <div class="rounded-xl bg-brand-navy text-brand-cream p-gutter-xl lg:p-12 flex flex-col items-center text-center gap-gutter-md">
+          <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center px-3 py-1 rounded-full bg-brand-red text-light-on-tertiary font-label">
+            <span data-design-text-token="label-sm" class="text-label-sm font-label">Limited-Time Bundles • Up to 25% Off</span>
+          </span>
+          <h1 class="font-headline text-display-md-mobile lg:text-display-md text-brand-cream text-balance max-w-2xl">
+            <span data-design-text-token="display-md">Offers &amp; Combos Built to Share.</span>
+          </h1>
+          <p class="font-body text-body-lg text-brand-cream opacity-90 max-w-2xl">
+            <span data-design-text-token="body-lg">Bundle our smash burgers, stone-baked pizzas, loaded fries, craft beverages, and house desserts for solo lunches, date nights, or office feasts.</span>
+          </p>
+          <div class="flex flex-wrap items-center justify-center gap-gutter-md pt-1">
+            <a href="#combos-grid" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3.5 rounded-full bg-brand-gold text-brand-navy font-label shadow-sm hover:bg-light-secondary-container transition-colors duration-state-change">
+              <span data-design-text-token="label-lg" class="text-label-lg font-label">Browse Combo Deals</span>
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">south</span>
+            </a>
+            <a href="../contact/ContactUs.html" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3.5 rounded-full border border-brand-cream text-brand-cream font-label hover:bg-dark-primary-container transition-colors duration-state-change">
+              <span data-design-text-token="label-lg" class="text-label-lg font-label">Custom Party Quote</span>
+            </a>
+          </div>
+          <div class="w-full pt-gutter-md">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCGvve7hrvw9irERzKLqyjSXtIvym_ior5m4IEjpUmkuDfYkDkxqi37QiSnBwsWl5p__-k038MzRXRnyuVkPOT1z3DOlOkZiEAEpg7K8YqcJccQ0NQPz7DjtPwKPz7bh_54JYkaHK0xMpfhJgFeTlJp116rL1hJLQYCbxwGrVmw10tkGtL9K0GoWB81-VOYJHyogcQw7To17M3gX5Esxn9rEzetzqhrrQYewH1eFG4VL1kSbA" alt="The Crave Club combo meal spread" class="w-full h-64 sm:h-80 object-cover rounded-xl border border-light-outline">
+          </div>
+        </div>
+      </section>
+
+      <!-- Active Promo Codes Strip -->
+      <section class="max-w-7xl mx-auto px-gutter-lg lg:px-gutter-xl pb-gutter-xl">
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-md">
+          <div class="rounded-lg bg-light-surface-container-low border border-light-outline-variant p-gutter-lg flex items-center justify-between gap-gutter-md">
+            <div>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-tertiary uppercase">First Bundle Perk</span>
+              <p data-design-text-token="title-md" class="font-title text-title-md text-brand-navy">20% Off Any Combo Box</p>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Mention code in email enquiry</p>
+            </div>
+            <span data-design-text-token="mono-md" class="font-mono text-mono-md px-3 py-1.5 rounded-md bg-brand-navy text-brand-gold shrink-0">CRAVE20</span>
+          </div>
+
+          <div class="rounded-lg bg-light-surface-container-low border border-light-outline-variant p-gutter-lg flex items-center justify-between gap-gutter-md">
+            <div>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-tertiary uppercase">Weekday 11 AM – 3 PM</span>
+              <p data-design-text-token="title-md" class="font-title text-title-md text-brand-navy">Free Cold Brew Upgrade</p>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">With any Solo Lunch bundle</p>
+            </div>
+            <span data-design-text-token="mono-md" class="font-mono text-mono-md px-3 py-1.5 rounded-md bg-brand-navy text-brand-gold shrink-0">LUNCH15</span>
+          </div>
+
+          <div class="rounded-lg bg-light-surface-container-low border border-light-outline-variant p-gutter-lg flex items-center justify-between gap-gutter-md">
+            <div>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-tertiary uppercase">Orders Over ₹1,499</span>
+              <p data-design-text-token="title-md" class="font-title text-title-md text-brand-navy">Complimentary Brownie</p>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Salted Fudge Walnut Brownie</p>
+            </div>
+            <span data-design-text-token="mono-md" class="font-mono text-mono-md px-3 py-1.5 rounded-md bg-brand-navy text-brand-gold shrink-0">SWEETDUO</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Asymmetrical Editorial Combo Showcase -->
+      <section id="combos-grid" class="max-w-7xl mx-auto px-gutter-lg lg:px-gutter-xl pb-section flex flex-col gap-gutter-xl">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md border-b border-light-outline-variant pb-gutter-lg">
+          <div class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-tertiary uppercase">Handpicked Meal Bundles</span>
+            <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-brand-navy"><span data-design-text-token="headline-lg">Curated Crave Boxes</span></h2>
+          </div>
+
+          <div class="flex flex-wrap items-center gap-gutter-xs" role="group" aria-label="Filter combos by occasion">
+            <button type="button" data-occasion="All" aria-pressed="true" class="occasion-chip px-gutter-md py-2 rounded-full bg-brand-navy text-light-on-primary font-label text-label-md transition-colors duration-state-change"><span data-design-text-token="label-md">All Bundles</span></button>
+            <button type="button" data-occasion="Solo" aria-pressed="false" class="occasion-chip px-gutter-md py-2 rounded-full bg-light-surface-container-lowest text-brand-navy border border-light-outline-variant hover:bg-light-surface-container font-label text-label-md transition-colors duration-state-change"><span data-design-text-token="label-md">Solo</span></button>
+            <button type="button" data-occasion="For Two" aria-pressed="false" class="occasion-chip px-gutter-md py-2 rounded-full bg-light-surface-container-lowest text-brand-navy border border-light-outline-variant hover:bg-light-surface-container font-label text-label-md transition-colors duration-state-change"><span data-design-text-token="label-md">For Two</span></button>
+            <button type="button" data-occasion="Family" aria-pressed="false" class="occasion-chip px-gutter-md py-2 rounded-full bg-light-surface-container-lowest text-brand-navy border border-light-outline-variant hover:bg-light-surface-container font-label text-label-md transition-colors duration-state-change"><span data-design-text-token="label-md">Family</span></button>
+            <button type="button" data-occasion="Party" aria-pressed="false" class="occasion-chip px-gutter-md py-2 rounded-full bg-light-surface-container-lowest text-brand-navy border border-light-outline-variant hover:bg-light-surface-container font-label text-label-md transition-colors duration-state-change"><span data-design-text-token="label-md">Office &amp; Party</span></button>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+
+          <!-- 1. Feature Editorial Spread (7 cols) — Overlapping Dark Plaque on Smash Burger Photo -->
+          <article data-occasion-tag="For Two" data-combo-name="The Crave Box for Two" data-combo-price="959" class="combo-card lg:col-span-7 grid grid-cols-1 md:grid-cols-12 items-center">
+            <div class="md:col-span-7 relative">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBEm2AP4LiEUWjuC1V2EKjpQsuxhl9EU1l3ePcZ7ib0fYy0vSczKYyXC1nPfg_A-ZlkoPN9DmrOqnOa1fLGOhx099Yj6lyU--MVkaBCwDBFpFT0XvxXTel_1GRKcg7B4PJmrEoB2L9ZUTNcDO2Xd8lPrDcpIjbaOg5kQ8E276gosn6B83XrOwU97_GHh2_2JlcCxUdg3pa3dX2nqcKlmNX1aAInKkNjrF9zsDnQ_Bdrh13d0uE" alt="The Crave Box for Two" class="w-full h-72 sm:h-80 lg:h-[400px] object-cover rounded-xl shadow-md border border-light-outline-variant">
+              <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="absolute top-4 left-4 inline-flex items-center px-3.5 py-1.5 rounded-full bg-brand-red text-light-on-tertiary font-label shadow-sm">
+                <span data-design-text-token="label-sm" class="text-label-sm font-label">Save 20% • Most Popular</span>
+              </span>
+            </div>
+            <div class="md:col-span-5 md:-ml-16 -mt-10 md:mt-0 mx-gutter-sm md:mx-0 relative z-10 rounded-xl bg-brand-navy text-brand-cream p-gutter-lg shadow-lg flex flex-col justify-between gap-gutter-md">
+              <div class="flex flex-col gap-gutter-xs">
+                <div class="flex items-center justify-between gap-gutter-sm">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-brand-gold uppercase">For Two</span>
+                  <span data-design-text-token="mono-md" class="font-mono text-mono-md text-brand-gold tabular-nums">₹959</span>
+                </div>
+                <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-brand-cream text-balance">The Crave Box for Two</h3>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-brand-cream opacity-90">2 Double Smash Burgers, 1 Cheddar Bomb Loaded Fries, 2 Cold Beverages, and 2 Salted Fudge Brownies.</p>
+              </div>
+              <button type="button" class="add-enquiry-btn w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-md py-2.5 rounded-full bg-brand-gold text-brand-navy font-label hover:bg-light-secondary-container transition-colors duration-state-change">
+                <span data-design-text-token="label-md" class="text-label-md font-label">Claim Combo in Enquiry</span>
+              </button>
+            </div>
+          </article>
+
+          <!-- 2. Tall Editorial Card (5 cols) — Overlapping Inset Card on Lasagna Photo -->
+          <article data-occasion-tag="Family" data-combo-name="Italian Comfort Night" data-combo-price="1499" class="combo-card lg:col-span-5 rounded-xl bg-light-surface-container-low border border-light-outline-variant p-gutter-md flex flex-col">
+            <div class="relative">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCHGPtWgLIWegIH5EvzmeFXOi35jkvZ1wYmui_cyksz2M3LgEBsatLamcvQBWhkXfTFiudqtojrVrmOGqLyETC7Jb58yZFsE3RThfpokiKJcUymLqXUbt7st2NV0m925oGTrOGhf2u5vsPV0Gd0KXa11iULpBtdqTyqpYylk7WKRT4dS6cxRfj9uDrB0heYKs33suSsJkDKlP1FYD5L9N5u7mtWTbU4WypdeqE752vuw0jvho1q" alt="Italian Comfort Night" class="w-full h-60 sm:h-64 object-cover rounded-lg">
+              <span data-component-id="badge-gold" data-component-type="badge" data-component-variant="status" role="status" class="absolute top-3 right-3 inline-flex items-center px-3 py-1 rounded-full bg-brand-gold text-brand-navy font-label shadow-sm">
+                <span data-design-text-token="label-sm" class="text-label-sm font-label">Weekend Feast</span>
+              </span>
+            </div>
+            <div class="relative z-10 -mt-12 mx-gutter-sm rounded-xl bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg shadow-sm flex flex-col gap-gutter-sm">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-tertiary uppercase">Family Spread</span>
+                <span data-design-text-token="mono-md" class="font-mono text-mono-md text-brand-navy tabular-nums">₹1,499</span>
+              </div>
+              <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-brand-navy text-balance">Italian Comfort Night</h3>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">1 Firehouse Pepperoni Pie, 1 Truffle Penne Alfredo, 1 Baked Lasagna, 4 Garlic Breads, and 2 Tiramisus.</p>
+              <button type="button" class="add-enquiry-btn mt-1 w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-md py-2.5 rounded-full bg-brand-gold text-brand-navy font-label hover:bg-light-secondary-container transition-colors duration-state-change">
+                <span data-design-text-token="label-md" class="text-label-md font-label">Claim Combo in Enquiry</span>
+              </button>
+            </div>
+          </article>
+
+          <!-- 3. Elevated Break-Out Image Card (4 cols) — Photo Rises Above Card Top Edge -->
+          <article data-occasion-tag="Solo" data-combo-name="Midday Melt &amp; Sip" data-combo-price="569" class="combo-card lg:col-span-4 pt-6 lg:pt-8">
+            <div class="rounded-xl bg-light-surface-container-lowest border border-light-outline-variant px-gutter-lg pb-gutter-lg pt-0 shadow-sm flex flex-col gap-gutter-md">
+              <div class="-mt-6 relative">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrCtrgNEJp1bsB_R3ehZ8C_qmc9HsSO6crkQcV-OZI1kDq9jI422vS_yBosSzmEYniiV83NYcB51WeJHgyhNgCLchy6Ca5MlE8MyDCB3DD1hf2M7pPSZKOGCLlV1Xi_ghhQGBGqNEyMbrMKkP2hno6FKO6---UQP7AX9gbFu1uL7tLfbCjla5KcaHv1ICRdWfoJTw-2WTmALEd2xZAAhXkD5OrudTMtF5u9euIrqfGBYeKt0YQhPGg6M" alt="Midday Melt and Sip" class="w-full h-52 object-cover rounded-xl shadow-md border border-light-outline-variant">
+                <span data-component-id="badge-gold" data-component-type="badge" data-component-variant="status" role="status" class="absolute bottom-3 left-3 inline-flex items-center px-3 py-1 rounded-full bg-brand-gold text-brand-navy font-label shadow-sm">
+                  <span data-design-text-token="label-sm" class="text-label-sm font-label">Solo Lunch</span>
+                </span>
+              </div>
+              <div class="flex flex-col gap-gutter-xs">
+                <div class="flex items-center justify-between gap-gutter-sm">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant uppercase">11 AM – 3 PM</span>
+                  <span data-design-text-token="mono-md" class="font-mono text-mono-md text-brand-navy tabular-nums">₹569</span>
+                </div>
+                <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-brand-navy text-balance">Midday Melt &amp; Sip</h3>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">1 Crispy Chicken Club Melt, 1 Half Loaded Fries, and 1 Chilled Cold Brew or Blood Orange Fizz.</p>
+              </div>
+              <button type="button" class="add-enquiry-btn w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-md py-2.5 rounded-full bg-brand-gold text-brand-navy font-label hover:bg-light-secondary-container transition-colors duration-state-change">
+                <span data-design-text-token="label-md" class="text-label-md font-label">Claim Combo in Enquiry</span>
+              </button>
+            </div>
+          </article>
+
+          <!-- 4. Staggered Wide Editorial Card (5 cols, offset downward) — Layered Content Box -->
+          <article data-occasion-tag="For Two" data-combo-name="Pasta &amp; Garlic Bread Duo" data-combo-price="999" class="combo-card lg:col-span-5 lg:pt-12 flex flex-col">
+            <div class="relative">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrC1n2LBbX1DdWb99clNw1z6ZDjKN7FCTQGaVh7yox2rF7DgVo8eIynphf3VxMZYKngB5jeielIsy97qCIwUvsKp5_VAAL8v1lZTbExMFS43b22-MlS6AYpD2EIZmYUHjpW5trk0ZZklWFv1oI0OTPY7sIFxiy98c0DgjF2PqChIfDKQb5GuZcvdwJwK7e2l2s3-qRG8IKABEQuz-ZLd8az4yZNmanHewNH0vYjMLQ2mm-JlPApIaawojb8-" alt="Pasta and Garlic Bread Duo" class="w-full h-64 object-cover rounded-xl border border-light-outline-variant">
+              <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="absolute top-4 left-4 inline-flex items-center px-3 py-1 rounded-full bg-brand-red text-light-on-tertiary font-label shadow-sm">
+                <span data-design-text-token="label-sm" class="text-label-sm font-label">Save 19%</span>
+              </span>
+            </div>
+            <div class="relative z-10 -mt-14 ml-gutter-md sm:ml-gutter-xl mr-gutter-sm rounded-xl bg-light-surface-container border border-light-outline-variant p-gutter-lg shadow-md flex flex-col gap-gutter-sm">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-tertiary uppercase">Date Night Classic</span>
+                <span data-design-text-token="mono-md" class="font-mono text-mono-md text-brand-navy tabular-nums">₹999</span>
+              </div>
+              <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-brand-navy text-balance">Pasta &amp; Garlic Bread Duo</h3>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">1 Truffle Garlic Penne Alfredo, 1 Spicy Vodka Rigatoni, and 1 Roasted Garlic Cheese Loaf to share.</p>
+              <button type="button" class="add-enquiry-btn mt-1 w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-md py-2.5 rounded-full bg-brand-gold text-brand-navy font-label hover:bg-light-secondary-container transition-colors duration-state-change">
+                <span data-design-text-token="label-md" class="text-label-md font-label">Claim Combo in Enquiry</span>
+              </button>
+            </div>
+          </article>
+
+          <!-- 5. Compact Portrait Accent Card (3 cols) — Overlapping Price Pill on Brownie Photo -->
+          <article data-occasion-tag="For Two" data-combo-name="Sweet Finale Dessert Box" data-combo-price="639" class="combo-card lg:col-span-3 rounded-xl bg-light-surface-container-lowest border border-light-outline-variant overflow-hidden shadow-sm flex flex-col">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrB4Jd-iHFPUgfgD3A7PDxCBMS7Ag7EJAo_U47pUO0iqf9lQ8stGbfoGq221a3Us6pBTDm_RoYW_mjelWq1J1JS3UuBugXEuHw-69XcekHRAzBguWD5zY1MHMBFBsGN1uQZMqSJs7a1L6GzxaAnIfUCcn6zAK84q-6bZMc_Z89IgxAKs4Nn3O54E0ULlVpGKxq0vs1TMzVhjOtw-fFyhCNtL8LALlBcrgtbuG4vS1Zo4ZNcUbYDN" alt="Sweet Finale Dessert Box" class="w-full h-56 object-cover">
+            <div class="relative z-10 -mt-5 mx-gutter-md rounded-full bg-brand-navy text-brand-cream px-gutter-md py-1.5 flex items-center justify-between gap-gutter-sm shadow-sm">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-brand-gold">Dessert Box</span>
+              <span data-design-text-token="mono-md" class="font-mono text-mono-md text-brand-cream tabular-nums">₹639</span>
+            </div>
+            <div class="p-gutter-lg pt-gutter-md flex flex-col justify-between gap-gutter-md flex-1">
+              <div class="flex flex-col gap-gutter-xs">
+                <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-brand-navy text-balance">Sweet Finale Dessert Box</h3>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">2 Espresso Mascarpone Tiramisus, 2 Salted Fudge Walnut Brownies, and 2 Vanilla Bean Cold Brews.</p>
+              </div>
+              <button type="button" class="add-enquiry-btn w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-md py-2.5 rounded-full bg-brand-gold text-brand-navy font-label hover:bg-light-secondary-container transition-colors duration-state-change">
+                <span data-design-text-token="label-md" class="text-label-md font-label">Claim Combo in Enquiry</span>
+              </button>
+            </div>
+          </article>
+
+          <!-- 6. Full-Width Panoramic Editorial Finale (12 cols) — Overlapping Plaque Across Feast Photo -->
+          <article data-occasion-tag="Party" data-combo-name="Office &amp; Party Spread (6–8 Guests)" data-combo-price="2999" class="combo-card lg:col-span-12 pt-gutter-sm grid grid-cols-1 lg:grid-cols-12 items-center">
+            <div class="lg:col-span-7 relative">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDEKunQ84fOuSjQv5iqyJzabSvbBEuAY-NQ1rtQ3TCb0RFctDA7yb303Rqjd0eP4C7sK6y6Af82pMLUQHrsIOfhmssR8CZxps3N6sL82lsrbPvgldtJQqazhdbGk00ThrINfU7tugSIa7P6sIosv4_8wFy5rG8E-fisV1DegacMLPtz0dI6nWIv2BDxoLdxZ8vFsen3Io-dzLNgJCbTuBtpS1dZr8tP_qzKZu84WtZBMZP25ayeJRKKceFG" alt="Office and Party Spread" class="w-full h-64 sm:h-80 lg:h-96 object-cover rounded-xl shadow-md border border-light-outline-variant">
+              <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="absolute top-4 left-4 inline-flex items-center px-3.5 py-1.5 rounded-full bg-brand-red text-light-on-tertiary font-label shadow-sm">
+                <span data-design-text-token="label-sm" class="text-label-sm font-label">Save 25% • Group Feast</span>
+              </span>
+            </div>
+            <div class="lg:col-span-5 lg:-ml-20 -mt-12 lg:mt-0 mx-gutter-sm lg:mx-0 relative z-10 rounded-xl bg-light-surface-container-lowest border border-light-outline-variant p-gutter-xl shadow-lg flex flex-col gap-gutter-md">
+              <div class="flex flex-wrap items-center justify-between gap-gutter-sm border-b border-light-outline-variant pb-gutter-sm">
+                <span data-design-text-token="label-md" class="font-label text-label-md text-light-tertiary uppercase">6–8 Guests • Ready for Sharing</span>
+                <span data-design-text-token="mono-md" class="font-mono text-mono-md text-brand-navy tabular-nums">₹2,999</span>
+              </div>
+              <h3 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile lg:text-headline-lg text-brand-navy text-balance">Office &amp; Party Spread</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">4 Smash Burgers, 2 Stone-Baked Pizzas, 2 Large Loaded Fries, 8 Garlic Breads, and 6 Assorted Desserts—packed hot for team lunches and house parties.</p>
+              <div class="flex flex-wrap items-center gap-gutter-md pt-1">
+                <button type="button" class="add-enquiry-btn w-full sm:w-auto inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-3 rounded-full bg-brand-gold text-brand-navy font-label hover:bg-light-secondary-container transition-colors duration-state-change">
+                  <span data-design-text-token="label-md" class="text-label-md font-label">Claim Combo in Enquiry</span>
+                </button>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </section>
+
+      <!-- Limited-Time Weekend Flash Banner -->
+      <section class="max-w-7xl mx-auto px-gutter-lg lg:px-gutter-xl pb-section">
+        <div class="rounded-xl bg-brand-navy text-brand-cream p-gutter-xl lg:p-12 grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+          <div class="lg:col-span-6 flex flex-col gap-gutter-md">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-brand-gold uppercase">Friday – Sunday • 7:00 PM to 11:30 PM</span>
+            <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-brand-cream">
+              <span data-design-text-token="headline-lg">Late-Night Fries &amp; Brownie Drop</span>
+            </h2>
+            <p class="font-body text-body-md text-brand-cream opacity-90">
+              <span data-design-text-token="body-md">Order Peri-Peri Smash Fries, two Biscoff Swirl Blondie Brownies, and two Sparkling Blood Orange Fizzes for ₹699—baked and fried fresh to order.</span>
+            </p>
+            <div class="flex items-center gap-gutter-md pt-1">
+              <button type="button" data-combo-name="Late-Night Fries &amp; Brownie Drop" data-combo-price="699" class="add-enquiry-btn inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded-full bg-brand-gold text-brand-navy font-label hover:bg-light-secondary-container transition-colors duration-state-change">
+                <span data-design-text-token="label-lg" class="text-label-lg font-label">Claim Weekend Drop (₹699)</span>
+              </button>
+            </div>
+          </div>
+          <div class="lg:col-span-6 grid grid-cols-2 gap-gutter-md">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBMhe6IX4OuoaaOCECn1sxtx0W8oNsv4o77hkFPaT-6sdVP7UWUoyGqJX___JjjFx-bXexnC7Sq30zkP-gnlUum-_1zolzNn2Ozbyq85G0DeHolT2zTNXDfLU_ZiCaXy4JT-A26uK4AQ86yrF5maeqwc1xm03kJtQr8avaxK9BV6QtEX1s5-4cwWcSsyTSVQ9LLZVXa4yq4lAMtO8vxnkuCmcV8kSZBIEHHSgBBGc_1U7B3FA" alt="Peri-Peri Smash Fries" class="w-full h-44 sm:h-52 object-cover rounded-lg border border-light-outline">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrB4Jd-iHFPUgfgD3A7PDxCBMS7Ag7EJAo_U47pUO0iqf9lQ8stGbfoGq221a3Us6pBTDm_RoYW_mjelWq1J1JS3UuBugXEuHw-69XcekHRAzBguWD5zY1MHMBFBsGN1uQZMqSJs7a1L6GzxaAnIfUCcn6zAK84q-6bZMc_Z89IgxAKs4Nn3O54E0ULlVpGKxq0vs1TMzVhjOtw-fFyhCNtL8LALlBcrgtbuG4vS1Zo4ZNcUbYDN" alt="Biscoff Swirl Blondie Brownies" class="w-full h-44 sm:h-52 object-cover rounded-lg border border-light-outline">
+          </div>
+        </div>
+      </section>
+
+      <!-- Live Enquiry Summary Strip -->
+      <section id="enquiry-summary" class="max-w-4xl mx-auto px-gutter-lg lg:px-gutter-xl pb-section">
+        <div class="rounded-xl bg-light-surface-container-lowest border border-light-outline-variant p-gutter-xl shadow-sm flex flex-col gap-gutter-md">
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-sm border-b border-light-outline-variant pb-gutter-md">
+            <div>
+              <h2 class="font-headline text-headline-sm text-brand-navy"><span data-design-text-token="headline-sm">Your Selected Combos</span></h2>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Ready to send to orders@thecraveclub.com</p>
+            </div>
+            <span id="tray-total" data-design-text-token="mono-md" class="font-mono text-mono-md text-brand-navy tabular-nums">₹959</span>
+          </div>
+          <ul id="tray-items" class="flex flex-col gap-gutter-xs text-body-md text-light-on-surface">
+            <li class="flex items-center justify-between gap-gutter-sm"><span data-design-text-token="body-md">The Crave Box for Two</span><span data-design-text-token="mono-md" class="font-mono text-mono-md text-brand-navy tabular-nums">₹959</span></li>
+          </ul>
+          <div class="flex flex-col sm:flex-row items-center justify-between gap-gutter-md pt-gutter-sm">
+            <a href="../menu/Menu.html" class="font-label text-label-md text-brand-navy hover:text-light-tertiary transition-colors"><span data-design-text-token="label-md">+ Add individual dishes from Menu</span></a>
+            <a href="../contact/ContactUs.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="w-full sm:w-auto inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-3 rounded-full bg-brand-gold text-brand-navy font-label hover:bg-light-secondary-container transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">send</span>
+              <span data-design-text-token="label-lg" class="text-label-lg font-label">Email Order Enquiry</span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <footer class="bg-brand-navy text-brand-cream border-t border-light-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-lg lg:px-gutter-xl py-gutter-xl grid grid-cols-1 md:grid-cols-12 gap-gutter-xl">
+        <div class="md:col-span-5 flex flex-col gap-gutter-sm">
+          <div class="flex items-center gap-gutter-sm">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCr3vZ8ksMk7W7BUsqRO37fQLEpHCZq6fndBL7nC2dwiye07HLhPa25QASpsXBU5RFBaY6EFoIVq8v2utMiZnZqQ37kOKgktIzKjhD2BM2sYKD_2E5w6amsVCn6Dtw8Ihy_pX82a2oNm0cn5Ols8-y7oUH1vr2ImorEz1h7CCgj5PoJ9-3KdP7rcwGIglgiAP6xzyX1BZKwkrND3wtIGMtKud9ZIr-qSotV0Z1FrNp0-KjeBU6KfAnKE6A" alt="The Crave Club" class="h-10 w-auto object-contain">
+            <span data-design-text-token="title-lg" class="font-headline text-title-lg text-brand-cream">The Crave Club</span>
+          </div>
+          <p class="font-body text-body-sm text-brand-cream opacity-85 max-w-sm"><span data-design-text-token="body-sm">Good Food. Great Mood. Cloud kitchen serving fresh burgers, pizza, pasta, loaded fries, and house desserts.</span></p>
+        </div>
+        <div class="md:col-span-4 flex flex-col gap-gutter-sm">
+          <p class="font-title text-title-md text-brand-gold"><span data-design-text-token="title-md">Pages</span></p>
+          <div class="grid grid-cols-2 gap-gutter-xs">
+            <a href="../home-editorial/HomeEditorial.html" class="font-body text-body-sm text-brand-cream hover:text-brand-gold"><span data-design-text-token="body-sm">Home</span></a>
+            <a href="../menu/Menu.html" class="font-body text-body-sm text-brand-cream hover:text-brand-gold"><span data-design-text-token="body-sm">Menu</span></a>
+            <a href="#top" class="font-body text-body-sm text-brand-cream hover:text-brand-gold"><span data-design-text-token="body-sm">Offers &amp; Combos</span></a>
+            <a href="../about/AboutUs.html" class="font-body text-body-sm text-brand-cream hover:text-brand-gold"><span data-design-text-token="body-sm">About Us</span></a>
+            <a href="../blog/Blog.html" class="font-body text-body-sm text-brand-cream hover:text-brand-gold"><span data-design-text-token="body-sm">Blog</span></a>
+            <a href="../contact/ContactUs.html" class="font-body text-body-sm text-brand-cream hover:text-brand-gold"><span data-design-text-token="body-sm">Contact Us</span></a>
+          </div>
+        </div>
+        <div class="md:col-span-3 flex flex-col gap-gutter-sm">
+          <p class="font-title text-title-md text-brand-gold"><span data-design-text-token="title-md">Order Enquiries</span></p>
+          <a href="mailto:orders@thecraveclub.com" class="font-body text-body-sm text-brand-cream hover:text-brand-gold"><span data-design-text-token="body-sm">orders@thecraveclub.com</span></a>
+          <p class="font-body text-body-sm text-brand-cream opacity-80"><span data-design-text-token="body-sm">© 2026 The Crave Club</span></p>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+  <script>
+    (function () {
+      const mobileBtn = document.getElementById('mobile-menu-btn');
+      const mobileNav = document.getElementById('mobile-nav');
+      if (mobileBtn && mobileNav) {
+        mobileBtn.addEventListener('click', () => {
+          const isHidden = mobileNav.hasAttribute('hidden');
+          if (isHidden) { mobileNav.removeAttribute('hidden'); mobileBtn.setAttribute('aria-expanded', 'true'); }
+          else { mobileNav.setAttribute('hidden', ''); mobileBtn.setAttribute('aria-expanded', 'false'); }
+        });
+      }
+
+      const occasionChips = document.querySelectorAll('.occasion-chip');
+      const comboCards = document.querySelectorAll('.combo-card');
+      occasionChips.forEach((chip) => {
+        chip.addEventListener('click', () => {
+          const target = chip.getAttribute('data-occasion') || 'All';
+          occasionChips.forEach((c) => {
+            const active = c === chip;
+            c.setAttribute('aria-pressed', active ? 'true' : 'false');
+            c.classList.toggle('bg-brand-navy', active);
+            c.classList.toggle('text-light-on-primary', active);
+            c.classList.toggle('bg-light-surface-container-lowest', !active);
+            c.classList.toggle('text-brand-navy', !active);
+            c.classList.toggle('border', !active);
+            c.classList.toggle('border-light-outline-variant', !active);
+          });
+          comboCards.forEach((card) => {
+            const tag = card.getAttribute('data-occasion-tag') || '';
+            if (target === 'All' || tag === target) card.removeAttribute('hidden');
+            else card.setAttribute('hidden', '');
+          });
+        });
+      });
+
+      let count = 1;
+      let total = 959;
+      const countText = document.getElementById('enquiry-count-text');
+      const trayTotal = document.getElementById('tray-total');
+      const trayItems = document.getElementById('tray-items');
+
+      document.querySelectorAll('.add-enquiry-btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const host = btn.closest('[data-combo-name]') || btn;
+          const name = host.getAttribute('data-combo-name') || 'Combo Bundle';
+          const price = parseFloat(host.getAttribute('data-combo-price') || '0');
+          count += 1;
+          total += price;
+          if (countText) countText.textContent = String(count);
+          if (trayTotal) trayTotal.textContent = `₹${Math.round(total).toLocaleString('en-IN')}`;
+          if (trayItems) {
+            const li = document.createElement('li');
+            li.className = 'flex items-center justify-between gap-gutter-sm';
+            li.innerHTML = `<span data-design-text-token="body-md">${name}</span><span data-design-text-token="mono-md" class="font-mono text-mono-md text-brand-navy tabular-nums">₹${Math.round(price).toLocaleString('en-IN')}</span>`;
+            trayItems.appendChild(li);
+          }
+        });
+      });
+    })();
+  </script>
+
+
+</body></html>

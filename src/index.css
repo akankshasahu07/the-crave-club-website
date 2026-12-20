@@ -1,0 +1,309 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-navy: #0D2240;
+  --color-brand-gold: #F9B21A;
+  --color-brand-red: #C00001;
+  --color-brand-red-bright: #E32619;
+  --color-brand-cream: #FDF6EC;
+  --color-brand-espresso: #3D2314;
+
+  --color-surface-canvas: #FDF6EC;
+  --color-surface-low: #FFF1EA;
+  --color-surface-container: #FFEADE;
+  --color-surface-high: #FDE3D4;
+  --color-surface-card: #FFFFFF;
+
+  --color-ink-primary: #261910;
+  --color-ink-muted: #44474E;
+  --color-outline-soft: #C4C6CE;
+  --color-outline-strong: #75777E;
+  --color-gold-hover: #FEB720;
+  --color-navy-hover: #17345E;
+
+  --font-headline: "Fraunces", Georgia, serif;
+  --font-body: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-mono: "Fragment Mono", ui-monospace, SFMono-Regular, monospace;
+
+  /* Menu — Midnight Navy & Gold Culinary Magazine tokens */
+  --color-mag-obsidian: #071326;
+  --color-mag-roast: #0D2240;
+  --color-mag-charcoal: #152E52;
+  --color-mag-elevated: #1D3B66;
+  --color-mag-ivory: #FDF6EC;
+  --color-mag-sand: #B8C7DE;
+  --color-mag-gold: #F9B21A;
+  --color-mag-gold-hover: #FFC645;
+  --color-mag-crimson: #C00001;
+  --color-mag-border: rgba(253, 246, 236, 0.16);
+  --font-mag-display: "Cormorant Garamond", Georgia, serif;
+  --font-mag-body: "Plus Jakarta Sans", system-ui, sans-serif;
+
+  /* Offers & Combos — Editorial Bento Grid tokens */
+  --color-offers-tertiary: #C00001;
+  --color-offers-surface-bright: #FFF8F5;
+  --color-offers-surface-high: #FDE3D4;
+  --color-offers-dark-container: #1D314F;
+  --font-offers-display: "Outfit", system-ui, sans-serif;
+  --font-offers-body: "Inter", system-ui, sans-serif;
+
+  /* About Us — Midnight Navy & Amber Bistro tokens */
+  --color-about-surface: #0A192F;
+  --color-about-surface-low: #112240;
+  --color-about-espresso: #1D314F;
+  --color-about-outline: #2A4166;
+  --color-about-ink: #FDF6EC;
+  --color-about-muted: #C4D1E6;
+  --color-about-navy: #061121;
+  --font-about-display: "Playfair Display", Georgia, serif;
+  --font-about-body: "DM Sans", system-ui, sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: var(--color-surface-canvas);
+    color: var(--color-ink-primary);
+    font-family: var(--font-body);
+  }
+
+  body {
+    margin: 0;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *, *::before, *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* 5-Scene Exact Hero Image Food-Assembly Reveal (original pixels only, zero zoom/spin/bounce) */
+@keyframes cc-scene-base-blur {
+  0% {
+    opacity: 0;
+    filter: blur(13px) brightness(0.86);
+  }
+  15% {
+    opacity: 1;
+    filter: blur(12px) brightness(0.90);
+  }
+  81% {
+    opacity: 1;
+    filter: blur(11px) brightness(0.92);
+  }
+  100% {
+    opacity: 1;
+    filter: blur(0px) brightness(1);
+  }
+}
+
+@keyframes cc-base-bun-settle {
+  0% {
+    opacity: 0;
+    transform: translate3d(0, 18px, 0);
+    filter: drop-shadow(0 12px 14px rgba(10, 6, 3, 0.45));
+  }
+  65% {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+    filter: drop-shadow(0 6px 8px rgba(10, 6, 3, 0.25));
+  }
+  100% {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+    filter: drop-shadow(0 0 0 rgba(10, 6, 3, 0));
+  }
+}
+
+@keyframes cc-slice-settle {
+  0% {
+    opacity: 0;
+    transform: translate3d(0, -34px, 0);
+    filter: drop-shadow(0 14px 16px rgba(10, 6, 3, 0.5));
+  }
+  72% {
+    opacity: 1;
+    transform: translate3d(0, 1.5px, 0);
+    filter: drop-shadow(0 6px 8px rgba(10, 6, 3, 0.28));
+  }
+  100% {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+    filter: drop-shadow(0 0 0 rgba(10, 6, 3, 0));
+  }
+}
+
+@keyframes cc-top-bun-settle {
+  0% {
+    opacity: 0;
+    transform: translate3d(0, -46px, 0);
+    filter: drop-shadow(0 16px 20px rgba(10, 6, 3, 0.52));
+  }
+  74% {
+    opacity: 1;
+    transform: translate3d(0, 1.5px, 0);
+    filter: drop-shadow(0 7px 10px rgba(10, 6, 3, 0.28));
+  }
+  100% {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+    filter: drop-shadow(0 0 0 rgba(10, 6, 3, 0));
+  }
+}
+
+@keyframes cc-fries-settle {
+  0% {
+    opacity: 0;
+    transform: translate3d(0, 42px, 0);
+    filter: drop-shadow(0 18px 22px rgba(10, 6, 3, 0.48));
+  }
+  78% {
+    opacity: 1;
+    transform: translate3d(0, -1px, 0);
+    filter: drop-shadow(0 8px 12px rgba(10, 6, 3, 0.22));
+  }
+  100% {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+    filter: drop-shadow(0 0 0 rgba(10, 6, 3, 0));
+  }
+}
+
+@keyframes cc-pizza-settle {
+  0% {
+    opacity: 0;
+    transform: translate3d(52px, 16px, 0);
+    filter: drop-shadow(-10px 14px 22px rgba(10, 6, 3, 0.48));
+  }
+  78% {
+    opacity: 1;
+    transform: translate3d(-1px, 0, 0);
+    filter: drop-shadow(-3px 6px 10px rgba(10, 6, 3, 0.2));
+  }
+  100% {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+    filter: drop-shadow(0 0 0 rgba(10, 6, 3, 0));
+  }
+}
+
+@keyframes cc-slices-clear {
+  0% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+
+@keyframes cc-steam-gentle {
+  0% {
+    opacity: 0;
+    transform: translate3d(0, 8px, 0) scale(0.92);
+  }
+  32% {
+    opacity: 0.28;
+  }
+  70% {
+    opacity: 0.14;
+    transform: translate3d(5px, -26px, 0) scale(1.08);
+  }
+  100% {
+    opacity: 0;
+    transform: translate3d(-3px, -54px, 0) scale(1.22);
+  }
+}
+
+.cc-hero-blur-seq {
+  animation: cc-scene-base-blur 6.2s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.cc-seq-overlay {
+  animation: cc-slices-clear 0.85s cubic-bezier(0.22, 1, 0.36, 1) 5.38s forwards;
+}
+
+.cc-b-1 {
+  opacity: 0;
+  animation: cc-base-bun-settle 0.5s cubic-bezier(0.22, 1, 0.36, 1) 0.85s forwards;
+}
+
+.cc-b-2 {
+  opacity: 0;
+  animation: cc-slice-settle 0.5s cubic-bezier(0.22, 1, 0.36, 1) 1.28s forwards;
+}
+
+.cc-b-3 {
+  opacity: 0;
+  animation: cc-slice-settle 0.52s cubic-bezier(0.22, 1, 0.36, 1) 1.70s forwards;
+}
+
+.cc-b-4 {
+  opacity: 0;
+  animation: cc-slice-settle 0.52s cubic-bezier(0.22, 1, 0.36, 1) 2.12s forwards;
+}
+
+.cc-b-5 {
+  opacity: 0;
+  animation: cc-slice-settle 0.48s cubic-bezier(0.22, 1, 0.36, 1) 2.54s forwards;
+}
+
+.cc-b-6 {
+  opacity: 0;
+  animation: cc-top-bun-settle 0.58s cubic-bezier(0.22, 1, 0.36, 1) 2.96s forwards;
+}
+
+.cc-seq-fries {
+  opacity: 0;
+  animation: cc-fries-settle 0.84s cubic-bezier(0.22, 1, 0.36, 1) 3.65s forwards;
+}
+
+.cc-seq-pizza {
+  opacity: 0;
+  animation: cc-pizza-settle 0.84s cubic-bezier(0.22, 1, 0.36, 1) 4.35s forwards;
+}
+
+.cc-seq-steam-1 {
+  opacity: 0;
+  animation: cc-steam-gentle 3s ease-out 2.2s infinite;
+}
+
+.cc-seq-steam-2 {
+  opacity: 0;
+  animation: cc-steam-gentle 3.4s ease-out 2.75s infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cc-hero-blur-seq,
+  .cc-seq-overlay,
+  .cc-b-1,
+  .cc-b-2,
+  .cc-b-3,
+  .cc-b-4,
+  .cc-b-5,
+  .cc-b-6,
+  .cc-seq-fries,
+  .cc-seq-pizza,
+  .cc-seq-steam-1,
+  .cc-seq-steam-2 {
+    animation: none !important;
+  }
+  .cc-hero-blur-seq {
+    opacity: 1 !important;
+    filter: none !important;
+  }
+  .cc-seq-overlay {
+    display: none !important;
+  }
+}

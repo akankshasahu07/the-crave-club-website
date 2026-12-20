@@ -1,0 +1,390 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Us — Espresso &amp; Gold Bistro | The Crave Club</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'brand-navy': '#0D2240',
+        'brand-gold': '#F9B21A',
+        'brand-red': '#E32619',
+        'brand-cream': '#FDF6EC',
+        'brand-espresso': '#3D2314',
+        'light-primary': '#0D2240',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#D6E3FF',
+        'light-on-primary-container': '#051B39',
+        'light-secondary': '#7E5700',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FEB720',
+        'light-on-secondary-container': '#281900',
+        'light-tertiary': '#C00001',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#FFDAD4',
+        'light-on-tertiary-container': '#410000',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FDF6EC',
+        'light-on-background': '#261910',
+        'light-surface': '#FDF6EC',
+        'light-surface-dim': '#EED5C7',
+        'light-surface-bright': '#FFF8F5',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#FFF1EA',
+        'light-surface-container': '#FFEADE',
+        'light-surface-container-high': '#FDE3D4',
+        'light-surface-container-highest': '#F7DECF',
+        'light-on-surface': '#261910',
+        'light-surface-variant': '#E1E2EB',
+        'light-on-surface-variant': '#44474E',
+        'light-outline': '#75777E',
+        'light-outline-variant': '#C4C6CE',
+        'light-inverse-surface': '#0D2240',
+        'light-inverse-on-surface': '#FDF6EC',
+        'light-inverse-primary': '#B4C7ED',
+        'light-shadow': '#000000',
+        'light-scrim': '#000000',
+        'dark-primary': '#B4C7ED',
+        'dark-on-primary': '#0D2240',
+        'dark-primary-container': '#1D314F',
+        'dark-on-primary-container': '#D6E3FF',
+        'dark-secondary': '#FFC253',
+        'dark-on-secondary': '#422C00',
+        'dark-secondary-container': '#E8A400',
+        'dark-on-secondary-container': '#281900',
+        'dark-tertiary': '#FFB4A8',
+        'dark-on-tertiary': '#690000',
+        'dark-tertiary-container': '#930001',
+        'dark-on-tertiary-container': '#FFDAD4',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#1D1108',
+        'dark-on-background': '#F7DECF',
+        'dark-surface': '#1D1108',
+        'dark-surface-dim': '#1D1108',
+        'dark-surface-bright': '#45362C',
+        'dark-surface-container-lowest': '#170C05',
+        'dark-surface-container-low': '#261910',
+        'dark-surface-container': '#2A1D14',
+        'dark-surface-container-high': '#35271D',
+        'dark-surface-container-highest': '#413228',
+        'dark-on-surface': '#F7DECF',
+        'dark-surface-variant': '#44474E',
+        'dark-on-surface-variant': '#C4C6CE',
+        'dark-outline': '#8E9098',
+        'dark-outline-variant': '#44474E',
+        'dark-inverse-surface': '#F7DECF',
+        'dark-inverse-on-surface': '#3C2D23',
+        'dark-inverse-primary': '#4C5F80',
+        'dark-shadow': '#000000',
+        'dark-scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '12px',
+        'md': '14px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Fredoka"', 'sans-serif'],
+        'headline': ['"Fredoka"', 'sans-serif'],
+        'title': ['"Cabin"', 'sans-serif'],
+        'body': ['"Cabin"', 'sans-serif'],
+        'label': ['"Cabin"', 'sans-serif'],
+        'mono': ['"Fragment Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '62px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'display-md': ['44px', { lineHeight: '50px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '30px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'headline-sm': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0.1px', fontWeight: '700' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['16px', { lineHeight: '24px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'body-sm': ['14px', { lineHeight: '20px', letterSpacing: '0.15px', fontWeight: '400' }],
+        'label-lg': ['15px', { lineHeight: '20px', letterSpacing: '0.2px', fontWeight: '700' }],
+        'label-md': ['13px', { lineHeight: '18px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '240ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <script>
+    if (globalThis.tailwind && globalThis.tailwind.config && globalThis.tailwind.config.theme && globalThis.tailwind.config.theme.extend) {
+      globalThis.tailwind.config.theme.extend.fontFamily = {
+        display: ['"Playfair Display"', 'serif'],
+        headline: ['"Playfair Display"', 'serif'],
+        title: ['"DM Sans"', 'sans-serif'],
+        body: ['"DM Sans"', 'sans-serif'],
+        label: ['"DM Sans"', 'sans-serif'],
+        mono: ['"Fragment Mono"', 'monospace'],
+      };
+      Object.assign(globalThis.tailwind.config.theme.extend.colors, {
+        'dark-surface': '#0A192F',
+        'dark-surface-container-low': '#112240',
+        'brand-espresso': '#1D314F',
+        'dark-outline-variant': '#2A4166',
+        'dark-on-surface': '#FDF6EC',
+        'dark-on-surface-variant': '#C4D1E6',
+        'brand-navy': '#061121',
+      });
+    }
+  </script>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cabin:wght@400;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Fragment+Mono&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-dark-surface text-dark-on-surface font-body antialiased">
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <div class="bg-brand-espresso text-brand-cream py-2 px-gutter-lg text-center border-b border-dark-outline-variant">
+      <p class="font-body text-body-sm flex items-center justify-center gap-gutter-sm flex-wrap">
+        <span data-component-id="badge-dot" data-component-type="badge" data-component-variant="dot" role="status" aria-label="Kitchen Open" class="inline-block w-2.5 h-2.5 rounded-full bg-brand-gold"></span>
+        <span data-design-text-token="body-sm">Nightly Cloud Bistro • Open 11:00 AM – 11:30 PM • Crafted to Order</span>
+      </p>
+    </div>
+
+    <header class="sticky top-0 z-30 bg-dark-surface border-b border-dark-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-lg lg:px-gutter-xl py-3 flex items-center justify-between gap-gutter-md">
+        <a href="../home-editorial/HomeEditorial.html" class="flex items-center gap-gutter-sm shrink-0 focus-visible:outline focus-visible:outline-2 focus-visible:outline-brand-gold rounded">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrCr3vZ8ksMk7W7BUsqRO37fQLEpHCZq6fndBL7nC2dwiye07HLhPa25QASpsXBU5RFBaY6EFoIVq8v2utMiZnZqQ37kOKgktIzKjhD2BM2sYKD_2E5w6amsVCn6Dtw8Ihy_pX82a2oNm0cn5Ols8-y7oUH1vr2ImorEz1h7CCgj5PoJ9-3KdP7rcwGIglgiAP6xzyX1BZKwkrND3wtIGMtKud9ZIr-qSotV0Z1FrNp0-KjeBU6KfAnKE6A" alt="The Crave Club Logo" class="h-12 w-auto object-contain">
+          <div class="hidden sm:flex flex-col">
+            <span data-design-text-token="title-lg" class="font-headline text-title-lg text-brand-cream leading-none">The Crave Club</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-brand-gold">Espresso Bistro</span>
+          </div>
+        </a>
+
+        <nav aria-label="Main navigation" class="hidden lg:flex items-center gap-gutter-lg">
+          <a href="../home-editorial/HomeEditorial.html" class="font-label text-label-lg text-dark-on-surface-variant hover:text-brand-gold transition-colors duration-state-change pb-1"><span data-design-text-token="label-lg">Home</span></a>
+          <a href="../menu/Menu.html" class="font-label text-label-lg text-dark-on-surface-variant hover:text-brand-gold transition-colors duration-state-change pb-1"><span data-design-text-token="label-lg">Menu</span></a>
+          <a href="../offers/OffersAndCombos.html" class="font-label text-label-lg text-dark-on-surface-variant hover:text-brand-gold transition-colors duration-state-change pb-1"><span data-design-text-token="label-lg">Offers &amp; Combos</span></a>
+          <a href="#top" aria-current="page" class="font-label text-label-lg text-brand-gold border-b-2 border-brand-gold pb-1"><span data-design-text-token="label-lg">About Us</span></a>
+          <a href="../blog/Blog.html" class="font-label text-label-lg text-dark-on-surface-variant hover:text-brand-gold transition-colors duration-state-change pb-1"><span data-design-text-token="label-lg">Blog</span></a>
+          <a href="../contact/ContactUs.html" class="font-label text-label-lg text-dark-on-surface-variant hover:text-brand-gold transition-colors duration-state-change pb-1"><span data-design-text-token="label-lg">Contact Us</span></a>
+        </nav>
+
+        <div class="flex items-center gap-gutter-sm">
+          <a href="../contact/ContactUs.html" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-md sm:px-gutter-lg py-2.5 rounded-full bg-brand-gold text-brand-navy font-label shadow-sm hover:bg-light-secondary-container transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">mail</span>
+            <span data-design-text-token="label-lg" class="text-label-lg font-label">Order Enquiry</span>
+            <span id="enquiry-count-badge" data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" role="status" class="inline-flex items-center justify-center min-w-6 h-6 px-2 rounded-full bg-brand-red text-light-on-tertiary font-label">
+              <span data-design-text-token="label-sm" class="text-label-sm font-label tabular-nums">2</span>
+            </span>
+          </a>
+          <button id="mobile-menu-btn" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Toggle navigation menu" aria-expanded="false" class="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded-full bg-dark-surface-container-low text-brand-cream border border-dark-outline-variant">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">menu</span>
+          </button>
+        </div>
+      </div>
+
+      <nav id="mobile-nav" hidden aria-label="Mobile navigation" class="lg:hidden border-t border-dark-outline-variant bg-dark-surface-container-low px-gutter-lg py-gutter-md flex flex-col gap-gutter-sm">
+        <a href="../home-editorial/HomeEditorial.html" class="font-label text-label-lg text-dark-on-surface-variant py-1.5"><span data-design-text-token="label-lg">Home</span></a>
+        <a href="../menu/Menu.html" class="font-label text-label-lg text-dark-on-surface-variant py-1.5"><span data-design-text-token="label-lg">Menu</span></a>
+        <a href="../offers/OffersAndCombos.html" class="font-label text-label-lg text-dark-on-surface-variant py-1.5"><span data-design-text-token="label-lg">Offers &amp; Combos</span></a>
+        <a href="#top" class="font-label text-label-lg text-brand-gold py-1.5"><span data-design-text-token="label-lg">About Us</span></a>
+        <a href="../blog/Blog.html" class="font-label text-label-lg text-dark-on-surface-variant py-1.5"><span data-design-text-token="label-lg">Blog</span></a>
+        <a href="../contact/ContactUs.html" class="font-label text-label-lg text-dark-on-surface-variant py-1.5"><span data-design-text-token="label-lg">Contact Us</span></a>
+      </nav>
+    </header>
+
+    <main id="top" class="flex-1">
+
+      <!-- Centered Magazine Masthead Hero -->
+      <section class="max-w-7xl mx-auto px-gutter-lg lg:px-gutter-xl pt-gutter-xl pb-section flex flex-col items-center text-center gap-gutter-lg">
+        <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center px-4 py-1.5 rounded-full bg-brand-red text-light-on-tertiary font-label">
+          <span data-design-text-token="label-sm" class="text-label-sm font-label">The Crave Club • Est. 2023</span>
+        </span>
+        <h1 class="font-headline text-display-md-mobile lg:text-display-md text-brand-cream text-balance max-w-3xl">
+          <span data-design-text-token="display-md">Crafted After Dark. Delivered Like Fine Comfort.</span>
+        </h1>
+        <p class="font-body text-body-lg text-dark-on-surface-variant max-w-2xl text-pretty">
+          <span data-design-text-token="body-lg">We traded white tablecloths for a high-heat culinary studio dedicated to blistered stone-baked crusts, lacy smash burgers, and slow-simmered sauces that arrive steaming hot.</span>
+        </p>
+        <div class="w-full relative pt-gutter-sm">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrA9s5Iyvjj8nz0HlKY4I6UxbDf-LcqlcsXyVc6V7Q0OO9Dd8pyphKKbttXFqVKIGOpEdrCE4mPvQ9JWlxtWqiLPM34gl-JjzAws7qfTXaMzPEmTer_Bdw8GFAUAPkvbezVWawxGbnBXa707Zrl-11fBhRTWTsrMiA7MXmYcZjb6lzRuHHMbEVHX8WmG7lvlAdpYSy06yj1_r3VxxoFa2hX5iGpy7JXwR9pHzEfnsEHQFF5mtQ" alt="Signature Crave Club feast spread in warm bistro lighting" class="w-full h-72 sm:h-96 lg:h-[460px] object-cover rounded-xl border border-dark-outline-variant shadow-lg">
+        </div>
+      </section>
+
+      <!-- Alternating Editorial Chapters -->
+      <section class="max-w-7xl mx-auto px-gutter-lg lg:px-gutter-xl pb-section flex flex-col gap-section">
+
+        <!-- Chapter 1: Ingredients -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+          <div class="lg:col-span-6">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrDxXrnhNiFp2UQPKr5ZrAocgpmkItansJKS944kfRo0r2OcMOHFpJFLyzxjNDTU1o6siOP7AImCSZJ2qOAV4s7kof2VB_FEJeOpNor23-LU-cVvgMMo6fk0gyvcZabGraed3HkcIqHZkYeqmDWUY-mTVF5d96UhJKseLJe7zR07OE5AgJ4oQsS1Za1w-NchmAOgS7eDDVDFMgGCA8z5gpzSCYAsSjCR-vSwJpqYBi14pn3Btb52KyQs-kuV" alt="Fresh heirloom tomatoes, basil, garlic, and brioche buns" class="w-full h-72 sm:h-80 object-cover rounded-xl border border-dark-outline-variant">
+          </div>
+          <div class="lg:col-span-6 flex flex-col gap-gutter-md">
+            <span data-design-text-token="mono-md" class="font-mono text-mono-md text-brand-gold">01 / MORNING PROVENANCE</span>
+            <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-brand-cream text-balance">
+              <span data-design-text-token="headline-lg">Every Sauce Simmers Before Sunrise.</span>
+            </h2>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface-variant">
+              <span data-design-text-token="body-md">Before the lunch rush begins, our prep cooks crush San Marzano tomatoes, roast whole bulbs of garlic in olive oil, and portion 48-hour cold-fermented dough balls. Nothing arrives pre-mixed or frozen.</span>
+            </p>
+            <div class="grid grid-cols-2 gap-gutter-md pt-1">
+              <div class="rounded-lg bg-dark-surface-container-low border border-dark-outline-variant p-gutter-md">
+                <span data-design-text-token="mono-md" class="font-mono text-mono-md text-brand-gold">48 Hours</span>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant mt-1">Cold dough fermentation for airy crusts</p>
+              </div>
+              <div class="rounded-lg bg-dark-surface-container-low border border-dark-outline-variant p-gutter-md">
+                <span data-design-text-token="mono-md" class="font-mono text-mono-md text-brand-gold">450°F</span>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant mt-1">Flat-top sear for caramelized edges</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Chapter 2: Stone-Baked & Pastry Craft -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+          <div class="lg:col-span-6 order-2 lg:order-1 flex flex-col gap-gutter-md">
+            <span data-design-text-token="mono-md" class="font-mono text-mono-md text-brand-gold">02 / THE PASS &amp; PASTRY</span>
+            <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-brand-cream text-balance">
+              <span data-design-text-token="headline-lg">From Blistered Pies to Espresso Tiramisu.</span>
+            </h2>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface-variant">
+              <span data-design-text-token="body-md">Our kitchen pairs savory comfort with an in-house pastry bench. While firehouse pepperoni pies blister on stone decks, our pastry team layers espresso-soaked ladyfingers with whipped mascarpone for late-night sweet cravings.</span>
+            </p>
+            <div class="flex flex-wrap gap-gutter-md pt-1">
+              <a href="../menu/Menu.html" class="inline-flex items-center gap-gutter-sm px-gutter-lg py-3 rounded-full bg-brand-gold text-brand-navy font-label hover:bg-light-secondary-container transition-colors duration-state-change">
+                <span data-design-text-token="label-lg" class="text-label-lg font-label">Explore the Menu</span>
+              </a>
+            </div>
+          </div>
+          <div class="lg:col-span-6 order-1 lg:order-2 grid grid-cols-2 gap-gutter-md">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBJPQ4cTSTTQDllnmDPcC1HdXCLb3p7GhA1_cINlT3ELooD0dQrTkn0UxUMl0OpUljR4SB23BTfrL0lx4zbMRkiWSfy8Mn22LCjAGtmuV10EgXAdMbcSywDICKR8_QYj-D12i4AXUDPpRSdiVj0S7y0iXTlDjLixwD_RL8saZxqACWRNXmWTEPt_0Nk9ueCOMUFJIYK_CEHlEg_A6sp8Fv2N24-MnRRyFtOgpIhOad1_hPm" alt="Stone-baked pepperoni pizza" class="w-full h-64 sm:h-72 object-cover rounded-xl border border-dark-outline-variant">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrC25BFnnOCZB1m5b4JkS1e-bUvJ6lqCIR9eH9imtcGV_giKaWR8fNyu7BzRHwQU0jCz3JU6QRjSe2GEUzVtTmqEKxo36qR1_k6vOegGN7GS0DSBKJsOgIkxVWRcD5PCYVzvqMnAMOsIInu2oYXcOXz5u2a68r6mQdANKic6So0HD_FoDx9EAAINJRwaBrxu0WVKhWU72-ii5VCWQ_dT2ZGOAIyZbjVyD_ylyxTt-7X2x6GKxO-mBA" alt="Espresso mascarpone tiramisu" class="w-full h-64 sm:h-72 object-cover rounded-xl border border-dark-outline-variant">
+          </div>
+        </div>
+
+      </section>
+
+      <!-- 3-Column Chef & Promise Strip -->
+      <section class="max-w-7xl mx-auto px-gutter-lg lg:px-gutter-xl pb-section">
+        <div class="rounded-xl bg-dark-surface-container-low border border-dark-outline-variant p-gutter-xl lg:p-12 flex flex-col gap-gutter-lg">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md border-b border-dark-outline-variant pb-gutter-md">
+            <div>
+              <span data-design-text-token="label-md" class="font-label text-label-md text-brand-gold uppercase">The Crew Behind the Pass</span>
+              <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-brand-cream"><span data-design-text-token="headline-lg">Three Leads. One Standard.</span></h2>
+            </div>
+            <a href="../contact/ContactUs.html" class="font-label text-label-lg text-brand-gold hover:underline"><span data-design-text-token="label-lg">Book Group Catering →</span></a>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
+            <article class="h-full rounded-lg bg-dark-surface border border-dark-outline-variant p-gutter-lg flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-brand-gold uppercase">Culinary Director</span>
+              <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-brand-cream">Chef Aarav Mehta</h3>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant">Architect of our 48-hour dough program and signature double-smash sear technique.</p>
+            </article>
+            <article class="h-full rounded-lg bg-dark-surface border border-dark-outline-variant p-gutter-lg flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-brand-gold uppercase">Pastry &amp; Cold Brew</span>
+              <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-brand-cream">Nadia Kapoor</h3>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant">Leads small-batch tiramisu, salted fudge brownies, and 18-hour cold-steeped brews.</p>
+            </article>
+            <article class="h-full rounded-lg bg-dark-surface border border-dark-outline-variant p-gutter-lg flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-brand-gold uppercase">Dispatch &amp; Concierge</span>
+              <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-brand-cream">Rohan Deshmukh</h3>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant">Ensures steam-vented thermal packaging and 15-minute email catering confirmations.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <footer class="bg-brand-navy text-brand-cream border-t border-light-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-lg lg:px-gutter-xl py-gutter-xl grid grid-cols-1 md:grid-cols-12 gap-gutter-xl">
+        <div class="md:col-span-5 flex flex-col gap-gutter-sm">
+          <div class="flex items-center gap-gutter-sm">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCr3vZ8ksMk7W7BUsqRO37fQLEpHCZq6fndBL7nC2dwiye07HLhPa25QASpsXBU5RFBaY6EFoIVq8v2utMiZnZqQ37kOKgktIzKjhD2BM2sYKD_2E5w6amsVCn6Dtw8Ihy_pX82a2oNm0cn5Ols8-y7oUH1vr2ImorEz1h7CCgj5PoJ9-3KdP7rcwGIglgiAP6xzyX1BZKwkrND3wtIGMtKud9ZIr-qSotV0Z1FrNp0-KjeBU6KfAnKE6A" alt="The Crave Club" class="h-10 w-auto object-contain">
+            <span data-design-text-token="title-lg" class="font-headline text-title-lg text-brand-cream">The Crave Club</span>
+          </div>
+          <p class="font-body text-body-sm text-brand-cream opacity-85 max-w-sm"><span data-design-text-token="body-sm">Good Food. Great Mood. Cloud kitchen serving fresh burgers, pizza, pasta, loaded fries, and house desserts.</span></p>
+        </div>
+        <div class="md:col-span-4 flex flex-col gap-gutter-sm">
+          <p class="font-title text-title-md text-brand-gold"><span data-design-text-token="title-md">Pages</span></p>
+          <div class="grid grid-cols-2 gap-gutter-xs">
+            <a href="../home-editorial/HomeEditorial.html" class="font-body text-body-sm text-brand-cream hover:text-brand-gold"><span data-design-text-token="body-sm">Home</span></a>
+            <a href="../menu/Menu.html" class="font-body text-body-sm text-brand-cream hover:text-brand-gold"><span data-design-text-token="body-sm">Menu</span></a>
+            <a href="../offers/OffersAndCombos.html" class="font-body text-body-sm text-brand-cream hover:text-brand-gold"><span data-design-text-token="body-sm">Offers &amp; Combos</span></a>
+            <a href="#top" class="font-body text-body-sm text-brand-cream hover:text-brand-gold"><span data-design-text-token="body-sm">About Us</span></a>
+            <a href="../blog/Blog.html" class="font-body text-body-sm text-brand-cream hover:text-brand-gold"><span data-design-text-token="body-sm">Blog</span></a>
+            <a href="../contact/ContactUs.html" class="font-body text-body-sm text-brand-cream hover:text-brand-gold"><span data-design-text-token="body-sm">Contact Us</span></a>
+          </div>
+        </div>
+        <div class="md:col-span-3 flex flex-col gap-gutter-sm">
+          <p class="font-title text-title-md text-brand-gold"><span data-design-text-token="title-md">Order Enquiries</span></p>
+          <a href="mailto:orders@thecraveclub.com" class="font-body text-body-sm text-brand-cream hover:text-brand-gold"><span data-design-text-token="body-sm">orders@thecraveclub.com</span></a>
+          <p class="font-body text-body-sm text-brand-cream opacity-80"><span data-design-text-token="body-sm">© 2026 The Crave Club</span></p>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+  <script>
+    (function () {
+      const mobileBtn = document.getElementById('mobile-menu-btn');
+      const mobileNav = document.getElementById('mobile-nav');
+      if (mobileBtn && mobileNav) {
+        mobileBtn.addEventListener('click', () => {
+          const isHidden = mobileNav.hasAttribute('hidden');
+          if (isHidden) { mobileNav.removeAttribute('hidden'); mobileBtn.setAttribute('aria-expanded', 'true'); }
+          else { mobileNav.setAttribute('hidden', ''); mobileBtn.setAttribute('aria-expanded', 'false'); }
+        });
+      }
+    })();
+  </script>
+
+
+</body></html>

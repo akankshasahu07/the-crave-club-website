@@ -1,0 +1,771 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Crave Club — Good Food. Great Mood.</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="c9aa41e2c588ab3f===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'brand-navy': '#0D2240',
+        'brand-gold': '#F9B21A',
+        'brand-red': '#E32619',
+        'brand-cream': '#FDF6EC',
+        'brand-espresso': '#3D2314',
+        'light-primary': '#0D2240',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#D6E3FF',
+        'light-on-primary-container': '#051B39',
+        'light-secondary': '#7E5700',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FEB720',
+        'light-on-secondary-container': '#281900',
+        'light-tertiary': '#C00001',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#FFDAD4',
+        'light-on-tertiary-container': '#410000',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FDF6EC',
+        'light-on-background': '#261910',
+        'light-surface': '#FDF6EC',
+        'light-surface-dim': '#EED5C7',
+        'light-surface-bright': '#FFF8F5',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#FFF1EA',
+        'light-surface-container': '#FFEADE',
+        'light-surface-container-high': '#FDE3D4',
+        'light-surface-container-highest': '#F7DECF',
+        'light-on-surface': '#261910',
+        'light-surface-variant': '#E1E2EB',
+        'light-on-surface-variant': '#44474E',
+        'light-outline': '#75777E',
+        'light-outline-variant': '#C4C6CE',
+        'light-inverse-surface': '#0D2240',
+        'light-inverse-on-surface': '#FDF6EC',
+        'light-inverse-primary': '#B4C7ED',
+        'light-shadow': '#000000',
+        'light-scrim': '#000000',
+        'dark-primary': '#B4C7ED',
+        'dark-on-primary': '#0D2240',
+        'dark-primary-container': '#1D314F',
+        'dark-on-primary-container': '#D6E3FF',
+        'dark-secondary': '#FFC253',
+        'dark-on-secondary': '#422C00',
+        'dark-secondary-container': '#E8A400',
+        'dark-on-secondary-container': '#281900',
+        'dark-tertiary': '#FFB4A8',
+        'dark-on-tertiary': '#690000',
+        'dark-tertiary-container': '#930001',
+        'dark-on-tertiary-container': '#FFDAD4',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#1D1108',
+        'dark-on-background': '#F7DECF',
+        'dark-surface': '#1D1108',
+        'dark-surface-dim': '#1D1108',
+        'dark-surface-bright': '#45362C',
+        'dark-surface-container-lowest': '#170C05',
+        'dark-surface-container-low': '#261910',
+        'dark-surface-container': '#2A1D14',
+        'dark-surface-container-high': '#35271D',
+        'dark-surface-container-highest': '#413228',
+        'dark-on-surface': '#F7DECF',
+        'dark-surface-variant': '#44474E',
+        'dark-on-surface-variant': '#C4C6CE',
+        'dark-outline': '#8E9098',
+        'dark-outline-variant': '#44474E',
+        'dark-inverse-surface': '#F7DECF',
+        'dark-inverse-on-surface': '#3C2D23',
+        'dark-inverse-primary': '#4C5F80',
+        'dark-shadow': '#000000',
+        'dark-scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '12px',
+        'md': '14px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Fredoka"', 'sans-serif'],
+        'headline': ['"Fredoka"', 'sans-serif'],
+        'title': ['"Cabin"', 'sans-serif'],
+        'body': ['"Cabin"', 'sans-serif'],
+        'label': ['"Cabin"', 'sans-serif'],
+        'mono': ['"Fragment Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '62px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'display-md': ['44px', { lineHeight: '50px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '30px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'headline-sm': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0.1px', fontWeight: '700' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['16px', { lineHeight: '24px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'body-sm': ['14px', { lineHeight: '20px', letterSpacing: '0.15px', fontWeight: '400' }],
+        'label-lg': ['15px', { lineHeight: '20px', letterSpacing: '0.2px', fontWeight: '700' }],
+        'label-md': ['13px', { lineHeight: '18px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '240ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <script>
+    if (globalThis.tailwind && globalThis.tailwind.config && globalThis.tailwind.config.theme && globalThis.tailwind.config.theme.extend) {
+      globalThis.tailwind.config.theme.extend.fontFamily = {
+        display: ['"Fraunces"', 'serif'],
+        headline: ['"Fraunces"', 'serif'],
+        title: ['"Plus Jakarta Sans"', 'sans-serif'],
+        body: ['"Plus Jakarta Sans"', 'sans-serif'],
+        label: ['"Plus Jakarta Sans"', 'sans-serif'],
+        mono: ['"Fragment Mono"', 'monospace'],
+      };
+    }
+  </script>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cabin:wght@400;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Fragment+Mono&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Top Announcement Bar -->
+    <div class="bg-brand-navy text-brand-cream py-2 px-gutter-lg text-center">
+      <p class="font-body text-body-sm flex items-center justify-center gap-gutter-sm flex-wrap">
+        <span data-component-id="badge-dot" data-component-type="badge" data-component-variant="dot" role="status" aria-label="Kitchen Open" class="inline-block w-2.5 h-2.5 rounded-full bg-brand-gold"></span>
+        <span data-design-text-token="body-sm">Kitchen Open Daily 11:00 AM – 11:30 PM • Direct Email &amp; Catering Enquiries Welcome</span>
+      </p>
+    </div>
+
+    <!-- Centered Editorial Header -->
+    <header class="sticky top-0 z-30 bg-light-surface border-b border-light-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-lg lg:px-gutter-xl py-3 flex items-center justify-between gap-gutter-md">
+        <a href="#top" class="flex items-center gap-gutter-sm shrink-0 focus-visible:outline focus-visible:outline-2 focus-visible:outline-brand-navy rounded">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrAtA7GZa_rGzQd_2Iq1ktbG3LDN4VqPYMAEgN-F2oeENoH9spoyygxRCF-H-lMlnFaVid75FQb1Tg8OiPqdtKrBAMldJhsSIMK6iU7zo0zjm-aEcp6POgeAm7KCrtn9PInVhUhVgZEkCDcWG1BGdwwVfAQ21m5f8lfBuxltdO2tTH4cdEFa-0fgJ14ffKCybxzazx1u05JMFXQS1oq8DHySko9dVQHnYycW-fyQ2_gyxt7IPETFRyoug4o" alt="The Crave Club Logo" class="h-12 w-auto object-contain" data-stitch-original-src="c70c06ae6ed90774===../../uploads/crave-club-culinary-logo-3ff8bc.png">
+          <div class="hidden sm:flex flex-col">
+            <span data-design-text-token="title-lg" class="font-headline text-title-lg text-brand-navy leading-none">The Crave Club</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Cloud Kitchen</span>
+          </div>
+        </a>
+
+        <nav aria-label="Main navigation" class="hidden lg:flex items-center gap-gutter-lg">
+          <a href="#top" aria-current="page" class="font-label text-label-lg text-brand-navy border-b-2 border-brand-gold pb-1"><span data-design-text-token="label-lg">Home</span></a>
+          <a href="#menu" class="font-label text-label-lg text-light-on-surface-variant hover:text-brand-navy transition-colors duration-state-change pb-1"><span data-design-text-token="label-lg">Menu</span></a>
+          <a href="#offers" class="font-label text-label-lg text-light-on-surface-variant hover:text-brand-navy transition-colors duration-state-change pb-1"><span data-design-text-token="label-lg">Offers &amp; Combos</span></a>
+          <a href="#about" class="font-label text-label-lg text-light-on-surface-variant hover:text-brand-navy transition-colors duration-state-change pb-1"><span data-design-text-token="label-lg">About Us</span></a>
+          <a href="#blog" class="font-label text-label-lg text-light-on-surface-variant hover:text-brand-navy transition-colors duration-state-change pb-1"><span data-design-text-token="label-lg">Blog</span></a>
+          <a href="#contact" class="font-label text-label-lg text-light-on-surface-variant hover:text-brand-navy transition-colors duration-state-change pb-1"><span data-design-text-token="label-lg">Contact Us</span></a>
+        </nav>
+
+        <div class="flex items-center gap-gutter-sm">
+          <a href="#enquiry" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-md sm:px-gutter-lg py-2.5 rounded-full bg-brand-gold text-brand-navy font-label shadow-sm hover:bg-light-secondary-container transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">mail</span>
+            <span data-design-text-token="label-lg" class="text-label-lg font-label">Order Enquiry</span>
+            <span id="enquiry-count-badge" data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" role="status" class="inline-flex items-center justify-center min-w-6 h-6 px-2 rounded-full bg-brand-red text-light-on-tertiary font-label">
+              <span id="enquiry-count-text" data-design-text-token="label-sm" class="text-label-sm font-label tabular-nums">2</span>
+            </span>
+          </a>
+          <button id="mobile-menu-btn" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Toggle navigation menu" aria-expanded="false" class="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded-full bg-light-surface-container-low text-brand-navy border border-light-outline-variant">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">menu</span>
+          </button>
+        </div>
+      </div>
+
+      <nav id="mobile-nav" hidden aria-label="Mobile navigation" class="lg:hidden border-t border-light-outline-variant bg-light-surface-container-lowest px-gutter-lg py-gutter-md flex flex-col gap-gutter-sm">
+        <a href="#top" class="font-label text-label-lg text-brand-navy py-1.5"><span data-design-text-token="label-lg">Home</span></a>
+        <a href="#menu" class="font-label text-label-lg text-light-on-surface-variant py-1.5"><span data-design-text-token="label-lg">Menu</span></a>
+        <a href="#offers" class="font-label text-label-lg text-light-on-surface-variant py-1.5"><span data-design-text-token="label-lg">Offers &amp; Combos</span></a>
+        <a href="#about" class="font-label text-label-lg text-light-on-surface-variant py-1.5"><span data-design-text-token="label-lg">About Us</span></a>
+        <a href="#blog" class="font-label text-label-lg text-light-on-surface-variant py-1.5"><span data-design-text-token="label-lg">Blog</span></a>
+        <a href="#contact" class="font-label text-label-lg text-light-on-surface-variant py-1.5"><span data-design-text-token="label-lg">Contact Us</span></a>
+      </nav>
+    </header>
+
+    <main id="top" class="flex-1">
+
+      <!-- Variant 1 Layout: Centered Editorial Hero + Wide Framed Feast Banner Below -->
+      <section class="max-w-7xl mx-auto px-gutter-lg lg:px-gutter-xl py-gutter-xl lg:py-section flex flex-col gap-gutter-xl">
+        <div class="max-w-3xl mx-auto text-center flex flex-col items-center gap-gutter-lg">
+          <div class="inline-flex items-center gap-gutter-sm px-3 py-1 rounded-full bg-light-surface-container border border-light-outline-variant">
+            <span class="material-symbols-outlined text-label-lg text-brand-red" aria-hidden="true">local_fire_department</span>
+            <span data-design-text-token="label-md" class="font-label text-label-md text-brand-navy">Good Food. Great Mood.</span>
+          </div>
+
+          <h1 class="font-headline text-display-lg-mobile lg:text-display-lg text-brand-navy text-balance">
+            <span data-design-text-token="display-lg">Cravings. Delivered Fresh From Our Kitchen.</span>
+          </h1>
+
+          <p class="font-body text-body-lg text-light-on-surface-variant max-w-prose text-pretty">
+            <span data-design-text-token="body-lg">
+              Smash burgers, loaded fries, stone-baked pizzas, creamy pastas, and house tiramisu—crafted to order for solo cravings, group feasts, and direct email catering enquiries.
+            </span>
+          </p>
+
+          <div class="flex flex-wrap items-center justify-center gap-gutter-md">
+            <a href="#enquiry" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3.5 rounded-full bg-brand-gold text-brand-navy font-label shadow-sm hover:bg-light-secondary-container transition-colors duration-state-change">
+              <span data-design-text-token="label-lg" class="text-label-lg font-label">Send Order Enquiry</span>
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+            </a>
+            <a href="#menu" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3.5 rounded-full bg-brand-navy text-light-on-primary font-label hover:bg-light-primary transition-colors duration-state-change">
+              <span data-design-text-token="label-lg" class="text-label-lg font-label">Explore Full Menu</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Wide Editorial Banner + Metrics Strip -->
+        <div class="rounded-xl overflow-hidden bg-brand-navy border border-light-outline-variant shadow-md">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrCFeSfNfTV5sYSCq0UN5VgEXlt2YMMZ7hBWaR2RZxLPtBhitfcOSqDWDL6qQmI_8d3IyHbZ4r0xJ88y1rluzPtX1FVOZhOQE8fDA80S8_ETxHsGRNNVHinSfiUk5XpGi6FkZ6h_tEK4IhPlZqE3Sqjd51D-k1cB0XljQu6Q__yWTQJxmCO2k1V2k4TSwCXMEdMRgxMKLUzvHOFmq5vOv6xc69buCAY2BYeRJBxHZmlxJc4L23La59RcrD-s" alt="The Crave Club signature spread featuring double smash burger with rising steam, loaded fries, and stone-baked pizza" class="w-full h-72 sm:h-96 lg:h-[460px] object-cover" data-stitch-original-src="142951096d04df91===../../images/hero_feast_motion.jpg">
+          <div class="p-gutter-lg lg:px-gutter-xl bg-brand-navy text-brand-cream grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-center">
+            <div class="lg:col-span-6 flex items-center justify-between lg:justify-start gap-gutter-md">
+              <div>
+                <p class="font-title text-title-md text-brand-gold"><span data-design-text-token="title-md">Tonight&#39;s House Favorite</span></p>
+                <p class="font-body text-body-sm text-brand-cream"><span data-design-text-token="body-sm">Double Smash + Loaded Fries + Cold Brew</span></p>
+              </div>
+              <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center px-3 py-1 rounded-full bg-brand-red text-light-on-tertiary font-label shrink-0">
+                <span data-design-text-token="label-sm" class="text-label-sm font-label">Hot &amp; Fresh</span>
+              </span>
+            </div>
+            <div class="lg:col-span-6 grid grid-cols-3 gap-gutter-md border-t lg:border-t-0 lg:border-l border-light-outline pt-gutter-md lg:pt-0 lg:pl-gutter-xl">
+              <div>
+                <p class="font-headline text-headline-sm text-brand-gold tabular-nums"><span data-design-text-token="headline-sm">10</span></p>
+                <p class="font-body text-body-sm text-brand-cream"><span data-design-text-token="body-sm">Menu Categories</span></p>
+              </div>
+              <div>
+                <p class="font-headline text-headline-sm text-brand-gold tabular-nums"><span data-design-text-token="headline-sm">15 min</span></p>
+                <p class="font-body text-body-sm text-brand-cream"><span data-design-text-token="body-sm">Enquiry Reply</span></p>
+              </div>
+              <div>
+                <p class="font-headline text-headline-sm text-brand-gold tabular-nums"><span data-design-text-token="headline-sm">100%</span></p>
+                <p class="font-body text-body-sm text-brand-cream"><span data-design-text-token="body-sm">Cooked to Order</span></p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Variant 1 Menu Layout: Left Category Sidebar + Right 2-Column Dish Grid -->
+      <section id="menu" class="bg-light-surface-container-low py-section border-y border-light-outline-variant">
+        <div class="max-w-7xl mx-auto px-gutter-lg lg:px-gutter-xl grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+          <div class="lg:col-span-4 flex flex-col gap-gutter-lg lg:sticky lg:top-24">
+            <div class="flex flex-col gap-gutter-xs">
+              <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-brand-navy">
+                <span data-design-text-token="headline-lg">Explore Our 10 Crave Categories</span>
+              </h2>
+              <p class="font-body text-body-md text-light-on-surface-variant">
+                <span data-design-text-token="body-md">Filter by category and tap any dish to add it directly to your email order enquiry.</span>
+              </p>
+            </div>
+
+            <div id="category-filters" class="flex flex-wrap gap-gutter-sm" role="group" aria-label="Menu categories">
+              <button data-category="All" data-component-id="chip-filter-active" data-component-type="chip" data-component-variant="filter" aria-pressed="true" type="button" class="category-chip inline-flex items-center gap-gutter-xs px-gutter-md py-2 rounded-full bg-brand-navy text-light-on-primary font-label transition-colors duration-state-change">
+                <span data-design-text-token="label-md" class="text-label-md font-label">All Cravings</span>
+              </button>
+              <button data-category="Burgers" data-component-id="chip-filter" data-component-type="chip" data-component-variant="filter" aria-pressed="false" type="button" class="category-chip inline-flex items-center gap-gutter-xs px-gutter-md py-2 rounded-full bg-light-surface-container-lowest text-brand-navy border border-light-outline-variant hover:bg-light-surface-container font-label transition-colors duration-state-change">
+                <span data-design-text-token="label-md" class="text-label-md font-label">Burgers</span>
+              </button>
+              <button data-category="Sandwiches" data-component-id="chip-filter" data-component-type="chip" data-component-variant="filter" aria-pressed="false" type="button" class="category-chip inline-flex items-center gap-gutter-xs px-gutter-md py-2 rounded-full bg-light-surface-container-lowest text-brand-navy border border-light-outline-variant hover:bg-light-surface-container font-label transition-colors duration-state-change">
+                <span data-design-text-token="label-md" class="text-label-md font-label">Sandwiches</span>
+              </button>
+              <button data-category="Loaded Fries" data-component-id="chip-filter" data-component-type="chip" data-component-variant="filter" aria-pressed="false" type="button" class="category-chip inline-flex items-center gap-gutter-xs px-gutter-md py-2 rounded-full bg-light-surface-container-lowest text-brand-navy border border-light-outline-variant hover:bg-light-surface-container font-label transition-colors duration-state-change">
+                <span data-design-text-token="label-md" class="text-label-md font-label">Loaded Fries</span>
+              </button>
+              <button data-category="Garlic Bread" data-component-id="chip-filter" data-component-type="chip" data-component-variant="filter" aria-pressed="false" type="button" class="category-chip inline-flex items-center gap-gutter-xs px-gutter-md py-2 rounded-full bg-light-surface-container-lowest text-brand-navy border border-light-outline-variant hover:bg-light-surface-container font-label transition-colors duration-state-change">
+                <span data-design-text-token="label-md" class="text-label-md font-label">Garlic Bread</span>
+              </button>
+              <button data-category="Pizza" data-component-id="chip-filter" data-component-type="chip" data-component-variant="filter" aria-pressed="false" type="button" class="category-chip inline-flex items-center gap-gutter-xs px-gutter-md py-2 rounded-full bg-light-surface-container-lowest text-brand-navy border border-light-outline-variant hover:bg-light-surface-container font-label transition-colors duration-state-change">
+                <span data-design-text-token="label-md" class="text-label-md font-label">Pizza</span>
+              </button>
+              <button data-category="Pasta" data-component-id="chip-filter" data-component-type="chip" data-component-variant="filter" aria-pressed="false" type="button" class="category-chip inline-flex items-center gap-gutter-xs px-gutter-md py-2 rounded-full bg-light-surface-container-lowest text-brand-navy border border-light-outline-variant hover:bg-light-surface-container font-label transition-colors duration-state-change">
+                <span data-design-text-token="label-md" class="text-label-md font-label">Pasta</span>
+              </button>
+              <button data-category="Lasagna" data-component-id="chip-filter" data-component-type="chip" data-component-variant="filter" aria-pressed="false" type="button" class="category-chip inline-flex items-center gap-gutter-xs px-gutter-md py-2 rounded-full bg-light-surface-container-lowest text-brand-navy border border-light-outline-variant hover:bg-light-surface-container font-label transition-colors duration-state-change">
+                <span data-design-text-token="label-md" class="text-label-md font-label">Lasagna</span>
+              </button>
+              <button data-category="Beverages" data-component-id="chip-filter" data-component-type="chip" data-component-variant="filter" aria-pressed="false" type="button" class="category-chip inline-flex items-center gap-gutter-xs px-gutter-md py-2 rounded-full bg-light-surface-container-lowest text-brand-navy border border-light-outline-variant hover:bg-light-surface-container font-label transition-colors duration-state-change">
+                <span data-design-text-token="label-md" class="text-label-md font-label">Beverages</span>
+              </button>
+              <button data-category="Tiramisu" data-component-id="chip-filter" data-component-type="chip" data-component-variant="filter" aria-pressed="false" type="button" class="category-chip inline-flex items-center gap-gutter-xs px-gutter-md py-2 rounded-full bg-light-surface-container-lowest text-brand-navy border border-light-outline-variant hover:bg-light-surface-container font-label transition-colors duration-state-change">
+                <span data-design-text-token="label-md" class="text-label-md font-label">Tiramisu</span>
+              </button>
+              <button data-category="Brownies" data-component-id="chip-filter" data-component-type="chip" data-component-variant="filter" aria-pressed="false" type="button" class="category-chip inline-flex items-center gap-gutter-xs px-gutter-md py-2 rounded-full bg-light-surface-container-lowest text-brand-navy border border-light-outline-variant hover:bg-light-surface-container font-label transition-colors duration-state-change">
+                <span data-design-text-token="label-md" class="text-label-md font-label">Brownies</span>
+              </button>
+            </div>
+
+            <a href="#enquiry" class="font-label text-label-lg text-brand-navy hover:underline inline-flex items-center gap-gutter-xs self-start">
+              <span data-design-text-token="label-lg">View Enquiry List</span>
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">east</span>
+            </a>
+          </div>
+
+          <div id="menu-grid" class="lg:col-span-8 grid grid-cols-1 md:grid-cols-2 gap-gutter-lg items-stretch">
+            <article data-dish-category="Burgers" data-dish-name="Double Smash Classic" data-dish-price="$13.50" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="dish-card h-full rounded-lg bg-light-surface-container-lowest border border-light-outline-variant overflow-hidden shadow-sm flex flex-col justify-between">
+              <div>
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrB-hwow56MdETnnVKJBNacXs97hFJZrbF1FePST7TdInmqkb5Nn9yzytd2pacf0qBg8Cvd9MzP4AxFnMRSUiBRtfuuej5soL7XguTJgaJ2_beycN67V2O9LfbiA2QfUjp16br5kOJ3xJRR1IpKgvhMmLnqDosrpm83-WiHX0msLB0sahmTwWK1HseMrQ2l5hWWqVvTaRcAbKN9Ms2hdZudo5ZYrjIWnG0dvZfdfuWbDpHlnzPI" alt="Double Smash Classic burger with melted cheddar" class="w-full h-48 object-cover" data-stitch-original-src="0f45f0076a618f2a===../../images/dish_burger.jpg">
+                <div class="p-gutter-lg flex flex-col gap-gutter-sm">
+                  <div class="flex items-start justify-between gap-gutter-sm">
+                    <div>
+                      <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-brand-navy">Double Smash Classic</h3>
+                      <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Burgers</p>
+                    </div>
+                    <span data-design-text-token="mono-md" class="font-mono text-mono-md text-brand-navy tabular-nums font-bold">$13.50</span>
+                  </div>
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">Two seared beef patties, aged cheddar, crisp pickles, and smoky club sauce on toasted brioche.</p>
+                </div>
+              </div>
+              <footer class="px-gutter-lg py-gutter-md border-t border-light-outline-variant flex items-center justify-between gap-gutter-sm">
+                <span data-component-id="badge-gold" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center px-3 py-1 rounded-full bg-brand-gold text-brand-navy font-label"><span data-design-text-token="label-sm" class="text-label-sm font-label">Bestseller</span></span>
+                <button type="button" class="add-enquiry-btn inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-2 rounded-full bg-brand-navy text-light-on-primary font-label hover:bg-light-primary transition-colors duration-state-change"><span data-design-text-token="label-md" class="text-label-md font-label">Add to Enquiry</span></button>
+              </footer>
+            </article>
+
+            <article data-dish-category="Pizza" data-dish-name="Firehouse Pepperoni Pie" data-dish-price="$16.00" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="dish-card h-full rounded-lg bg-light-surface-container-lowest border border-light-outline-variant overflow-hidden shadow-sm flex flex-col justify-between">
+              <div>
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrBe-4jSIl43vDgUXL2YBSXZ229fXZMdLj0tRGHgveaskn5n13MDLWNjK7dTZa8ZQS2tZ5Obo-LnndZrpAVH-eVGPDKZuVTiPTRhWJzRUrxhcP51CwgOT__1C4W3b78KQijAfeXrHqnxFjElmDf6TAKmpaFS-hOta1ugI532N4_jLSefO1jzicy-7PGUr2HS-yQ_o_4uGwiyIhmSU6xo_d-JQAPEUsAcNySJaSF_ZJzgJPYg" alt="Stone-baked pepperoni pizza with basil" class="w-full h-48 object-cover" data-stitch-original-src="48c0d75da7c43cb0===../../images/dish_pizza.jpg">
+                <div class="p-gutter-lg flex flex-col gap-gutter-sm">
+                  <div class="flex items-start justify-between gap-gutter-sm">
+                    <div>
+                      <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-brand-navy">Firehouse Pepperoni Pie</h3>
+                      <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Pizza</p>
+                    </div>
+                    <span data-design-text-token="mono-md" class="font-mono text-mono-md text-brand-navy tabular-nums font-bold">$16.00</span>
+                  </div>
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">48-hour fermented dough, crushed San Marzano tomatoes, crispy cup pepperoni, and hot honey drizzle.</p>
+                </div>
+              </div>
+              <footer class="px-gutter-lg py-gutter-md border-t border-light-outline-variant flex items-center justify-between gap-gutter-sm">
+                <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center px-3 py-1 rounded-full bg-brand-red text-light-on-tertiary font-label"><span data-design-text-token="label-sm" class="text-label-sm font-label">Spicy</span></span>
+                <button type="button" class="add-enquiry-btn inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-2 rounded-full bg-brand-navy text-light-on-primary font-label hover:bg-light-primary transition-colors duration-state-change"><span data-design-text-token="label-md" class="text-label-md font-label">Add to Enquiry</span></button>
+              </footer>
+            </article>
+
+            <article data-dish-category="Loaded Fries" data-dish-name="Cheddar Bomb Loaded Fries" data-dish-price="$8.75" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="dish-card h-full rounded-lg bg-light-surface-container-lowest border border-light-outline-variant overflow-hidden shadow-sm flex flex-col justify-between">
+              <div>
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrBap7N0YoQoQAJ2ETKZpv7L_5DnfMA0T4UFiSptTl76Ne7eawtxAHnerKVt4OMn1YQEQ2qjwicMOQMs-h_TT36sRKqOhOlnxmKBfVCy043JEzfgHcsgIFFwwAHx_6gK6TF0tVkilRTmTCyqfrOLnkZvT6WNx2SzUCwciTdgFBgSPWLjrMBrrTaU6Y_0hIVi93-r1vxvP-uWljEk7S6POwtpf4FTNs8cl_hKsEkc3vGeBVqRlw" alt="Crispy golden loaded fries with cheese sauce" class="w-full h-48 object-cover" data-stitch-original-src="a19a9fa68fc00ef8===../../images/dish_fries.jpg">
+                <div class="p-gutter-lg flex flex-col gap-gutter-sm">
+                  <div class="flex items-start justify-between gap-gutter-sm">
+                    <div>
+                      <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-brand-navy">Cheddar Bomb Loaded Fries</h3>
+                      <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Loaded Fries</p>
+                    </div>
+                    <span data-design-text-token="mono-md" class="font-mono text-mono-md text-brand-navy tabular-nums font-bold">$8.75</span>
+                  </div>
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">Double-fried skin-on shoestring fries smothered in warm aged cheddar sauce, scallions, and chipotle mayo.</p>
+                </div>
+              </div>
+              <footer class="px-gutter-lg py-gutter-md border-t border-light-outline-variant flex items-center justify-between gap-gutter-sm">
+                <span data-component-id="badge-gold" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center px-3 py-1 rounded-full bg-brand-gold text-brand-navy font-label"><span data-design-text-token="label-sm" class="text-label-sm font-label">Crowd Pick</span></span>
+                <button type="button" class="add-enquiry-btn inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-2 rounded-full bg-brand-navy text-light-on-primary font-label hover:bg-light-primary transition-colors duration-state-change"><span data-design-text-token="label-md" class="text-label-md font-label">Add to Enquiry</span></button>
+              </footer>
+            </article>
+
+            <article data-dish-category="Pasta" data-dish-name="Truffle Garlic Penne Alfredo" data-dish-price="$14.25" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="dish-card h-full rounded-lg bg-light-surface-container-lowest border border-light-outline-variant overflow-hidden shadow-sm flex flex-col justify-between">
+              <div>
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrA6ovivQemYHtefsxYud0amtH_mTFCQZkKYutEnYCTpMsH-09xhF_WZpKR4ZIaz8xfLTtUOhg2LWEDopN7nA-XQJE2Quh7HPgphdatmbAS-pdNoVozxcOTnnp-iRmjjfLbvZLs7_59haDBCmdDey--94rgsSc3OJsKVLRKPbJB_79-ialAimcUbEDz0w-fV7wbWkDypjAL-8dfJE-I2cmx_j_pPysk0yrVbB_rD_LBtgD8CGg" alt="Creamy penne alfredo pasta with parmesan" class="w-full h-48 object-cover" data-stitch-original-src="9c3f7b7c80683c2b===../../images/dish_pasta.jpg">
+                <div class="p-gutter-lg flex flex-col gap-gutter-sm">
+                  <div class="flex items-start justify-between gap-gutter-sm">
+                    <div>
+                      <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-brand-navy">Truffle Garlic Penne Alfredo</h3>
+                      <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Pasta</p>
+                    </div>
+                    <span data-design-text-token="mono-md" class="font-mono text-mono-md text-brand-navy tabular-nums font-bold">$14.25</span>
+                  </div>
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">Al dente bronze-die penne tossed in roasted garlic cream, aged parmigiano, and cracked black pepper.</p>
+                </div>
+              </div>
+              <footer class="px-gutter-lg py-gutter-md border-t border-light-outline-variant flex items-center justify-between gap-gutter-sm">
+                <span class="font-label text-label-sm text-light-on-surface-variant"><span data-design-text-token="label-sm">Vegetarian</span></span>
+                <button type="button" class="add-enquiry-btn inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-2 rounded-full bg-brand-navy text-light-on-primary font-label hover:bg-light-primary transition-colors duration-state-change"><span data-design-text-token="label-md" class="text-label-md font-label">Add to Enquiry</span></button>
+              </footer>
+            </article>
+
+            <article data-dish-category="Tiramisu" data-dish-name="Espresso Mascarpone Tiramisu" data-dish-price="$7.50" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="dish-card h-full rounded-lg bg-light-surface-container-lowest border border-light-outline-variant overflow-hidden shadow-sm flex flex-col justify-between">
+              <div>
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrCJCn97ndeY8TTTqXc8QVhMh0gxONbkmUDCSZJL_u_RXAi4GS3oEWAl6KtyrKgNWsN2DUddULtPd6WlqKfJgQ134GHY8mWygLnAI2uFw2wtykjoe3hSYzZubD5Xw5p85kWDZIQsQ59e6kpzXiOg_0zj5euso3azVc7gaFKWCaKx7nEv1CqIYsjWjXEALZtfbBxYu1SVnvUuo06i_ud34rLMTSI1K9FZgLnrhwOBWTs5E7qaMOBKDA" alt="Layered tiramisu dusted with cocoa beside chocolate brownie" class="w-full h-48 object-cover" data-stitch-original-src="098fccc469a47b08===../../images/dish_tiramisu.jpg">
+                <div class="p-gutter-lg flex flex-col gap-gutter-sm">
+                  <div class="flex items-start justify-between gap-gutter-sm">
+                    <div>
+                      <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-brand-navy">Espresso Mascarpone Tiramisu</h3>
+                      <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Tiramisu &amp; Brownies</p>
+                    </div>
+                    <span data-design-text-token="mono-md" class="font-mono text-mono-md text-brand-navy tabular-nums font-bold">$7.50</span>
+                  </div>
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">Espresso-soaked savoiardi layered with whipped mascarpone cream and Dutch-process cocoa.</p>
+                </div>
+              </div>
+              <footer class="px-gutter-lg py-gutter-md border-t border-light-outline-variant flex items-center justify-between gap-gutter-sm">
+                <span data-component-id="badge-gold" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center px-3 py-1 rounded-full bg-brand-gold text-brand-navy font-label"><span data-design-text-token="label-sm" class="text-label-sm font-label">Chef&#39;s Pick</span></span>
+                <button type="button" class="add-enquiry-btn inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-2 rounded-full bg-brand-navy text-light-on-primary font-label hover:bg-light-primary transition-colors duration-state-change"><span data-design-text-token="label-md" class="text-label-md font-label">Add to Enquiry</span></button>
+              </footer>
+            </article>
+
+            <article data-dish-category="Sandwiches" data-dish-name="Crispy Chicken Club Melt" data-dish-price="$12.00" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="dish-card h-full rounded-lg bg-light-surface-container-lowest border border-light-outline-variant overflow-hidden shadow-sm flex flex-col justify-between">
+              <div>
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrBpPB6W0fJavHRBHSVyi7I7bdkv_PNVs86LS0oElIm-jP_mTqhft5A3NYlszS09wBS2XsrXSyYG_2QeNo247rSUkJmnbJHXpAFo7KO_Pq-yi0JRsNY-QBag8YWZ43Fxen36qJLRWKjaHz2w8hAm32ibJ77CoaDM1c7VZMLjyTxhigYFfvPAiBd66gTvsW2TeuTKCKg2M080KvulpkprraLtcSYUtdJL8UpjWOFk8Ax39o45-Q" alt="Grilled sandwiches and cheesy garlic bread" class="w-full h-48 object-cover" data-stitch-original-src="3f6e52b7f999ad3b===../../images/hero_feast.jpg">
+                <div class="p-gutter-lg flex flex-col gap-gutter-sm">
+                  <div class="flex items-start justify-between gap-gutter-sm">
+                    <div>
+                      <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-brand-navy">Crispy Chicken Club Melt</h3>
+                      <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Sandwiches &amp; Garlic Bread</p>
+                    </div>
+                    <span data-design-text-token="mono-md" class="font-mono text-mono-md text-brand-navy tabular-nums font-bold">$12.00</span>
+                  </div>
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">Buttermilk-fried chicken breast, smoked turkey bacon, provolone, and herb aioli on toasted sourdough.</p>
+                </div>
+              </div>
+              <footer class="px-gutter-lg py-gutter-md border-t border-light-outline-variant flex items-center justify-between gap-gutter-sm">
+                <span class="font-label text-label-sm text-light-on-surface-variant"><span data-design-text-token="label-sm">Pairs with Garlic Bread</span></span>
+                <button type="button" class="add-enquiry-btn inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-2 rounded-full bg-brand-navy text-light-on-primary font-label hover:bg-light-primary transition-colors duration-state-change"><span data-design-text-token="label-md" class="text-label-md font-label">Add to Enquiry</span></button>
+              </footer>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Offers & Combos Showcase -->
+      <section id="offers" class="bg-brand-navy text-brand-cream py-section">
+        <div class="max-w-7xl mx-auto px-gutter-lg lg:px-gutter-xl flex flex-col gap-gutter-xl">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-xs">
+              <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-brand-cream"><span data-design-text-token="headline-lg">Offers &amp; Combos Built to Share</span></h2>
+              <p class="font-body text-body-md text-brand-cream max-w-prose opacity-90"><span data-design-text-token="body-md">Bundle your favorites for game nights, office lunches, or weekend cravings.</span></p>
+            </div>
+            <a href="#enquiry" class="font-label text-label-lg text-brand-gold hover:underline inline-flex items-center gap-gutter-xs shrink-0">
+              <span data-design-text-token="label-lg">Enquire About Group Combos</span>
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">east</span>
+            </a>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg items-stretch">
+            <article class="h-full rounded-xl bg-light-surface-container-lowest text-light-on-surface p-gutter-xl flex flex-col justify-between gap-gutter-lg">
+              <div class="flex flex-col gap-gutter-sm">
+                <div class="flex items-center justify-between gap-gutter-sm">
+                  <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center px-3 py-1 rounded-full bg-brand-red text-light-on-tertiary font-label"><span data-design-text-token="label-sm" class="text-label-sm font-label">Save 20%</span></span>
+                  <span data-design-text-token="mono-md" class="font-mono text-mono-md text-brand-navy tabular-nums font-bold">$29.00</span>
+                </div>
+                <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-brand-navy">The Crave Box for Two</h3>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">2 Double Smash Burgers, 1 Cheddar Bomb Loaded Fries, 2 Cold Beverages, and 2 Fudgy Brownies.</p>
+              </div>
+              <div>
+                <button type="button" data-dish-name="The Crave Box for Two" data-dish-price="$29.00" class="add-enquiry-btn inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded-full bg-brand-gold text-brand-navy font-label hover:bg-light-secondary-container transition-colors duration-state-change">
+                  <span data-design-text-token="label-lg" class="text-label-lg font-label">Claim Combo in Enquiry</span>
+                </button>
+              </div>
+            </article>
+
+            <article class="h-full rounded-xl bg-light-surface-container-lowest text-light-on-surface p-gutter-xl flex flex-col justify-between gap-gutter-lg">
+              <div class="flex flex-col gap-gutter-sm">
+                <div class="flex items-center justify-between gap-gutter-sm">
+                  <span data-component-id="badge-gold" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center px-3 py-1 rounded-full bg-brand-gold text-brand-navy font-label"><span data-design-text-token="label-sm" class="text-label-sm font-label">Weekend Feast</span></span>
+                  <span data-design-text-token="mono-md" class="font-mono text-mono-md text-brand-navy tabular-nums font-bold">$44.00</span>
+                </div>
+                <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-brand-navy">Italian Comfort Night</h3>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">1 Firehouse Pepperoni Pie, 1 Truffle Garlic Penne Alfredo, 1 Baked Lasagna, 4 Cheesy Garlic Breads, and 2 Tiramisus.</p>
+              </div>
+              <div>
+                <button type="button" data-dish-name="Italian Comfort Night Combo" data-dish-price="$44.00" class="add-enquiry-btn inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded-full bg-brand-gold text-brand-navy font-label hover:bg-light-secondary-container transition-colors duration-state-change">
+                  <span data-design-text-token="label-lg" class="text-label-lg font-label">Claim Combo in Enquiry</span>
+                </button>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- About Us Strip -->
+      <section id="about" class="max-w-7xl mx-auto px-gutter-lg lg:px-gutter-xl py-section">
+        <div class="rounded-xl bg-light-surface-container border border-light-outline-variant p-gutter-xl lg:p-12 grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+          <div class="lg:col-span-5 flex flex-col items-center lg:items-start justify-center gap-gutter-md">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrAtA7GZa_rGzQd_2Iq1ktbG3LDN4VqPYMAEgN-F2oeENoH9spoyygxRCF-H-lMlnFaVid75FQb1Tg8OiPqdtKrBAMldJhsSIMK6iU7zo0zjm-aEcp6POgeAm7KCrtn9PInVhUhVgZEkCDcWG1BGdwwVfAQ21m5f8lfBuxltdO2tTH4cdEFa-0fgJ14ffKCybxzazx1u05JMFXQS1oq8DHySko9dVQHnYycW-fyQ2_gyxt7IPETFRyoug4o" alt="The Crave Club Emblem" class="w-48 h-auto object-contain" data-stitch-original-src="c70c06ae6ed90774===../../uploads/crave-club-culinary-logo-3ff8bc.png">
+            <p class="font-body text-body-sm text-light-on-surface-variant"><span data-design-text-token="body-sm">Serving Downtown, Midtown &amp; Campus Districts</span></p>
+          </div>
+          <div class="lg:col-span-7 flex flex-col gap-gutter-md">
+            <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-brand-navy"><span data-design-text-token="headline-lg">Built for Delivery, Never Compromised.</span></h2>
+            <p class="font-body text-body-lg text-light-on-surface text-pretty"><span data-design-text-token="body-lg">As a dedicated cloud kitchen, every square foot of The Crave Club is engineered for speed, heat retention, and bold flavor. From ventilated fry boxes to chilled tiramisu sleeves, your order arrives tasting like it just left the pass.</span></p>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md pt-gutter-sm">
+              <div class="flex items-start gap-gutter-sm">
+                <span class="material-symbols-outlined text-title-lg text-brand-navy shrink-0" aria-hidden="true">verified</span>
+                <div>
+                  <p class="font-title text-title-md text-brand-navy"><span data-design-text-token="title-md">Small-Batch Prep</span></p>
+                  <p class="font-body text-body-sm text-light-on-surface-variant"><span data-design-text-token="body-sm">Sauces, dough, and desserts made fresh daily.</span></p>
+                </div>
+              </div>
+              <div class="flex items-start gap-gutter-sm">
+                <span class="material-symbols-outlined text-title-lg text-brand-navy shrink-0" aria-hidden="true">inventory_2</span>
+                <div>
+                  <p class="font-title text-title-md text-brand-navy"><span data-design-text-token="title-md">Tamper-Sealed Boxes</span></p>
+                  <p class="font-body text-body-sm text-light-on-surface-variant"><span data-design-text-token="body-sm">Thermal-lined packaging keeps crunch intact.</span></p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Blog Highlights -->
+      <section id="blog" class="bg-light-surface-container-low py-section border-y border-light-outline-variant">
+        <div class="max-w-7xl mx-auto px-gutter-lg lg:px-gutter-xl flex flex-col gap-gutter-xl">
+          <div class="text-center max-w-2xl mx-auto flex flex-col gap-gutter-xs">
+            <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-brand-navy"><span data-design-text-token="headline-lg">From The Crave Blog</span></h2>
+            <p class="font-body text-body-md text-light-on-surface-variant"><span data-design-text-token="body-md">Kitchen stories, secret sauce notes, and pairing guides.</span></p>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
+            <a href="#blog" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="h-full rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg shadow-sm hover:border-brand-navy transition-colors duration-state-change flex flex-col justify-between gap-gutter-md">
+              <div class="flex flex-col gap-gutter-sm">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-brand-red">Kitchen Craft • 4 min read</span>
+                <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-brand-navy">Why Lace-Crisp Edges Make a Better Smash Burger</h3>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">The griddle temperature and beef-to-fat ratio behind our signature double smash.</p>
+              </div>
+              <span data-design-text-token="label-md" class="font-label text-label-md text-brand-navy inline-flex items-center gap-gutter-xs">Read Story <span class="material-symbols-outlined text-label-lg" aria-hidden="true">east</span></span>
+            </a>
+
+            <a href="#blog" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="h-full rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg shadow-sm hover:border-brand-navy transition-colors duration-state-change flex flex-col justify-between gap-gutter-md">
+              <div class="flex flex-col gap-gutter-sm">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-brand-red">Packaging • 3 min read</span>
+                <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-brand-navy">How We Keep Loaded Fries Crispy on Every Ride</h3>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Steam vents, double-fry timing, and why cheese sauce rides in its own insulated cup when needed.</p>
+              </div>
+              <span data-design-text-token="label-md" class="font-label text-label-md text-brand-navy inline-flex items-center gap-gutter-xs">Read Story <span class="material-symbols-outlined text-label-lg" aria-hidden="true">east</span></span>
+            </a>
+
+            <a href="#blog" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="h-full rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg shadow-sm hover:border-brand-navy transition-colors duration-state-change flex flex-col justify-between gap-gutter-md">
+              <div class="flex flex-col gap-gutter-sm">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-brand-red">Desserts • 5 min read</span>
+                <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-brand-navy">Pairing Cold Brew Beverages With House Tiramisu</h3>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">How dark-roast espresso balances mascarpone richness for the ultimate late-night sweet finish.</p>
+              </div>
+              <span data-design-text-token="label-md" class="font-label text-label-md text-brand-navy inline-flex items-center gap-gutter-xs">Read Story <span class="material-symbols-outlined text-label-lg" aria-hidden="true">east</span></span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Direct Order Enquiry & Email Section (Centered Stack) -->
+      <section id="enquiry" class="max-w-4xl mx-auto px-gutter-lg lg:px-gutter-xl py-section">
+        <div id="contact" class="flex flex-col gap-gutter-xl">
+          <div class="text-center flex flex-col items-center gap-gutter-sm">
+            <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-brand-navy"><span data-design-text-token="headline-lg">Send an Order Enquiry</span></h2>
+            <p class="font-body text-body-md text-light-on-surface-variant max-w-prose text-pretty"><span data-design-text-token="body-md">Pick dishes from our menu above or tell us what you&#39;re craving. Our kitchen team confirms availability, prep time, and delivery details directly via email.</span></p>
+          </div>
+
+          <div class="rounded-xl bg-light-surface-container-lowest border border-light-outline-variant p-gutter-xl shadow-sm flex flex-col gap-gutter-lg">
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md pb-gutter-md border-b border-light-outline-variant">
+              <div class="flex items-center gap-gutter-sm">
+                <span class="material-symbols-outlined text-title-lg text-brand-navy" aria-hidden="true">mail</span>
+                <div>
+                  <p class="font-label text-label-md text-light-on-surface-variant"><span data-design-text-token="label-md">Direct Order Email</span></p>
+                  <a href="mailto:orders@thecraveclub.com" class="font-title text-title-md text-brand-navy hover:underline"><span data-design-text-token="title-md">orders@thecraveclub.com</span></a>
+                </div>
+              </div>
+              <div class="flex items-center gap-gutter-sm">
+                <span class="material-symbols-outlined text-title-lg text-brand-navy" aria-hidden="true">schedule</span>
+                <div>
+                  <p class="font-label text-label-md text-light-on-surface-variant"><span data-design-text-token="label-md">Kitchen Hours</span></p>
+                  <p class="font-title text-title-md text-brand-navy"><span data-design-text-token="title-md">Mon–Sun, 11:00 AM – 11:30 PM</span></p>
+                </div>
+              </div>
+            </div>
+
+            <form id="enquiry-form" class="flex flex-col gap-gutter-lg">
+              <div class="flex flex-col gap-gutter-xs">
+                <span data-design-text-token="label-md" class="font-label text-label-md text-brand-navy">Selected Dishes for Enquiry</span>
+                <div id="selected-dishes-list" class="flex flex-wrap items-center gap-gutter-sm">
+                  <span data-dish="Double Smash Classic" data-component-id="chip-input" data-component-type="chip" data-component-variant="input" class="selected-chip inline-flex items-center gap-gutter-xs pl-gutter-md pr-2 py-1.5 rounded-full bg-light-surface-container text-brand-navy border border-light-outline-variant">
+                    <span data-design-text-token="label-md" class="text-label-md font-label">Double Smash Classic ($13.50)</span>
+                    <button type="button" aria-label="Remove Double Smash Classic" class="remove-chip-btn inline-flex items-center justify-center w-5 h-5 rounded-full hover:bg-light-surface-container-high text-brand-navy"><span class="material-symbols-outlined text-label-md" aria-hidden="true">close</span></button>
+                  </span>
+                  <span data-dish="Cheddar Bomb Loaded Fries" data-component-id="chip-input" data-component-type="chip" data-component-variant="input" class="selected-chip inline-flex items-center gap-gutter-xs pl-gutter-md pr-2 py-1.5 rounded-full bg-light-surface-container text-brand-navy border border-light-outline-variant">
+                    <span data-design-text-token="label-sm" class="text-label-sm font-label">Cheddar Bomb Loaded Fries ($8.75)</span>
+                    <button type="button" aria-label="Remove Cheddar Bomb Loaded Fries" class="remove-chip-btn inline-flex items-center justify-center w-5 h-5 rounded-full hover:bg-light-surface-container-high text-brand-navy"><span class="material-symbols-outlined text-label-md" aria-hidden="true">close</span></button>
+                  </span>
+                </div>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+                <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-gutter-xs">
+                  <span data-design-text-token="label-md" class="font-label text-label-md text-brand-navy">Your Name</span>
+                  <input type="text" required placeholder="Alex Rivera" class="w-full rounded border border-light-outline-variant bg-light-surface-container-lowest px-gutter-md py-2.5 text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:border-brand-navy focus:ring-2 focus:ring-brand-gold">
+                </label>
+                <label data-component-id="input-field-icon" data-component-type="input-field" data-component-variant="with-icon" class="flex flex-col gap-gutter-xs">
+                  <span data-design-text-token="label-md" class="font-label text-label-md text-brand-navy">Email Address</span>
+                  <div class="relative flex items-center">
+                    <span aria-hidden="true" class="material-symbols-outlined text-title-md text-light-on-surface-variant absolute left-3 pointer-events-none">mail</span>
+                    <input type="email" required placeholder="alex@example.com" inputmode="email" class="w-full rounded border border-light-outline-variant bg-light-surface-container-lowest pl-10 pr-gutter-md py-2.5 text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:border-brand-navy focus:ring-2 focus:ring-brand-gold">
+                  </div>
+                </label>
+              </div>
+
+              <label class="flex flex-col gap-gutter-xs">
+                <span data-design-text-token="label-md" class="font-label text-label-md text-brand-navy">Delivery Area &amp; Notes</span>
+                <textarea rows="3" placeholder="Neighborhood, preferred delivery window, or dietary notes..." class="w-full rounded border border-light-outline-variant bg-light-surface-container-lowest px-gutter-md py-2.5 text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:border-brand-navy focus:ring-2 focus:ring-brand-gold"></textarea>
+              </label>
+
+              <div class="flex flex-wrap items-center justify-between gap-gutter-md">
+                <button type="submit" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded-full bg-brand-gold text-brand-navy font-label shadow-sm hover:bg-light-secondary-container transition-colors duration-state-change">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">send</span>
+                  <span data-design-text-token="label-lg" class="text-label-lg font-label">Email Order Enquiry</span>
+                </button>
+                <p id="enquiry-confirmation" hidden class="font-label text-label-md text-brand-navy"><span data-design-text-token="label-md">Enquiry ready! Our kitchen will reply within 15 minutes.</span></p>
+              </div>
+            </form>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-brand-navy text-brand-cream border-t border-light-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-lg lg:px-gutter-xl py-gutter-xl grid grid-cols-1 md:grid-cols-12 gap-gutter-xl">
+        <div class="md:col-span-5 flex flex-col gap-gutter-sm">
+          <div class="flex items-center gap-gutter-sm">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrAtA7GZa_rGzQd_2Iq1ktbG3LDN4VqPYMAEgN-F2oeENoH9spoyygxRCF-H-lMlnFaVid75FQb1Tg8OiPqdtKrBAMldJhsSIMK6iU7zo0zjm-aEcp6POgeAm7KCrtn9PInVhUhVgZEkCDcWG1BGdwwVfAQ21m5f8lfBuxltdO2tTH4cdEFa-0fgJ14ffKCybxzazx1u05JMFXQS1oq8DHySko9dVQHnYycW-fyQ2_gyxt7IPETFRyoug4o" alt="The Crave Club" class="h-10 w-auto object-contain" data-stitch-original-src="c70c06ae6ed90774===../../uploads/crave-club-culinary-logo-3ff8bc.png">
+            <span data-design-text-token="title-lg" class="font-headline text-title-lg text-brand-cream">The Crave Club</span>
+          </div>
+          <p class="font-body text-body-sm text-brand-cream opacity-85 max-w-sm"><span data-design-text-token="body-sm">Good Food. Great Mood. Cloud kitchen serving fresh burgers, pizza, pasta, loaded fries, and house desserts.</span></p>
+        </div>
+        <div class="md:col-span-4 flex flex-col gap-gutter-sm">
+          <p class="font-title text-title-md text-brand-gold"><span data-design-text-token="title-md">Pages</span></p>
+          <div class="grid grid-cols-2 gap-gutter-xs">
+            <a href="#top" class="font-body text-body-sm text-brand-cream hover:text-brand-gold"><span data-design-text-token="body-sm">Home</span></a>
+            <a href="#menu" class="font-body text-body-sm text-brand-cream hover:text-brand-gold"><span data-design-text-token="body-sm">Menu</span></a>
+            <a href="#offers" class="font-body text-body-sm text-brand-cream hover:text-brand-gold"><span data-design-text-token="body-sm">Offers &amp; Combos</span></a>
+            <a href="#about" class="font-body text-body-sm text-brand-cream hover:text-brand-gold"><span data-design-text-token="body-sm">About Us</span></a>
+            <a href="#blog" class="font-body text-body-sm text-brand-cream hover:text-brand-gold"><span data-design-text-token="body-sm">Blog</span></a>
+            <a href="#contact" class="font-body text-body-sm text-brand-cream hover:text-brand-gold"><span data-design-text-token="body-sm">Contact Us</span></a>
+          </div>
+        </div>
+        <div class="md:col-span-3 flex flex-col gap-gutter-sm">
+          <p class="font-title text-title-md text-brand-gold"><span data-design-text-token="title-md">Order Enquiries</span></p>
+          <a href="mailto:orders@thecraveclub.com" class="font-body text-body-sm text-brand-cream hover:text-brand-gold"><span data-design-text-token="body-sm">orders@thecraveclub.com</span></a>
+          <p class="font-body text-body-sm text-brand-cream opacity-80"><span data-design-text-token="body-sm">© 2026 The Crave Club</span></p>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    (function () {
+      const mobileBtn = document.getElementById('mobile-menu-btn');
+      const mobileNav = document.getElementById('mobile-nav');
+      if (mobileBtn && mobileNav) {
+        mobileBtn.addEventListener('click', () => {
+          const isHidden = mobileNav.hasAttribute('hidden');
+          if (isHidden) { mobileNav.removeAttribute('hidden'); mobileBtn.setAttribute('aria-expanded', 'true'); }
+          else { mobileNav.setAttribute('hidden', ''); mobileBtn.setAttribute('aria-expanded', 'false'); }
+        });
+      }
+      const chips = document.querySelectorAll('.category-chip');
+      const cards = document.querySelectorAll('.dish-card');
+      chips.forEach((chip) => {
+        chip.addEventListener('click', () => {
+          const selected = chip.getAttribute('data-category');
+          chips.forEach((c) => {
+            const active = c === chip;
+            c.setAttribute('aria-pressed', active ? 'true' : 'false');
+            c.classList.toggle('bg-brand-navy', active);
+            c.classList.toggle('text-light-on-primary', active);
+            c.classList.toggle('bg-light-surface-container-lowest', !active);
+            c.classList.toggle('text-brand-navy', !active);
+            c.classList.toggle('border', !active);
+            c.classList.toggle('border-light-outline-variant', !active);
+          });
+          cards.forEach((card) => {
+            const cat = card.getAttribute('data-dish-category');
+            if (selected === 'All' || cat === selected) card.removeAttribute('hidden');
+            else card.setAttribute('hidden', '');
+          });
+        });
+      });
+      const listEl = document.getElementById('selected-dishes-list');
+      const countText = document.getElementById('enquiry-count-text');
+      const updateCount = () => { if (listEl && countText) countText.textContent = String(listEl.querySelectorAll('.selected-chip').length); };
+      const bindRemove = (btn) => { btn.addEventListener('click', () => { const chip = btn.closest('.selected-chip'); if (chip) chip.remove(); updateCount(); }); };
+      document.querySelectorAll('.remove-chip-btn').forEach(bindRemove);
+      document.querySelectorAll('.add-enquiry-btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const card = btn.closest('[data-dish-name]');
+          const name = (card ? card.getAttribute('data-dish-name') : btn.getAttribute('data-dish-name')) || 'Signature Dish';
+          const price = (card ? card.getAttribute('data-dish-price') : btn.getAttribute('data-dish-price')) || '';
+          if (!listEl) return;
+          const chip = document.createElement('span');
+          chip.setAttribute('data-dish', name);
+          chip.setAttribute('data-component-id', 'chip-input');
+          chip.setAttribute('data-component-type', 'chip');
+          chip.setAttribute('data-component-variant', 'input');
+          chip.className = 'selected-chip inline-flex items-center gap-gutter-xs pl-gutter-md pr-2 py-1.5 rounded-full bg-light-surface-container text-brand-navy border border-light-outline-variant';
+          chip.innerHTML = `<span data-design-text-token="label-md" class="text-label-md font-label">${name} (${price})</span><button type="button" aria-label="Remove ${name}" class="remove-chip-btn inline-flex items-center justify-center w-5 h-5 rounded-full hover:bg-light-surface-container-high text-brand-navy"><span class="material-symbols-outlined text-label-md" aria-hidden="true">close</span></button>`;
+          listEl.appendChild(chip);
+          bindRemove(chip.querySelector('.remove-chip-btn'));
+          updateCount();
+        });
+      });
+      const form = document.getElementById('enquiry-form');
+      const conf = document.getElementById('enquiry-confirmation');
+      if (form && conf) form.addEventListener('submit', (e) => { e.preventDefault(); conf.removeAttribute('hidden'); });
+    })();
+  </script>
+
+
+</body></html>

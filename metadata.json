@@ -1,0 +1,6 @@
+{
+  "name": "The Crave Club",
+  "description": "Good Food. Great Mood. Cloud kitchen editorial storefront featuring smash burgers, stone-baked pizzas, loaded fries, creamy pasta, desserts, combos, and direct email order enquiries.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

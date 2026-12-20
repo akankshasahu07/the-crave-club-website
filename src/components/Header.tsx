@@ -21,7 +21,7 @@ const NAV_LINKS: Array<{
   { id: 'menu', label: 'Menu', page: 'menu' },
   { id: 'offers', label: 'Offers & Combos', page: 'offers' },
   { id: 'about', label: 'About Us', page: 'about' },
-  { id: 'blog', label: 'Blog', page: 'home', sectionId: 'blog' },
+  { id: 'blog', label: 'Blog', page: 'blog' },
   { id: 'contact', label: 'Contact Us', page: 'home', sectionId: 'contact' },
 ];
 
@@ -85,6 +85,8 @@ export const Header: React.FC<HeaderProps> = ({
                   ? '#/offers'
                   : link.page === 'about'
                   ? '#/about'
+                  : link.page === 'blog'
+                  ? '#/blog'
                   : link.sectionId
                   ? `#${link.sectionId}`
                   : '#/';
@@ -155,6 +157,8 @@ export const Header: React.FC<HeaderProps> = ({
                   ? '#/offers'
                   : link.page === 'about'
                   ? '#/about'
+                  : link.page === 'blog'
+                  ? '#/blog'
                   : link.sectionId
                   ? `#${link.sectionId}`
                   : '#/';

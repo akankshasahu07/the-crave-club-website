@@ -189,7 +189,7 @@ export const OffersPage: React.FC<OffersPageProps> = ({
             </button>
             <button
               type="button"
-              onClick={() => navClick('home', 'blog')}
+              onClick={() => navClick('blog')}
               className="text-[15px] font-bold text-ink-muted hover:text-brand-navy transition-colors pb-1 cursor-pointer"
             >
               Blog
@@ -251,7 +251,7 @@ export const OffersPage: React.FC<OffersPageProps> = ({
             <button type="button" onClick={() => navClick('about')} className="text-left text-[15px] font-bold text-ink-muted py-1.5 cursor-pointer">
               About Us
             </button>
-            <button type="button" onClick={() => navClick('home', 'blog')} className="text-left text-[15px] font-bold text-ink-muted py-1.5 cursor-pointer">
+            <button type="button" onClick={() => navClick('blog')} className="text-left text-[15px] font-bold text-ink-muted py-1.5 cursor-pointer">
               Blog
             </button>
             <button type="button" onClick={() => navClick('home', 'contact')} className="text-left text-[15px] font-bold text-ink-muted py-1.5 cursor-pointer">
@@ -809,7 +809,7 @@ export const OffersPage: React.FC<OffersPageProps> = ({
               <button type="button" onClick={() => navClick('about')} className="text-left text-brand-cream hover:text-brand-gold cursor-pointer">
                 About Us
               </button>
-              <button type="button" onClick={() => navClick('home', 'blog')} className="text-left text-brand-cream hover:text-brand-gold cursor-pointer">
+              <button type="button" onClick={() => navClick('blog')} className="text-left text-brand-cream hover:text-brand-gold cursor-pointer">
                 Blog
               </button>
               <button type="button" onClick={() => navClick('home', 'contact')} className="text-left text-brand-cream hover:text-brand-gold cursor-pointer">

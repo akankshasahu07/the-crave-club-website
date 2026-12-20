@@ -245,7 +245,7 @@ export const MenuPage: React.FC<MenuPageProps> = ({
             </button>
             <button
               type="button"
-              onClick={() => navClick('home', 'blog')}
+              onClick={() => navClick('blog')}
               className="text-sm font-medium text-mag-sand hover:text-mag-ivory transition-colors pb-1 cursor-pointer"
             >
               Blog
@@ -307,7 +307,7 @@ export const MenuPage: React.FC<MenuPageProps> = ({
             <button type="button" onClick={() => navClick('about')} className="text-left text-sm text-mag-sand py-1.5 cursor-pointer">
               About Us
             </button>
-            <button type="button" onClick={() => navClick('home', 'blog')} className="text-left text-sm text-mag-sand py-1.5 cursor-pointer">
+            <button type="button" onClick={() => navClick('blog')} className="text-left text-sm text-mag-sand py-1.5 cursor-pointer">
               Blog
             </button>
             <button type="button" onClick={() => navClick('home', 'contact')} className="text-left text-sm text-mag-sand py-1.5 cursor-pointer">
@@ -1062,7 +1062,7 @@ export const MenuPage: React.FC<MenuPageProps> = ({
               <button type="button" onClick={() => navClick('about')} className="text-left hover:text-mag-gold cursor-pointer">
                 About Us
               </button>
-              <button type="button" onClick={() => navClick('home', 'blog')} className="text-left hover:text-mag-gold cursor-pointer">
+              <button type="button" onClick={() => navClick('blog')} className="text-left hover:text-mag-gold cursor-pointer">
                 Blog
               </button>
               <button type="button" onClick={() => navClick('home', 'contact')} className="text-left hover:text-mag-gold cursor-pointer">

@@ -57,6 +57,11 @@
   --color-about-navy: #061121;
   --font-about-display: "Playfair Display", Georgia, serif;
   --font-about-body: "DM Sans", system-ui, sans-serif;
+
+  /* Blog — Editorial Broadsheet tokens */
+  --font-blog-display: "Playfair Display", Georgia, serif;
+  --font-blog-body: "Source Sans 3", system-ui, sans-serif;
+  --font-blog-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
 }
 
 @layer base {

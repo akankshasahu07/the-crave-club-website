@@ -151,7 +151,7 @@ export const AboutPage: React.FC<AboutPageProps> = ({
               href="#blog"
               onClick={(e) => {
                 e.preventDefault();
-                navClick('home', 'blog');
+                navClick('blog');
               }}
               className="text-[15px] font-bold text-about-muted hover:text-brand-gold transition-colors pb-1 whitespace-nowrap"
             >
@@ -217,7 +217,7 @@ export const AboutPage: React.FC<AboutPageProps> = ({
             <button type="button" onClick={() => navClick('about')} className="text-left text-[15px] font-bold text-brand-gold py-1.5 cursor-pointer">
               About Us
             </button>
-            <button type="button" onClick={() => navClick('home', 'blog')} className="text-left text-[15px] font-bold text-about-muted py-1.5 cursor-pointer">
+            <button type="button" onClick={() => navClick('blog')} className="text-left text-[15px] font-bold text-about-muted py-1.5 cursor-pointer">
               Blog
             </button>
             <button type="button" onClick={() => navClick('home', 'contact')} className="text-left text-[15px] font-bold text-about-muted py-1.5 cursor-pointer">
@@ -441,7 +441,7 @@ export const AboutPage: React.FC<AboutPageProps> = ({
               <button type="button" onClick={() => navClick('about')} className="text-left text-brand-cream hover:text-brand-gold cursor-pointer">
                 About Us
               </button>
-              <button type="button" onClick={() => navClick('home', 'blog')} className="text-left text-brand-cream hover:text-brand-gold cursor-pointer">
+              <button type="button" onClick={() => navClick('blog')} className="text-left text-brand-cream hover:text-brand-gold cursor-pointer">
                 Blog
               </button>
               <button type="button" onClick={() => navClick('home', 'contact')} className="text-left text-brand-cream hover:text-brand-gold cursor-pointer">

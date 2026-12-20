@@ -23,6 +23,7 @@ import {
   type PageRoute,
 } from '../data/pagesData';
 import { BrandEmblem } from '../components/BrandEmblem';
+import { SlideReveal } from '../components/SlideReveal';
 import type { EnquiryItem } from '../components/EnquirySection';
 
 interface MenuPageProps {
@@ -317,7 +318,7 @@ export const MenuPage: React.FC<MenuPageProps> = ({
         )}
       </header>
 
-      <main id="top" className="flex-1">
+      <main id="top" className="flex-1 overflow-x-clip">
         {/* FULL-BLEED MAGAZINE COVER HERO */}
         <section className="relative w-full min-h-[540px] lg:min-h-[640px] flex items-end overflow-hidden border-b border-mag-border">
           <img
@@ -469,7 +470,10 @@ export const MenuPage: React.FC<MenuPageProps> = ({
         {d01.length > 0 && (
           <section className="border-b border-mag-border bg-mag-obsidian">
             <div className="grid grid-cols-1 lg:grid-cols-12 items-stretch">
-              <div className="lg:col-span-7 relative min-h-[380px] lg:min-h-[560px] overflow-hidden">
+              <SlideReveal
+                direction="left"
+                className="lg:col-span-7 relative min-h-[380px] lg:min-h-[560px] overflow-hidden"
+              >
                 <img
                   src={ch01.image}
                   alt={ch01.imageAlt}
@@ -485,7 +489,7 @@ export const MenuPage: React.FC<MenuPageProps> = ({
                     {ch01.captionQuote}
                   </p>
                 </div>
-              </div>
+              </SlideReveal>
 
               <div className="lg:col-span-5 p-8 lg:p-14 flex flex-col justify-between gap-8 bg-mag-roast">
                 <div>
@@ -564,7 +568,10 @@ export const MenuPage: React.FC<MenuPageProps> = ({
                 </div>
               </div>
 
-              <div className="lg:col-span-7 order-1 lg:order-2 relative min-h-[380px] lg:min-h-[560px] overflow-hidden">
+              <SlideReveal
+                direction="right"
+                className="lg:col-span-7 order-1 lg:order-2 relative min-h-[380px] lg:min-h-[560px] overflow-hidden"
+              >
                 <img
                   src={ch02.image}
                   alt={ch02.imageAlt}
@@ -572,7 +579,7 @@ export const MenuPage: React.FC<MenuPageProps> = ({
                   className="w-full h-full object-cover"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-mag-obsidian/70 via-transparent to-transparent" />
-              </div>
+              </SlideReveal>
             </div>
           </section>
         )}
@@ -583,7 +590,10 @@ export const MenuPage: React.FC<MenuPageProps> = ({
             <div className="max-w-7xl mx-auto px-6 lg:px-12 py-14 lg:py-20 grid grid-cols-1 lg:grid-cols-2 gap-10">
               {d03.length > 0 && (
                 <div className="flex flex-col gap-6">
-                  <div className="relative h-72 sm:h-80 rounded-2xl overflow-hidden border border-mag-border">
+                  <SlideReveal
+                    direction="left"
+                    className="relative h-72 sm:h-80 rounded-2xl overflow-hidden border border-mag-border"
+                  >
                     <img
                       src={ch03.image}
                       alt={ch03.imageAlt}
@@ -599,7 +609,7 @@ export const MenuPage: React.FC<MenuPageProps> = ({
                         {ch03.title}
                       </h2>
                     </div>
-                  </div>
+                  </SlideReveal>
                   <div className="flex flex-col divide-y divide-mag-border bg-mag-charcoal rounded-2xl p-6 border border-mag-border">
                     {d03.map((dish) => (
                       <article key={dish.id} className="py-5 first:pt-0 last:pb-0 flex flex-col gap-2.5">
@@ -624,7 +634,11 @@ export const MenuPage: React.FC<MenuPageProps> = ({
 
               {d04.length > 0 && (
                 <div className="flex flex-col gap-6">
-                  <div className="relative h-72 sm:h-80 rounded-2xl overflow-hidden border border-mag-border">
+                  <SlideReveal
+                    direction="right"
+                    delayMs={120}
+                    className="relative h-72 sm:h-80 rounded-2xl overflow-hidden border border-mag-border"
+                  >
                     <img
                       src={ch04.image}
                       alt={ch04.imageAlt}
@@ -640,7 +654,7 @@ export const MenuPage: React.FC<MenuPageProps> = ({
                         {ch04.title}
                       </h2>
                     </div>
-                  </div>
+                  </SlideReveal>
                   <div className="flex flex-col divide-y divide-mag-border bg-mag-charcoal rounded-2xl p-6 border border-mag-border">
                     {d04.map((dish) => (
                       <article key={dish.id} className="py-5 first:pt-0 last:pb-0 flex flex-col gap-2.5">
@@ -669,7 +683,10 @@ export const MenuPage: React.FC<MenuPageProps> = ({
         {/* CHAPTER 05: PIZZA — Full-Bleed Cinema Centerpiece */}
         {d05.length > 0 && (
           <section className="border-b border-mag-border bg-mag-obsidian">
-            <div className="relative w-full h-[380px] sm:h-[460px] overflow-hidden">
+            <SlideReveal
+              direction="up"
+              className="relative w-full h-[380px] sm:h-[460px] overflow-hidden"
+            >
               <img
                 src={ch05.image}
                 alt={ch05.imageAlt}
@@ -690,7 +707,7 @@ export const MenuPage: React.FC<MenuPageProps> = ({
                   {ch05.quote}
                 </p>
               </div>
-            </div>
+            </SlideReveal>
 
             <div className="max-w-7xl mx-auto px-6 lg:px-12 py-10 grid grid-cols-1 md:grid-cols-2 gap-8">
               {d05.map((dish) => (
@@ -725,14 +742,17 @@ export const MenuPage: React.FC<MenuPageProps> = ({
             <div className="max-w-7xl mx-auto px-6 lg:px-12 py-14 lg:py-20 flex flex-col gap-16">
               {d06.length > 0 && (
                 <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
-                  <div className="lg:col-span-6 relative h-80 lg:h-96 rounded-2xl overflow-hidden border border-mag-border">
+                  <SlideReveal
+                    direction="left"
+                    className="lg:col-span-6 relative h-80 lg:h-96 rounded-2xl overflow-hidden border border-mag-border"
+                  >
                     <img
                       src={ch06.image}
                       alt={ch06.imageAlt}
                       referrerPolicy="no-referrer"
                       className="w-full h-full object-cover"
                     />
-                  </div>
+                  </SlideReveal>
                   <div className="lg:col-span-6 flex flex-col gap-6">
                     <div>
                       <span className="font-mono text-xs uppercase tracking-widest text-mag-gold">
@@ -796,14 +816,17 @@ export const MenuPage: React.FC<MenuPageProps> = ({
                       ))}
                     </div>
                   </div>
-                  <div className="lg:col-span-6 order-1 lg:order-2 relative h-80 lg:h-96 rounded-2xl overflow-hidden border border-mag-border">
+                  <SlideReveal
+                    direction="right"
+                    className="lg:col-span-6 order-1 lg:order-2 relative h-80 lg:h-96 rounded-2xl overflow-hidden border border-mag-border"
+                  >
                     <img
                       src={ch07.image}
                       alt={ch07.imageAlt}
                       referrerPolicy="no-referrer"
                       className="w-full h-full object-cover"
                     />
-                  </div>
+                  </SlideReveal>
                 </div>
               )}
             </div>
@@ -814,14 +837,17 @@ export const MenuPage: React.FC<MenuPageProps> = ({
         {d08.length > 0 && (
           <section className="border-b border-mag-border bg-mag-obsidian">
             <div className="max-w-7xl mx-auto px-6 lg:px-12 py-14 lg:py-16 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
-              <div className="lg:col-span-4 relative h-72 rounded-2xl overflow-hidden border border-mag-border">
+              <SlideReveal
+                direction="left"
+                className="lg:col-span-4 relative h-72 rounded-2xl overflow-hidden border border-mag-border"
+              >
                 <img
                   src={ch08.image}
                   alt={ch08.imageAlt}
                   referrerPolicy="no-referrer"
                   className="w-full h-full object-cover"
                 />
-              </div>
+              </SlideReveal>
               <div className="lg:col-span-8 flex flex-col gap-6">
                 <div>
                   <span className="font-mono text-xs uppercase tracking-widest text-mag-gold">
@@ -877,7 +903,10 @@ export const MenuPage: React.FC<MenuPageProps> = ({
               <div className="grid grid-cols-1 lg:grid-cols-2 gap-10">
                 {d09.length > 0 && (
                   <div className="flex flex-col gap-6">
-                    <div className="relative h-72 rounded-2xl overflow-hidden border border-mag-border">
+                    <SlideReveal
+                      direction="left"
+                      className="relative h-72 rounded-2xl overflow-hidden border border-mag-border"
+                    >
                       <img
                         src={ch09.image}
                         alt={ch09.imageAlt}
@@ -893,7 +922,7 @@ export const MenuPage: React.FC<MenuPageProps> = ({
                           {ch09.title}
                         </h3>
                       </div>
-                    </div>
+                    </SlideReveal>
                     <div className="flex flex-col divide-y divide-mag-border bg-mag-charcoal rounded-2xl p-6 border border-mag-border">
                       {d09.map((dish) => (
                         <article key={dish.id} className="py-5 first:pt-0 last:pb-0 flex flex-col gap-2.5">
@@ -918,7 +947,11 @@ export const MenuPage: React.FC<MenuPageProps> = ({
 
                 {d10.length > 0 && (
                   <div className="flex flex-col gap-6">
-                    <div className="relative h-72 rounded-2xl overflow-hidden border border-mag-border">
+                    <SlideReveal
+                      direction="right"
+                      delayMs={120}
+                      className="relative h-72 rounded-2xl overflow-hidden border border-mag-border"
+                    >
                       <img
                         src={ch10.image}
                         alt={ch10.imageAlt}
@@ -934,7 +967,7 @@ export const MenuPage: React.FC<MenuPageProps> = ({
                           {ch10.title}
                         </h3>
                       </div>
-                    </div>
+                    </SlideReveal>
                     <div className="flex flex-col divide-y divide-mag-border bg-mag-charcoal rounded-2xl p-6 border border-mag-border">
                       {d10.map((dish) => (
                         <article key={dish.id} className="py-5 first:pt-0 last:pb-0 flex flex-col gap-2.5">

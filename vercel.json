@@ -1,5 +1,4 @@
 {
-  "trailingSlash": false,
   "redirects": [
     { "source": "/home", "destination": "/", "permanent": true },
     { "source": "/offers", "destination": "/offers-and-combos", "permanent": true },

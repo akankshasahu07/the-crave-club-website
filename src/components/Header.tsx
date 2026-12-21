@@ -65,7 +65,7 @@ export const Header: React.FC<HeaderProps> = ({
                 loading="eager"
                 decoding="async"
                 onError={() => setLogoError(true)}
-                className="h-11 w-auto object-contain shrink-0"
+                className="h-12 w-auto object-contain shrink-0"
               />
             ) : (
               <BrandEmblem className="w-10 h-10 sm:w-11 sm:h-11 shrink-0" />

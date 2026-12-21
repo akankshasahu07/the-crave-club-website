@@ -21,6 +21,9 @@ export interface PageSeoConfig {
   relatedLinks: RelatedLink[];
 }
 
+export const PRODUCTION_ORIGIN =
+  'https://ais-pre-pojh4ak5fin6gw4ys6ekat-924505390653.asia-southeast1.run.app';
+
 export const ROUTE_PATHS: Record<PageRoute, string> = {
   home: '/',
   menu: '/menu',
@@ -69,24 +72,36 @@ export function normalizePathname(pathname: string): string {
 export function resolveRouteFromLocation(): {
   route: PageRoute;
   needsRedirect: boolean;
+  isNotFound: boolean;
 } {
   if (typeof window === 'undefined') {
-    return { route: 'home', needsRedirect: false };
+    return { route: 'home', needsRedirect: false, isNotFound: false };
   }
 
   const hash = window.location.hash.toLowerCase();
   if (hash && HASH_TO_ROUTE[hash]) {
-    return { route: HASH_TO_ROUTE[hash], needsRedirect: true };
+    return { route: HASH_TO_ROUTE[hash], needsRedirect: true, isNotFound: false };
   }
 
   const normalizedPath = normalizePathname(window.location.pathname);
   const matched = PATH_TO_ROUTE[normalizedPath];
   if (matched) {
     const canonical = ROUTE_PATHS[matched];
-    return { route: matched, needsRedirect: normalizedPath !== canonical };
+    return {
+      route: matched,
+      needsRedirect: normalizedPath !== canonical,
+      isNotFound: false,
+    };
   }
 
-  return { route: 'home', needsRedirect: normalizedPath !== '/' };
+  return { route: 'home', needsRedirect: false, isNotFound: true };
+}
+
+function getCanonicalOrigin(): string {
+  if (typeof window !== 'undefined' && window.location.protocol === 'https:') {
+    return window.location.origin;
+  }
+  return PRODUCTION_ORIGIN;
 }
 
 export const PAGE_SEO: Record<PageRoute, PageSeoConfig> = {
@@ -293,14 +308,32 @@ function upsertLink(rel: string, href: string) {
   el.setAttribute('href', href);
 }
 
+export function applyNotFoundSeo(): void {
+  if (typeof document === 'undefined') return;
+  document.title = 'Page Not Found (404) | The Crave Club';
+  upsertMeta('meta[name="robots"]', {
+    name: 'robots',
+    content: 'noindex, nofollow',
+  });
+  const canonical = document.head.querySelector('link[rel="canonical"]');
+  if (canonical) {
+    canonical.remove();
+  }
+}
+
 export function applySeoForRoute(route: PageRoute): void {
   if (typeof document === 'undefined' || typeof window === 'undefined') return;
 
   const config = PAGE_SEO[route];
-  const canonicalUrl = `${window.location.origin}${config.path}`;
+  const origin = getCanonicalOrigin();
+  const canonicalUrl = `${origin}${config.path}`;
 
   document.title = config.title;
 
+  upsertMeta('meta[name="robots"]', {
+    name: 'robots',
+    content: 'index, follow',
+  });
   upsertMeta('meta[name="description"]', {
     name: 'description',
     content: config.description,

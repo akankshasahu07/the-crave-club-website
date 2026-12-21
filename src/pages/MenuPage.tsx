@@ -210,7 +210,7 @@ export const MenuPage: React.FC<MenuPageProps> = ({
               >
                 The Crave Club
               </span>
-              <span className="font-mono text-[11px] uppercase tracking-widest text-mag-gold mt-1">
+              <span className="font-mono text-xs uppercase tracking-widest text-mag-gold mt-1">
                 Culinary Journal
               </span>
             </div>

@@ -27,6 +27,57 @@ export default defineConfig(() => {
           }
         },
       },
+      // Enforces real HTTP 301 redirects for legacy paths and HTTP 404 for
+      // non-existent routes in dev/preview servers instead of soft-404 200s.
+      {
+        name: 'strict-spa-status-codes',
+        configureServer(server) {
+          const validRoutes = new Set([
+            '/',
+            '/menu',
+            '/offers-and-combos',
+            '/about-us',
+            '/contact-us',
+            '/blog',
+          ]);
+          const legacyRedirects: Record<string, string> = {
+            '/home': '/',
+            '/offers': '/offers-and-combos',
+            '/about': '/about-us',
+            '/contact': '/contact-us',
+          };
+          server.middlewares.use((req, res, next) => {
+            const rawUrl = (req.url || '/').split('?')[0];
+            if (
+              req.method !== 'GET' ||
+              rawUrl.startsWith('/@') ||
+              rawUrl.startsWith('/node_modules') ||
+              rawUrl.startsWith('/src/') ||
+              rawUrl.startsWith('/assets/') ||
+              path.extname(rawUrl) !== ''
+            ) {
+              return next();
+            }
+            const normalized = rawUrl.toLowerCase().replace(/\/+$/, '') || '/';
+            if (legacyRedirects[normalized]) {
+              res.statusCode = 301;
+              res.setHeader('Location', legacyRedirects[normalized]);
+              return res.end();
+            }
+            if (validRoutes.has(normalized)) {
+              return next();
+            }
+            const notFoundPath = path.resolve(__dirname, 'public/404.html');
+            if (fs.existsSync(notFoundPath)) {
+              res.statusCode = 404;
+              res.setHeader('Content-Type', 'text/html; charset=utf-8');
+              return res.end(fs.readFileSync(notFoundPath, 'utf-8'));
+            }
+            res.statusCode = 404;
+            return res.end('404 Not Found');
+          });
+        },
+      },
     ],
     // Pre-bundle pre-installed React hook libraries at boot so lazy discovery
     // with HMR disabled cannot split React across mismatched .vite/deps hashes.

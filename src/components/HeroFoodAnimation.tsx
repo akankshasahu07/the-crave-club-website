@@ -87,7 +87,12 @@ export const HeroFoodAnimation: React.FC<HeroFoodAnimationProps> = ({
         <img
           src={posterSrc}
           alt="The Crave Club signature spread featuring double smash burger with rising steam, loaded fries, and stone-baked pepperoni pizza"
+          width={960}
+          height={536}
           referrerPolicy="no-referrer"
+          loading="eager"
+          decoding="async"
+          fetchPriority="high"
           onError={onHeroError}
           className="w-full h-full object-contain block"
         />
@@ -101,11 +106,13 @@ export const HeroFoodAnimation: React.FC<HeroFoodAnimationProps> = ({
         ref={videoRef}
         src={HERO_VIDEO_SRC}
         poster={posterSrc}
+        width={1920}
+        height={1080}
         autoPlay
         loop
         muted
         playsInline
-        preload="auto"
+        preload="metadata"
         aria-label="Food assembly animation showcasing double smash burger, crispy loaded fries, and stone-baked pepperoni pizza"
         onError={() => setVideoError(true)}
         className="w-full h-full object-contain block"

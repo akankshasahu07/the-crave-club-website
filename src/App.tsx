@@ -28,8 +28,10 @@ import { OffersPage } from './pages/OffersPage';
 import { AboutPage } from './pages/AboutPage';
 import { BlogPage } from './pages/BlogPage';
 import { ContactPage } from './pages/ContactPage';
+import { NotFoundPage } from './pages/NotFoundPage';
 import { FaqSection } from './components/FaqSection';
 import {
+  applyNotFoundSeo,
   applySeoForRoute,
   PAGE_SEO,
   resolveRouteFromLocation,
@@ -78,6 +80,9 @@ function loadInitialItems(): EnquiryItem[] {
 
 export default function App() {
   const [currentPage, setCurrentPage] = useState<PageRoute>(readRouteFromUrl);
+  const [isNotFound, setIsNotFound] = useState<boolean>(
+    () => resolveRouteFromLocation().isNotFound
+  );
   const [selectedCategory, setSelectedCategory] = useState<MenuCategory>('All');
   const [enquiryItems, setEnquiryItems] = useState<EnquiryItem[]>(loadInitialItems);
   const [drawerOpen, setDrawerOpen] = useState(false);
@@ -99,6 +104,7 @@ export default function App() {
       const targetPath = ROUTE_PATHS[resolved.route];
       window.history.replaceState({}, '', targetPath);
     }
+    setIsNotFound(resolved.isNotFound);
 
     const handlePopState = () => {
       const next = resolveRouteFromLocation();
@@ -106,6 +112,7 @@ export default function App() {
         window.history.replaceState({}, '', ROUTE_PATHS[next.route]);
       }
       setCurrentPage(next.route);
+      setIsNotFound(next.isNotFound);
     };
 
     window.addEventListener('popstate', handlePopState);
@@ -113,8 +120,12 @@ export default function App() {
   }, []);
 
   useEffect(() => {
-    applySeoForRoute(currentPage);
-  }, [currentPage]);
+    if (isNotFound) {
+      applyNotFoundSeo();
+    } else {
+      applySeoForRoute(currentPage);
+    }
+  }, [currentPage, isNotFound]);
 
   useEffect(() => {
     if (currentPage !== 'home') return;
@@ -155,6 +166,7 @@ export default function App() {
     ) {
       window.history.pushState({}, '', nextUrl);
     }
+    setIsNotFound(false);
     setCurrentPage(page);
 
     if (sectionId) {
@@ -267,7 +279,9 @@ export default function App() {
 
   return (
     <>
-      {currentPage === 'menu' ? (
+      {isNotFound ? (
+        <NotFoundPage onNavigate={handleNavigate} />
+      ) : currentPage === 'menu' ? (
         <MenuPage
           totalItems={totalItems}
           enquiryItems={enquiryItems}

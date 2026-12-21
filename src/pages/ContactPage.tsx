@@ -135,7 +135,7 @@ export const ContactPage: React.FC<ContactPageProps> = ({
             className="inline-block w-2.5 h-2.5 rounded-full bg-brand-gold shrink-0"
           />
           <span>
-            Kitchen Open Daily 11:00 AM – 11:30 PM • Direct Email &amp; Catering
+            Mon–Thu 11:00 AM – 11:30 PM · Fri–Sun 11:00 AM – 1:00 AM • Direct Email &amp; Catering
             Enquiries Welcome
           </span>
         </p>
@@ -891,10 +891,13 @@ export const ContactPage: React.FC<ContactPageProps> = ({
             </p>
             <a
               href="mailto:craveclub.lowerparel@gmail.com"
-              className="text-[14px] text-brand-cream hover:text-brand-gold"
+              className="text-[14px] text-brand-cream hover:text-brand-gold break-all"
             >
               craveclub.lowerparel@gmail.com
             </a>
+            <p className="text-[12px] leading-4 text-brand-cream/75">
+              Bay 22, Kamala Mills Compound, Lower Parel, Mumbai 400013
+            </p>
             <p className="text-[14px] text-brand-cream/80">
               © 2026 The Crave Club
             </p>

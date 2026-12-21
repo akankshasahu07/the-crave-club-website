@@ -44,7 +44,7 @@ export const Header: React.FC<HeaderProps> = ({
     <>
       <div className="bg-brand-navy text-brand-cream py-2 px-4 sm:px-6 text-center">
         <p className="text-xs sm:text-sm font-medium leading-snug">
-          Kitchen Open Daily 11:00 AM – 11:30 PM
+          Mon–Thu 11:00 AM – 11:30 PM · Fri–Sun 11:00 AM – 1:00 AM
           <span className="mx-2 text-brand-gold" aria-hidden="true">·</span>
           Direct Email &amp; Catering Enquiries Welcome
         </p>

@@ -91,11 +91,14 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate }) => {
         <div className="md:col-span-3 flex flex-col gap-2.5">
           <p className="text-sm font-bold text-brand-gold">Order Enquiries</p>
           <a
-            href="mailto:orders@thecraveclub.com"
-            className="text-sm text-brand-cream/90 hover:text-brand-gold transition-colors"
+            href="mailto:craveclub.lowerparel@gmail.com"
+            className="text-sm text-brand-cream/90 hover:text-brand-gold transition-colors break-all"
           >
-            orders@thecraveclub.com
+            craveclub.lowerparel@gmail.com
           </a>
+          <p className="text-xs text-brand-cream/75 leading-relaxed">
+            Bay 22, Kamala Mills Compound, Lower Parel, Mumbai 400013
+          </p>
           <p className="text-sm text-brand-cream/70 pt-1">© 2026 The Crave Club</p>
         </div>
       </div>

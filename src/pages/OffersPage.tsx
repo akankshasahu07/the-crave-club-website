@@ -125,7 +125,7 @@ export const OffersPage: React.FC<OffersPageProps> = ({
             aria-label="Kitchen Open"
             className="inline-block w-2.5 h-2.5 rounded-full bg-brand-gold"
           />
-          <span>Kitchen Open Daily 11:00 AM – 11:30 PM • Save Up to 25% on Curated Meal Bundles</span>
+          <span>Mon–Thu 11:00 AM – 11:30 PM · Fri–Sun 11:00 AM – 1:00 AM • Save Up to 25% on Curated Meal Bundles</span>
         </p>
       </div>
 
@@ -733,7 +733,7 @@ export const OffersPage: React.FC<OffersPageProps> = ({
                 <h2 className="text-[22px] font-semibold text-brand-navy" style={FONT_DISPLAY}>
                   Your Selected Combos
                 </h2>
-                <p className="text-sm text-ink-muted">Ready to send to orders@thecraveclub.com</p>
+                <p className="text-sm text-ink-muted">Ready to send to craveclub.lowerparel@gmail.com</p>
               </div>
               <span
                 className="text-base font-bold text-brand-navy tabular-nums"
@@ -849,11 +849,14 @@ export const OffersPage: React.FC<OffersPageProps> = ({
           <div className="md:col-span-3 flex flex-col gap-2">
             <p className="text-base font-bold text-brand-gold">Order Enquiries</p>
             <a
-              href="mailto:orders@thecraveclub.com"
-              className="text-sm text-brand-cream hover:text-brand-gold"
+              href="mailto:craveclub.lowerparel@gmail.com"
+              className="text-sm text-brand-cream hover:text-brand-gold break-all"
             >
-              orders@thecraveclub.com
+              craveclub.lowerparel@gmail.com
             </a>
+            <p className="text-xs text-brand-cream/75 leading-relaxed">
+              Bay 22, Kamala Mills Compound, Lower Parel, Mumbai 400013
+            </p>
             <p className="text-sm text-brand-cream/80">© 2026 The Crave Club</p>
           </div>
         </div>

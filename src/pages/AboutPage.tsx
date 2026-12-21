@@ -73,7 +73,7 @@ export const AboutPage: React.FC<AboutPageProps> = ({
             aria-label="Kitchen Open"
             className="inline-block w-2.5 h-2.5 rounded-full bg-brand-gold"
           />
-          <span>Nightly Cloud Bistro • Open 11:00 AM – 11:30 PM • Crafted to Order</span>
+          <span>Nightly Cloud Bistro • Mon–Thu 11:00 AM – 11:30 PM · Fri–Sun 11:00 AM – 1:00 AM • Crafted to Order</span>
         </p>
       </div>
 
@@ -471,11 +471,14 @@ export const AboutPage: React.FC<AboutPageProps> = ({
           <div className="md:col-span-3 flex flex-col gap-2">
             <p className="text-base font-bold text-brand-gold">Order Enquiries</p>
             <a
-              href="mailto:orders@thecraveclub.com"
-              className="text-sm text-brand-cream hover:text-brand-gold"
+              href="mailto:craveclub.lowerparel@gmail.com"
+              className="text-sm text-brand-cream hover:text-brand-gold break-all"
             >
-              orders@thecraveclub.com
+              craveclub.lowerparel@gmail.com
             </a>
+            <p className="text-xs text-brand-cream/75 leading-relaxed">
+              Bay 22, Kamala Mills Compound, Lower Parel, Mumbai 400013
+            </p>
             <p className="text-sm text-brand-cream/80">© 2026 The Crave Club</p>
           </div>
         </div>

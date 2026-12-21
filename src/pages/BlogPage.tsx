@@ -3,7 +3,12 @@ import { ArrowRight, Mail, Menu, X } from 'lucide-react';
 import { BrandEmblem } from '../components/BrandEmblem';
 import { FaqSection } from '../components/FaqSection';
 import { PAGE_SEO } from '../data/seoData';
-import { OFFERS_PAGE_LOGO_URL, type PageRoute } from '../data/pagesData';
+import {
+  BLOG_COVER_STORY,
+  BLOG_DISPATCHES,
+  OFFERS_PAGE_LOGO_URL,
+  type PageRoute,
+} from '../data/pagesData';
 
 interface BlogPageProps {
   totalItems: number;
@@ -13,72 +18,11 @@ interface BlogPageProps {
 
 type BlogCategory = 'All' | 'Packaging' | 'Desserts' | 'Ingredients';
 
-interface BlogDispatchCard {
-  id: string;
-  category: Exclude<BlogCategory, 'All'>;
-  badgeLabel: string;
-  meta: string;
-  title: string;
-  excerpt: string;
-  author: string;
-  image: string;
-  imageAlt: string;
-  targetPage: PageRoute;
-}
-
-const COVER_STORY_IMAGE =
-  'https://lh3.googleusercontent.com/aida/ALJJyrCqAER1RgRFqR6ry0hn76bfifDKtguCLhael1LBNdegQrOh3eeyfvNWsEoW3nI0GL6Si8g6mu4VaywmGoRR69RnWDwG5lHuY-xhOGUyLlRqti8bsU_QmOIxUJXbfaMfpaa9wwMckuH0d9l4Mh3lsDKhoDqNLrK4ODnas-Q-7IWrw_CItYrdp7DL5oHxGyzP_etQNDXGprynHRPVG_qYUNPnLyMhwaF3qdLVB_hmN_6vNncXPfQ';
-
 const BLOG_FILTER_CHIPS: Array<{ id: BlogCategory; label: string }> = [
   { id: 'All', label: 'All Stories' },
   { id: 'Packaging', label: 'Packaging' },
   { id: 'Desserts', label: 'Desserts & Drinks' },
   { id: 'Ingredients', label: 'Ingredients' },
-];
-
-const BLOG_DISPATCHES: BlogDispatchCard[] = [
-  {
-    id: 'loaded-fries-packaging',
-    category: 'Packaging',
-    badgeLabel: 'Packaging',
-    meta: '3 min read • Dispatch #12',
-    title: 'How We Keep Loaded Fries Crispy on Every Ride',
-    excerpt:
-      'Steam vents, double-fry timing, and why cheddar sauce rides in its own insulated cup when needed.',
-    author: 'Rohan Deshmukh',
-    image:
-      'https://lh3.googleusercontent.com/aida/ALJJyrCGU1k-PfgRxt0eMjcONfoxSkngjX1cNECMRwV3I-obLcir0NI60MLXKZKjAkvfHIp_XXfOkLHypGYxQcDFvvzhAuOSmNURrU8G8vkTStyNHSEZdDbqb2sbmn-MkipWzPPTVc2W_h3LORaxf_rYdWTBJWx_WkFgDfR3DG50h0gWvNFShSD34KUYxcxuwWyYQsbeldpROHtVdXI9sjmvvGMltpnm9xLCVsgHNkFB9VaKoZbG_VKx6be3',
-    imageAlt: 'Insulated packaging for crispy loaded fries',
-    targetPage: 'offers',
-  },
-  {
-    id: 'cold-brew-tiramisu',
-    category: 'Desserts',
-    badgeLabel: 'Desserts & Drinks',
-    meta: '5 min read • Dispatch #13',
-    title: 'Pairing Cold Brew With House Tiramisu',
-    excerpt:
-      'How dark-roast espresso balances mascarpone richness for the ultimate late-night sweet finish.',
-    author: 'Nadia Kapoor',
-    image:
-      'https://lh3.googleusercontent.com/aida/ALJJyrAcFrk54rSS6RndRlrH1EUW6gjACIUSsJ55WfeEzBhgLc9sSJD8gg-YpLlHB-y1TC0QejflYO9ppUuc7-X2MVqC-Mi7pPoAC9GLwleSzt_3_OMVubsz9CzLxDczZ-mNmfIv-PtHVN8LhadBqPPgIgvCD7cVE7_scSt8KUGWDxOzTYbrxuqfinB8xBC747SVOU8Krw-g_cXl_lVX61IGUzg9I6oS4H_YSfJAj9z8VU26UW6o6-Sp5NvD',
-    imageAlt: 'Cold brew espresso pairing with house tiramisu',
-    targetPage: 'menu',
-  },
-  {
-    id: 'cold-fermented-pizza-crust',
-    category: 'Ingredients',
-    badgeLabel: 'Ingredients',
-    meta: '4 min read • Dispatch #14',
-    title: '48-Hour Cold Fermentation Behind Our Pizza Crust',
-    excerpt:
-      'Why patience in the walk-in cooler creates airy, blistered edges that stay crisp from oven to table.',
-    author: 'Chef Aarav Mehta',
-    image:
-      'https://lh3.googleusercontent.com/aida/ALJJyrDxXrnhNiFp2UQPKr5ZrAocgpmkItansJKS944kfRo0r2OcMOHFpJFLyzxjNDTU1o6siOP7AImCSZJ2qOAV4s7kof2VB_FEJeOpNor23-LU-cVvgMMo6fk0gyvcZabGraed3HkcIqHZkYeqmDWUY-mTVF5d96UhJKseLJe7zR07OE5AgJ4oQsS1Za1w-NchmAOgS7eDDVDFMgGCA8z5gpzSCYAsSjCR-vSwJpqYBi14pn3Btb52KyQs-kuV',
-    imageAlt: 'Fresh ingredients for 48-hour cold fermented pizza dough',
-    targetPage: 'menu',
-  },
 ];
 
 export const BlogPage: React.FC<BlogPageProps> = ({
@@ -126,7 +70,7 @@ export const BlogPage: React.FC<BlogPageProps> = ({
             className="inline-block w-2.5 h-2.5 rounded-full bg-brand-gold shrink-0"
           />
           <span>
-            Kitchen Open Daily 11:00 AM – 11:30 PM • Direct Email &amp; Catering
+            Mon–Thu 11:00 AM – 11:30 PM · Fri–Sun 11:00 AM – 1:00 AM • Direct Email &amp; Catering
             Enquiries Welcome
           </span>
         </p>
@@ -332,8 +276,8 @@ export const BlogPage: React.FC<BlogPageProps> = ({
           <article className="relative grid grid-cols-1 lg:grid-cols-12 items-center gap-6 lg:gap-0">
             <div className="lg:col-span-7 relative rounded-[24px] overflow-hidden shadow-lg h-72 sm:h-96 lg:h-[420px]">
               <img
-                src={COVER_STORY_IMAGE}
-                alt="Double smash burger with crisp lace edges seared fresh at The Crave Club"
+                src={BLOG_COVER_STORY.image}
+                alt={BLOG_COVER_STORY.imageAlt}
                 referrerPolicy="no-referrer"
                 loading="eager"
                 decoding="async"
@@ -352,31 +296,29 @@ export const BlogPage: React.FC<BlogPageProps> = ({
               <div className="flex flex-col gap-2">
                 <div className="flex items-center justify-between gap-2">
                   <span className="text-[12px] font-semibold tracking-[0.3px] text-brand-gold uppercase">
-                    Kitchen Craft
+                    {BLOG_COVER_STORY.category}
                   </span>
                   <span
                     className="text-[14px] text-brand-cream/80"
                     style={{ fontFamily: 'var(--font-blog-mono)' }}
                   >
-                    4 min read
+                    {BLOG_COVER_STORY.readTime}
                   </span>
                 </div>
                 <h2
                   className="text-[24px] lg:text-[36px] leading-[30px] lg:leading-[42px] tracking-[-0.15px] lg:tracking-[-0.25px] font-semibold text-brand-cream text-balance"
                   style={{ fontFamily: 'var(--font-blog-display)' }}
                 >
-                  Why Lace-Crisp Edges Make a Better Smash Burger
+                  {BLOG_COVER_STORY.title}
                 </h2>
                 <p className="text-[16px] leading-6 tracking-[0.1px] text-brand-cream/90">
-                  The 450°F flat-top temperature, 80/20 chuck-brisket blend, and
-                  clarified-butter brioche seal behind our bestselling double
-                  smash.
+                  {BLOG_COVER_STORY.excerpt}
                 </p>
               </div>
 
               <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pt-2 border-t border-ink-muted/70">
                 <p className="text-[12px] font-semibold tracking-[0.3px] text-brand-cream/80 text-balance">
-                  By Chef Aarav Mehta • Dec 18, 2026
+                  By {BLOG_COVER_STORY.author} • {BLOG_COVER_STORY.publishedLabel}
                 </p>
                 <button
                   type="button"
@@ -679,11 +621,14 @@ export const BlogPage: React.FC<BlogPageProps> = ({
               Order Enquiries
             </p>
             <a
-              href="mailto:orders@thecraveclub.com"
-              className="text-[14px] text-brand-cream hover:text-brand-gold"
+              href="mailto:craveclub.lowerparel@gmail.com"
+              className="text-[14px] text-brand-cream hover:text-brand-gold break-all"
             >
-              orders@thecraveclub.com
+              craveclub.lowerparel@gmail.com
             </a>
+            <p className="text-[12px] leading-4 text-brand-cream/75">
+              Bay 22, Kamala Mills Compound, Lower Parel, Mumbai 400013
+            </p>
             <p className="text-[14px] text-brand-cream/80">
               © 2026 The Crave Club
             </p>

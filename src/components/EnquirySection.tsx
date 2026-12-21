@@ -36,7 +36,7 @@ interface SubmittedReceipt {
   mailtoHref: string;
 }
 
-const KITCHEN_EMAIL = 'orders@thecraveclub.com';
+const KITCHEN_EMAIL = 'craveclub.lowerparel@gmail.com';
 
 export const EnquirySection: React.FC<EnquirySectionProps> = ({
   items,
@@ -180,7 +180,7 @@ export const EnquirySection: React.FC<EnquirySectionProps> = ({
               <div>
                 <p className="text-xs font-semibold text-ink-muted">Kitchen Hours</p>
                 <p className="text-sm sm:text-base font-bold text-brand-navy mt-0.5">
-                  Mon–Sun, 11:00 AM – 11:30 PM
+                  Mon–Thu 11:00 AM – 11:30 PM · Fri–Sun 11:00 AM – 1:00 AM
                 </p>
               </div>
             </div>

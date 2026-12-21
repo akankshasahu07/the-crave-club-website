@@ -180,7 +180,7 @@ export const MenuPage: React.FC<MenuPageProps> = ({
       <div className="bg-mag-roast border-b border-mag-border py-2 px-6 text-center">
         <p className="font-mono text-xs tracking-widest uppercase text-mag-sand flex items-center justify-center gap-3 flex-wrap">
           <span className="inline-block w-2 h-2 rounded-full bg-mag-gold" aria-hidden="true" />
-          <span>Issue No. 04 • Kitchen Open 11:00 AM – 11:30 PM • Direct Email &amp; Catering Enquiries</span>
+          <span>Issue No. 04 • Mon–Thu 11:00 AM – 11:30 PM · Fri–Sun 11:00 AM – 1:00 AM • Direct Email &amp; Catering Enquiries</span>
         </p>
       </div>
 
@@ -1057,7 +1057,7 @@ export const MenuPage: React.FC<MenuPageProps> = ({
               <div className="flex flex-col sm:flex-row items-center justify-between gap-4 pt-2">
                 <p className="text-xs text-mag-sand">
                   Send your curated list directly to our kitchen at{' '}
-                  <span className="text-mag-ivory font-semibold">orders@thecraveclub.com</span>.
+                  <span className="text-mag-ivory font-semibold">craveclub.lowerparel@gmail.com</span>.
                 </p>
                 <button
                   type="button"
@@ -1137,11 +1137,14 @@ export const MenuPage: React.FC<MenuPageProps> = ({
               Order Enquiries
             </p>
             <a
-              href="mailto:orders@thecraveclub.com"
-              className="text-sm text-mag-ivory hover:text-mag-gold"
+              href="mailto:craveclub.lowerparel@gmail.com"
+              className="text-sm text-mag-ivory hover:text-mag-gold break-all"
             >
-              orders@thecraveclub.com
+              craveclub.lowerparel@gmail.com
             </a>
+            <p className="text-xs text-mag-sand leading-relaxed">
+              Bay 22, Kamala Mills Compound, Lower Parel, Mumbai 400013
+            </p>
             <p className="font-mono text-xs text-mag-sand">© 2026 The Crave Club</p>
           </div>
         </div>

@@ -40,7 +40,7 @@ export const AboutSection: React.FC = () => {
             </div>
           )}
           <p className="text-sm text-ink-muted">
-            Serving Downtown, Midtown &amp; Campus Districts
+            Serving Lower Parel, Worli Sea Face, Prabhadevi &amp; Nariman Point, Mumbai
           </p>
         </div>
 

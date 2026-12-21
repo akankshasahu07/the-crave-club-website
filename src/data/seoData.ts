@@ -1,4 +1,12 @@
-import type { PageRoute } from './pagesData';
+import { BRAND_LOGO_URL, HERO_IMAGE } from './kitchenData';
+import {
+  BLOG_COVER_STORY,
+  BLOG_DISPATCHES,
+  MENU_CHAPTERS,
+  OFFERS_COMBOS,
+  WEEKEND_DROP_OFFER,
+  type PageRoute,
+} from './pagesData';
 
 export interface FaqItem {
   question: string;
@@ -23,6 +31,31 @@ export interface PageSeoConfig {
 
 export const PRODUCTION_ORIGIN =
   'https://ais-pre-pojh4ak5fin6gw4ys6ekat-924505390653.asia-southeast1.run.app';
+
+export const BUSINESS_INFO = {
+  name: 'The Crave Club',
+  alternateName: 'The Crave Club Cloud Kitchen',
+  description:
+    'Delivery-first cloud kitchen in Lower Parel, Mumbai serving fresh double smash burgers, sourdough sandwiches, loaded fries, garlic bread, 48-hour fermented stone-baked pizzas, bronze-die pastas, baked lasagna, cold brews, tiramisu, and fudge brownies.',
+  streetAddress:
+    'Bay 22, Kamala Mills Compound, Senapati Bapat Marg, Lower Parel',
+  addressLocality: 'Mumbai',
+  addressRegion: 'MH',
+  postalCode: '400013',
+  addressCountry: 'IN',
+  email: 'craveclub.lowerparel@gmail.com',
+  latitude: 19.0048,
+  longitude: 72.8273,
+  priceRange: '₹₹',
+  foundingDate: '2023',
+  servesCuisine: ['American', 'Italian', 'Burgers', 'Pizza', 'Pasta', 'Desserts'],
+  areaServed: [
+    'Lower Parel, Mumbai',
+    'Worli Sea Face, Mumbai',
+    'Prabhadevi, Mumbai',
+    'Nariman Point, Mumbai',
+  ],
+};
 
 export const ROUTE_PATHS: Record<PageRoute, string> = {
   home: '/',
@@ -319,6 +352,10 @@ export function applyNotFoundSeo(): void {
   if (canonical) {
     canonical.remove();
   }
+  const jsonLd = document.getElementById('crave-club-jsonld');
+  if (jsonLd) {
+    jsonLd.remove();
+  }
 }
 
 export function applySeoForRoute(route: PageRoute): void {
@@ -373,37 +410,7 @@ export function applySeoForRoute(route: PageRoute): void {
 
   upsertLink('canonical', canonicalUrl);
 
-  const schemaGraph = [
-    {
-      '@type': 'Restaurant',
-      name: 'The Crave Club',
-      url: window.location.origin,
-      servesCuisine: ['American', 'Italian', 'Burgers', 'Pizza', 'Pasta', 'Desserts'],
-      priceRange: '₹₹',
-      address: {
-        '@type': 'PostalAddress',
-        streetAddress: 'Bay 22, Kamala Mills Compound, Senapati Bapat Marg, Lower Parel',
-        addressLocality: 'Mumbai',
-        addressRegion: 'MH',
-        postalCode: '400013',
-        addressCountry: 'IN',
-      },
-      openingHours: ['Mo-Th 11:00-23:30', 'Fr-Su 11:00-01:00'],
-      email: 'craveclub.lowerparel@gmail.com',
-    },
-    {
-      '@type': 'FAQPage',
-      mainEntity: config.faqs.map((item) => ({
-        '@type': 'Question',
-        name: item.question,
-        acceptedAnswer: {
-          '@type': 'Answer',
-          text: item.answer,
-        },
-      })),
-    },
-  ];
-
+  const jsonLdPayload = buildJsonLdForRoute(route, origin, canonicalUrl);
   const jsonLdId = 'crave-club-jsonld';
   let script = document.getElementById(jsonLdId) as HTMLScriptElement | null;
   if (!script) {
@@ -412,8 +419,315 @@ export function applySeoForRoute(route: PageRoute): void {
     script.type = 'application/ld+json';
     document.head.appendChild(script);
   }
-  script.textContent = JSON.stringify({
+  script.textContent = JSON.stringify(jsonLdPayload);
+}
+
+export function buildJsonLdForRoute(
+  route: PageRoute,
+  origin: string,
+  canonicalUrl: string
+): Record<string, unknown> {
+  const config = PAGE_SEO[route];
+  const restaurantId = `${origin}/#restaurant`;
+  const postalAddress = {
+    '@type': 'PostalAddress',
+    streetAddress: BUSINESS_INFO.streetAddress,
+    addressLocality: BUSINESS_INFO.addressLocality,
+    addressRegion: BUSINESS_INFO.addressRegion,
+    postalCode: BUSINESS_INFO.postalCode,
+    addressCountry: BUSINESS_INFO.addressCountry,
+  };
+
+  const fullRestaurantNode = {
+    '@type': 'Restaurant',
+    '@id': restaurantId,
+    name: BUSINESS_INFO.name,
+    alternateName: BUSINESS_INFO.alternateName,
+    url: `${origin}/`,
+    logo: BRAND_LOGO_URL,
+    image: HERO_IMAGE,
+    description: BUSINESS_INFO.description,
+    servesCuisine: BUSINESS_INFO.servesCuisine,
+    priceRange: BUSINESS_INFO.priceRange,
+    foundingDate: BUSINESS_INFO.foundingDate,
+    hasMenu: `${origin}/menu`,
+    email: BUSINESS_INFO.email,
+    address: postalAddress,
+    geo: {
+      '@type': 'GeoCoordinates',
+      latitude: BUSINESS_INFO.latitude,
+      longitude: BUSINESS_INFO.longitude,
+    },
+    areaServed: BUSINESS_INFO.areaServed.map((place) => ({
+      '@type': 'Place',
+      name: place,
+    })),
+    openingHoursSpecification: [
+      {
+        '@type': 'OpeningHoursSpecification',
+        dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday'],
+        opens: '11:00',
+        closes: '23:30',
+      },
+      {
+        '@type': 'OpeningHoursSpecification',
+        dayOfWeek: ['Friday', 'Saturday', 'Sunday'],
+        opens: '11:00',
+        closes: '01:00',
+      },
+    ],
+  };
+
+  const faqNode = {
+    '@type': 'FAQPage',
+    '@id': `${canonicalUrl}#faq`,
+    mainEntity: config.faqs.map((item) => ({
+      '@type': 'Question',
+      name: item.question,
+      acceptedAnswer: {
+        '@type': 'Answer',
+        text: item.answer,
+      },
+    })),
+  };
+
+  let graph: Record<string, unknown>[];
+
+  switch (route) {
+    case 'home':
+      graph = [
+        fullRestaurantNode,
+        {
+          '@type': 'WebSite',
+          '@id': `${origin}/#website`,
+          name: BUSINESS_INFO.name,
+          url: `${origin}/`,
+          publisher: { '@id': restaurantId },
+        },
+        faqNode,
+      ];
+      break;
+
+    case 'menu': {
+      const productNodes = MENU_CHAPTERS.flatMap((chapter) =>
+        chapter.dishes.map((dish) => ({
+          '@type': 'Product',
+          '@id': `${origin}/menu#${dish.id}`,
+          name: dish.name,
+          description: dish.description,
+          image: chapter.image,
+          category: dish.category,
+          brand: {
+            '@type': 'Brand',
+            name: BUSINESS_INFO.name,
+          },
+          offers: {
+            '@type': 'Offer',
+            url: `${origin}/menu`,
+            price: String(dish.price),
+            priceCurrency: 'INR',
+            availability: 'https://schema.org/MadeToOrder',
+            seller: {
+              '@type': 'Organization',
+              name: BUSINESS_INFO.name,
+            },
+          },
+        }))
+      );
+
+      graph = [
+        {
+          '@type': 'Menu',
+          '@id': `${origin}/menu#menu`,
+          name: 'The Crave Club Menu',
+          url: canonicalUrl,
+          inLanguage: 'en-IN',
+          hasMenuSection: MENU_CHAPTERS.map((chapter) => ({
+            '@type': 'MenuSection',
+            name: chapter.category,
+            hasMenuItem: chapter.dishes.map((dish) => ({
+              '@type': 'MenuItem',
+              name: dish.name,
+              description: dish.description,
+              image: chapter.image,
+              offers: {
+                '@type': 'Offer',
+                price: String(dish.price),
+                priceCurrency: 'INR',
+                availability: 'https://schema.org/MadeToOrder',
+              },
+            })),
+          })),
+        },
+        ...productNodes,
+        faqNode,
+      ];
+      break;
+    }
+
+    case 'offers': {
+      const allCombos = [...OFFERS_COMBOS, WEEKEND_DROP_OFFER];
+      const comboProducts = allCombos.map((combo) => ({
+        '@type': 'Product',
+        '@id': `${origin}/offers-and-combos#${combo.id}`,
+        name: combo.name,
+        description: combo.description,
+        image: combo.image,
+        category: 'Meal Combo',
+        brand: {
+          '@type': 'Brand',
+          name: BUSINESS_INFO.name,
+        },
+        offers: {
+          '@type': 'Offer',
+          url: canonicalUrl,
+          price: String(combo.price),
+          priceCurrency: 'INR',
+          availability: 'https://schema.org/MadeToOrder',
+          seller: {
+            '@type': 'Organization',
+            name: BUSINESS_INFO.name,
+          },
+        },
+      }));
+
+      graph = [
+        {
+          '@type': 'OfferCatalog',
+          '@id': `${origin}/offers-and-combos#catalog`,
+          name: 'The Crave Club Offers & Combos',
+          url: canonicalUrl,
+          itemListElement: allCombos.map((combo) => ({
+            '@type': 'Offer',
+            name: combo.name,
+            description: combo.description,
+            price: String(combo.price),
+            priceCurrency: 'INR',
+            availability: 'https://schema.org/MadeToOrder',
+            itemOffered: { '@id': `${origin}/offers-and-combos#${combo.id}` },
+          })),
+        },
+        ...comboProducts,
+        faqNode,
+      ];
+      break;
+    }
+
+    case 'about':
+      graph = [
+        {
+          '@type': 'AboutPage',
+          '@id': `${origin}/about-us#webpage`,
+          name: config.title,
+          description: config.description,
+          url: canonicalUrl,
+          mainEntity: { '@id': restaurantId },
+        },
+        {
+          '@type': 'Restaurant',
+          '@id': restaurantId,
+          name: BUSINESS_INFO.name,
+          url: `${origin}/`,
+          logo: BRAND_LOGO_URL,
+          foundingDate: BUSINESS_INFO.foundingDate,
+          address: postalAddress,
+          employee: [
+            {
+              '@type': 'Person',
+              name: 'Chef Aarav Mehta',
+              jobTitle: 'Culinary Director',
+            },
+            {
+              '@type': 'Person',
+              name: 'Nadia Kapoor',
+              jobTitle: 'Pastry & Cold Brew',
+            },
+            {
+              '@type': 'Person',
+              name: 'Rohan Deshmukh',
+              jobTitle: 'Dispatch & Concierge',
+            },
+          ],
+        },
+        faqNode,
+      ];
+      break;
+
+    case 'contact':
+      graph = [
+        {
+          '@type': 'ContactPage',
+          '@id': `${origin}/contact-us#webpage`,
+          name: config.title,
+          description: config.description,
+          url: canonicalUrl,
+          mainEntity: { '@id': restaurantId },
+        },
+        fullRestaurantNode,
+        faqNode,
+      ];
+      break;
+
+    case 'blog':
+      graph = [
+        {
+          '@type': 'Blog',
+          '@id': `${origin}/blog#blog`,
+          name: 'The Crave Journal',
+          description: config.description,
+          url: canonicalUrl,
+          publisher: {
+            '@type': 'Organization',
+            '@id': restaurantId,
+            name: BUSINESS_INFO.name,
+            logo: {
+              '@type': 'ImageObject',
+              url: BRAND_LOGO_URL,
+            },
+          },
+          blogPost: [
+            {
+              '@type': 'BlogPosting',
+              '@id': `${origin}/blog#${BLOG_COVER_STORY.id}`,
+              headline: BLOG_COVER_STORY.title,
+              description: BLOG_COVER_STORY.excerpt,
+              image: BLOG_COVER_STORY.image,
+              datePublished: BLOG_COVER_STORY.datePublished,
+              articleSection: BLOG_COVER_STORY.category,
+              author: {
+                '@type': 'Person',
+                name: BLOG_COVER_STORY.author,
+              },
+              publisher: {
+                '@type': 'Organization',
+                name: BUSINESS_INFO.name,
+              },
+            },
+            ...BLOG_DISPATCHES.map((post) => ({
+              '@type': 'BlogPosting',
+              '@id': `${origin}/blog#${post.id}`,
+              headline: post.title,
+              description: post.excerpt,
+              image: post.image,
+              articleSection: post.badgeLabel,
+              author: {
+                '@type': 'Person',
+                name: post.author,
+              },
+              publisher: {
+                '@type': 'Organization',
+                name: BUSINESS_INFO.name,
+              },
+            })),
+          ],
+        },
+        faqNode,
+      ];
+      break;
+  }
+
+  return {
     '@context': 'https://schema.org',
-    '@graph': schemaGraph,
-  });
+    '@graph': graph,
+  };
 }

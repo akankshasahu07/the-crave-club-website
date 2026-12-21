@@ -266,7 +266,7 @@ export const BLOG_ARTICLES: BlogArticle[] = [
     title: 'Why Lace-Crisp Edges Make a Better Smash Burger',
     excerpt:
       'The griddle temperature and beef-to-fat ratio behind our signature double smash.',
-    author: 'Marco Bellini, Head of Grill',
+    author: 'Chef Aarav Mehta, Culinary Director',
     published: 'December 2026',
     paragraphs: [
       'A classic steakhouse burger relies on thickness and a soft pink center. A proper smash burger plays an entirely different game: maximum surface contact on seasoned carbon steel so the Maillard reaction turns every millimeter of beef into deeply savory crust.',
@@ -284,7 +284,7 @@ export const BLOG_ARTICLES: BlogArticle[] = [
     title: 'How We Keep Loaded Fries Crispy on Every Ride',
     excerpt:
       'Steam vents, double-fry timing, and why cheese sauce rides in its own insulated cup when needed.',
-    author: 'Priya Nair, Culinary Operations',
+    author: 'Rohan Deshmukh, Dispatch & Concierge',
     published: 'November 2026',
     paragraphs: [
       'Nothing ruins a delivery dinner faster than trapped steam turning golden fries limp. When we designed The Crave Club menu exclusively for travel, shoestring fries were the first problem we refused to compromise on.',
@@ -302,7 +302,7 @@ export const BLOG_ARTICLES: BlogArticle[] = [
     title: 'Pairing Cold Brew Beverages With House Tiramisu',
     excerpt:
       'How dark-roast espresso balances mascarpone richness for the ultimate late-night sweet finish.',
-    author: 'Elena Rossi, Pastry Lead',
+    author: 'Nadia Kapoor, Pastry & Cold Brew',
     published: 'October 2026',
     paragraphs: [
       'Sweet desserts often feel heavy after burgers or stone-baked pizza. The secret to a bright finish is matching richness with gentle bitterness and cool acidity — which is why coffee and mascarpone have belonged together for generations.',

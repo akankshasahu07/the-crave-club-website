@@ -422,6 +422,10 @@ export function applySeoForRoute(route: PageRoute): void {
   script.textContent = JSON.stringify(jsonLdPayload);
 }
 
+export function toAbsoluteUrl(origin: string, url: string): string {
+  return url.startsWith('http') ? url : `${origin}${url}`;
+}
+
 export function buildJsonLdForRoute(
   route: PageRoute,
   origin: string,
@@ -444,8 +448,8 @@ export function buildJsonLdForRoute(
     name: BUSINESS_INFO.name,
     alternateName: BUSINESS_INFO.alternateName,
     url: `${origin}/`,
-    logo: BRAND_LOGO_URL,
-    image: HERO_IMAGE,
+    logo: toAbsoluteUrl(origin, BRAND_LOGO_URL),
+    image: toAbsoluteUrl(origin, HERO_IMAGE),
     description: BUSINESS_INFO.description,
     servesCuisine: BUSINESS_INFO.servesCuisine,
     priceRange: BUSINESS_INFO.priceRange,
@@ -515,7 +519,7 @@ export function buildJsonLdForRoute(
           '@id': `${origin}/menu#${dish.id}`,
           name: dish.name,
           description: dish.description,
-          image: chapter.image,
+          image: toAbsoluteUrl(origin, chapter.image),
           category: dish.category,
           brand: {
             '@type': 'Brand',
@@ -549,7 +553,7 @@ export function buildJsonLdForRoute(
               '@type': 'MenuItem',
               name: dish.name,
               description: dish.description,
-              image: chapter.image,
+              image: toAbsoluteUrl(origin, chapter.image),
               offers: {
                 '@type': 'Offer',
                 price: String(dish.price),
@@ -572,7 +576,7 @@ export function buildJsonLdForRoute(
         '@id': `${origin}/offers-and-combos#${combo.id}`,
         name: combo.name,
         description: combo.description,
-        image: combo.image,
+        image: toAbsoluteUrl(origin, combo.image),
         category: 'Meal Combo',
         brand: {
           '@type': 'Brand',

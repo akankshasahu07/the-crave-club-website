@@ -62,8 +62,7 @@ export interface PromoCodeItem {
 export const MENU_PAGE_LOGO_URL =
   'https://lh3.googleusercontent.com/aida/ALJJyrCHetAqq-sYDkW5qvfK7y2OP64ks9dvzgkXkzLSfY9usqBsmRp95sQ6p8hQKtkT9h9AwmFmdCMnDe7KFmL6kUk72uHilI3C0ojbEd5MQVARuxjd9E57PQCwoJt_HvTzn2-tTpVQ1gWDSDvBpVrdES87d_37KeDnKkshCKaEy8_-HE1mdtsHTEzIGDwrtyu2RuguOxMY9ELeZyihCxcQjG-3XQJaoq6mkzYhzk0lvz6TNqY58kM98tzE5Og';
 
-export const MENU_PAGE_HERO_IMAGE =
-  'https://lh3.googleusercontent.com/aida/ALJJyrBwzlAKtorswdrTFjgp4lj9eMLIPbkNCihoyoKFEA1MKokA6Fukn0ug8hQzotiZfnsaqgsaVSsEDy7UHUuyGc0U2hdUAq2LW-Xhj6O3mblaR163XmnwoJgo4Xk-ogHZ3ppzsBeTe-s8u0lgRPuZehHAo4rj7P0K0avbQNGewes55SkYzP1C_f-LrAUdwb5NVZIwxTt3dMJtk3h4tkdN1cftvp3kct1moNQVelbjIFgomuPUpA';
+export const MENU_PAGE_HERO_IMAGE = '/src/assets/images/crave-club-hero-feast.webp';
 
 export const MENU_CHAPTER_FILTER_LIST: Array<{
   category: 'All' | MenuChapterCategory;
@@ -95,8 +94,7 @@ export const MENU_CHAPTERS: EditorialChapter[] = [
     category: 'Burgers',
     label: 'Chapter 01 / Burgers',
     title: 'The Griddle & Brioche',
-    image:
-      'https://lh3.googleusercontent.com/aida/ALJJyrCZ4JqzcU4UosCg0CSttOop8sHp6gwri81StyPL-6JtOroKh_lMHuz4fGR8i-i4QAjFjljmIi8MS-sBpKeT_J5-XoTUlZgrhUDHMmzZpWeDIMuPq_Rc5Rb5PBBoabT2tJgMVALx89wkFyc8UY-GLjHyW4_hZyHGlKw3ioTaMHdw3A-qALU9gfXE1abWkfr0bfdeHl_iT86cFXi5E_KOP1i4f0_rDbKw3AxHPUyIN0QGOPW9jx8',
+    image: '/src/assets/images/double-smash-burger.webp',
     imageAlt: 'Double Smash Classic burger',
     captionBadge: 'Cover Feature • 01',
     captionQuote: 'Seared on cast iron at 450°F for lace-crisp edges.',
@@ -156,8 +154,7 @@ export const MENU_CHAPTERS: EditorialChapter[] = [
     category: 'Loaded Fries',
     label: 'Chapter 03',
     title: 'Loaded Fries',
-    image:
-      'https://lh3.googleusercontent.com/aida/ALJJyrBIu_v6bTKpvnQgvQDUiq0y8wFUzbhhWnfNIjqdlrWV0kbjO0CS8PHaoruzg-0AR5kp702J9ouHj0DolGfRwy3ytr9sUQ4U7VrVE167LOYQgBw9e_m429XzAg9cJnNq4-DPv01HE74u8QnHvjWXrYXath2XRS4AN4DAGp5nnSrKWkPl1ezrhoA7UkCFwd2fKJW6XilulOyDNYYx28njXj4xCdDGCf9QmUTo9JmH_qesKqeQfA',
+    image: '/src/assets/images/loaded-cheddar-fries.webp',
     imageAlt: 'Loaded Fries',
     dishes: [
       {
@@ -215,8 +212,7 @@ export const MENU_CHAPTERS: EditorialChapter[] = [
     label: 'Chapter 05 / Stone-Baked',
     title: '48-Hour Fermented Pies',
     quote: 'Blistered deck-oven crusts, San Marzano tomatoes, and cold-pressed oil.',
-    image:
-      'https://lh3.googleusercontent.com/aida/ALJJyrBhtCncjnTfJcA_CEW6-64z1x2nUWjvZOhw0ZZEQFNualnuRTpG9PM9qxF3d9PAlqobf0pUhi2uK0s-m9P4GTi2cOFAJWIgAMlog9vXfAoIM0rBOYIfRXk0Nylk39VyfZw-tUBhOHnnqTgb52OBclgnsGr-lpwPl9ctKgpVsy7tB61io6X2iFSOsPY4ZWDDuAT8jXG1tBTFYkMlvkKZsavrOqBKeFuC8x1GkPBX-U1Wxg8D',
+    image: '/src/assets/images/freshly-baked-pepperoni-pizza.webp',
     imageAlt: 'Stone-Baked Pizza',
     dishes: [
       {
@@ -244,8 +240,7 @@ export const MENU_CHAPTERS: EditorialChapter[] = [
     category: 'Pasta',
     label: 'Chapter 06 / Pasta',
     title: 'Bronze-Die Classics',
-    image:
-      'https://lh3.googleusercontent.com/aida/ALJJyrCcs4DrSItfY3N2vmaWXE0xVVix5XqGWaFsym42hK_z-Oi1mTOCU2NvXt2oI1AU2aeTcQUcTpXe4z4bhXXzEETC9Xd7tqg6mMf1PnsOlcgoUVif4UM9qvsmB658spRoQnS2g3rPW7Gk9QmQTJyDRxULc55l5kF7iyULHHsdlFBfJtfs-uTBfck-PGvc2R6Qioe_ORreIhtlrjLR0d4K9Y_DZjqBGavdGYz9EQ6RMKHm9hUnew',
+    image: '/src/assets/images/creamy-garlic-penne-alfredo.webp',
     imageAlt: 'Bronze-die Pasta',
     dishes: [
       {
@@ -332,8 +327,7 @@ export const MENU_CHAPTERS: EditorialChapter[] = [
     category: 'Tiramisu',
     label: 'Chapter 09',
     title: 'Tiramisu',
-    image:
-      'https://lh3.googleusercontent.com/aida/ALJJyrANDsD1HLFoGmFK_WfuQXoobkvxRnEIVu4Nkj6V5A77kDToDxiuA55sV5gCGXKk3NOkGyyItrsi5dnbdsjh8JLX25C1roFGX4_emnW-5COu9N1ynN6Ll9tK6LpOQppRonM0aCcUKFNeautFUam9WkpLQSaKhS_V9S2adPYBMywiPxZQzsLWacCrXbYlFv2RAHl72lN_N8LIX_Nimjhk9AeJ9NMd6oeOUmVB_enV4uGaOr3_Si1XoA',
+    image: '/src/assets/images/espresso-mascarpone-tiramisu.webp',
     imageAlt: 'House Tiramisu',
     dishes: [
       {
@@ -395,8 +389,7 @@ export const ALL_EDITORIAL_DISHES: EditorialMenuDish[] = MENU_CHAPTERS.flatMap(
 export const OFFERS_PAGE_LOGO_URL =
   'https://lh3.googleusercontent.com/aida/ALJJyrCr3vZ8ksMk7W7BUsqRO37fQLEpHCZq6fndBL7nC2dwiye07HLhPa25QASpsXBU5RFBaY6EFoIVq8v2utMiZnZqQ37kOKgktIzKjhD2BM2sYKD_2E5w6amsVCn6Dtw8Ihy_pX82a2oNm0cn5Ols8-y7oUH1vr2ImorEz1h7CCgj5PoJ9-3KdP7rcwGIglgiAP6xzyX1BZKwkrND3wtIGMtKud9ZIr-qSotV0Z1FrNp0-KjeBU6KfAnKE6A';
 
-export const OFFERS_PAGE_HERO_IMAGE =
-  'https://lh3.googleusercontent.com/aida/ALJJyrCGvve7hrvw9irERzKLqyjSXtIvym_ior5m4IEjpUmkuDfYkDkxqi37QiSnBwsWl5p__-k038MzRXRnyuVkPOT1z3DOlOkZiEAEpg7K8YqcJccQ0NQPz7DjtPwKPz7bh_54JYkaHK0xMpfhJgFeTlJp116rL1hJLQYCbxwGrVmw10tkGtL9K0GoWB81-VOYJHyogcQw7To17M3gX5Esxn9rEzetzqhrrQYewH1eFG4VL1kSbA';
+export const OFFERS_PAGE_HERO_IMAGE = '/src/assets/images/crave-club-hero-feast.webp';
 
 export const PROMO_CODES: PromoCodeItem[] = [
   {
@@ -430,8 +423,7 @@ export const OFFERS_COMBOS: OffersComboItem[] = [
     price: 959,
     description:
       '2 Double Smash Burgers, 1 Cheddar Bomb Loaded Fries, 2 Cold Beverages, and 2 Salted Fudge Brownies.',
-    image:
-      'https://lh3.googleusercontent.com/aida/ALJJyrBEm2AP4LiEUWjuC1V2EKjpQsuxhl9EU1l3ePcZ7ib0fYy0vSczKYyXC1nPfg_A-ZlkoPN9DmrOqnOa1fLGOhx099Yj6lyU--MVkaBCwDBFpFT0XvxXTel_1GRKcg7B4PJmrEoB2L9ZUTNcDO2Xd8lPrDcpIjbaOg5kQ8E276gosn6B83XrOwU97_GHh2_2JlcCxUdg3pa3dX2nqcKlmNX1aAInKkNjrF9zsDnQ_Bdrh13d0uE',
+    image: '/src/assets/images/double-smash-burger.webp',
     imageAlt: 'The Crave Box for Two',
   },
   {
@@ -444,8 +436,7 @@ export const OFFERS_COMBOS: OffersComboItem[] = [
     price: 1499,
     description:
       '1 Firehouse Pepperoni Pie, 1 Truffle Penne Alfredo, 1 Baked Lasagna, 4 Garlic Breads, and 2 Tiramisus.',
-    image:
-      'https://lh3.googleusercontent.com/aida/ALJJyrCHGPtWgLIWegIH5EvzmeFXOi35jkvZ1wYmui_cyksz2M3LgEBsatLamcvQBWhkXfTFiudqtojrVrmOGqLyETC7Jb58yZFsE3RThfpokiKJcUymLqXUbt7st2NV0m925oGTrOGhf2u5vsPV0Gd0KXa11iULpBtdqTyqpYylk7WKRT4dS6cxRfj9uDrB0heYKs33suSsJkDKlP1FYD5L9N5u7mtWTbU4WypdeqE752vuw0jvho1q',
+    image: '/src/assets/images/freshly-baked-pepperoni-pizza.webp',
     imageAlt: 'Italian Comfort Night',
   },
   {
@@ -472,8 +463,7 @@ export const OFFERS_COMBOS: OffersComboItem[] = [
     price: 999,
     description:
       '1 Truffle Garlic Penne Alfredo, 1 Spicy Vodka Rigatoni, and 1 Roasted Garlic Cheese Loaf to share.',
-    image:
-      'https://lh3.googleusercontent.com/aida/ALJJyrC1n2LBbX1DdWb99clNw1z6ZDjKN7FCTQGaVh7yox2rF7DgVo8eIynphf3VxMZYKngB5jeielIsy97qCIwUvsKp5_VAAL8v1lZTbExMFS43b22-MlS6AYpD2EIZmYUHjpW5trk0ZZklWFv1oI0OTPY7sIFxiy98c0DgjF2PqChIfDKQb5GuZcvdwJwK7e2l2s3-qRG8IKABEQuz-ZLd8az4yZNmanHewNH0vYjMLQ2mm-JlPApIaawojb8-',
+    image: '/src/assets/images/creamy-garlic-penne-alfredo.webp',
     imageAlt: 'Pasta and Garlic Bread Duo',
   },
   {
@@ -484,8 +474,7 @@ export const OFFERS_COMBOS: OffersComboItem[] = [
     price: 639,
     description:
       '2 Espresso Mascarpone Tiramisus, 2 Salted Fudge Walnut Brownies, and 2 Vanilla Bean Cold Brews.',
-    image:
-      'https://lh3.googleusercontent.com/aida/ALJJyrB4Jd-iHFPUgfgD3A7PDxCBMS7Ag7EJAo_U47pUO0iqf9lQ8stGbfoGq221a3Us6pBTDm_RoYW_mjelWq1J1JS3UuBugXEuHw-69XcekHRAzBguWD5zY1MHMBFBsGN1uQZMqSJs7a1L6GzxaAnIfUCcn6zAK84q-6bZMc_Z89IgxAKs4Nn3O54E0ULlVpGKxq0vs1TMzVhjOtw-fFyhCNtL8LALlBcrgtbuG4vS1Zo4ZNcUbYDN',
+    image: '/src/assets/images/espresso-mascarpone-tiramisu.webp',
     imageAlt: 'Sweet Finale Dessert Box',
   },
   {
@@ -512,8 +501,7 @@ export const WEEKEND_DROP_OFFER: OffersComboItem = {
   price: 699,
   description:
     'Order Peri-Peri Smash Fries, two Biscoff Swirl Blondie Brownies, and two Sparkling Blood Orange Fizzes for ₹699—baked and fried fresh to order.',
-  image:
-    'https://lh3.googleusercontent.com/aida/ALJJyrBMhe6IX4OuoaaOCECn1sxtx0W8oNsv4o77hkFPaT-6sdVP7UWUoyGqJX___JjjFx-bXexnC7Sq30zkP-gnlUum-_1zolzNn2Ozbyq85G0DeHolT2zTNXDfLU_ZiCaXy4JT-A26uK4AQ86yrF5maeqwc1xm03kJtQr8avaxK9BV6QtEX1s5-4cwWcSsyTSVQ9LLZVXa4yq4lAMtO8vxnkuCmcV8kSZBIEHHSgBBGc_1U7B3FA',
+  image: '/src/assets/images/loaded-cheddar-fries.webp',
   imageAlt: 'Peri-Peri Smash Fries',
   secondaryImage:
     'https://lh3.googleusercontent.com/aida/ALJJyrB4Jd-iHFPUgfgD3A7PDxCBMS7Ag7EJAo_U47pUO0iqf9lQ8stGbfoGq221a3Us6pBTDm_RoYW_mjelWq1J1JS3UuBugXEuHw-69XcekHRAzBguWD5zY1MHMBFBsGN1uQZMqSJs7a1L6GzxaAnIfUCcn6zAK84q-6bZMc_Z89IgxAKs4Nn3O54E0ULlVpGKxq0vs1TMzVhjOtw-fFyhCNtL8LALlBcrgtbuG4vS1Zo4ZNcUbYDN',

@@ -20,11 +20,9 @@ const ABOUT_HERO_IMAGE =
 const CHAPTER_1_IMAGE =
   'https://lh3.googleusercontent.com/aida/ALJJyrDxXrnhNiFp2UQPKr5ZrAocgpmkItansJKS944kfRo0r2OcMOHFpJFLyzxjNDTU1o6siOP7AImCSZJ2qOAV4s7kof2VB_FEJeOpNor23-LU-cVvgMMo6fk0gyvcZabGraed3HkcIqHZkYeqmDWUY-mTVF5d96UhJKseLJe7zR07OE5AgJ4oQsS1Za1w-NchmAOgS7eDDVDFMgGCA8z5gpzSCYAsSjCR-vSwJpqYBi14pn3Btb52KyQs-kuV';
 
-const CHAPTER_2_PIZZA_IMAGE =
-  'https://lh3.googleusercontent.com/aida/ALJJyrBJPQ4cTSTTQDllnmDPcC1HdXCLb3p7GhA1_cINlT3ELooD0dQrTkn0UxUMl0OpUljR4SB23BTfrL0lx4zbMRkiWSfy8Mn22LCjAGtmuV10EgXAdMbcSywDICKR8_QYj-D12i4AXUDPpRSdiVj0S7y0iXTlDjLixwD_RL8saZxqACWRNXmWTEPt_0Nk9ueCOMUFJIYK_CEHlEg_A6sp8Fv2N24-MnRRyFtOgpIhOad1_hPm';
+const CHAPTER_2_PIZZA_IMAGE = '/src/assets/images/freshly-baked-pepperoni-pizza.webp';
 
-const CHAPTER_2_TIRAMISU_IMAGE =
-  'https://lh3.googleusercontent.com/aida/ALJJyrC25BFnnOCZB1m5b4JkS1e-bUvJ6lqCIR9eH9imtcGV_giKaWR8fNyu7BzRHwQU0jCz3JU6QRjSe2GEUzVtTmqEKxo36qR1_k6vOegGN7GS0DSBKJsOgIkxVWRcD5PCYVzvqMnAMOsIInu2oYXcOXz5u2a68r6mQdANKic6So0HD_FoDx9EAAINJRwaBrxu0WVKhWU72-ii5VCWQ_dT2ZGOAIyZbjVyD_ylyxTt-7X2x6GKxO-mBA';
+const CHAPTER_2_TIRAMISU_IMAGE = '/src/assets/images/espresso-mascarpone-tiramisu.webp';
 
 const TEAM_LEADS = [
   {

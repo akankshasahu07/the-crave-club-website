@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
+import { lazy, Suspense, useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { Check } from 'lucide-react';
 import {
   COMBO_OFFERS,
@@ -23,12 +23,24 @@ import { BlogSection } from './components/BlogSection';
 import { EnquirySection, type EnquiryItem } from './components/EnquirySection';
 import { EnquiryDrawer } from './components/EnquiryDrawer';
 import { Footer } from './components/Footer';
-import { MenuPage } from './pages/MenuPage';
-import { OffersPage } from './pages/OffersPage';
-import { AboutPage } from './pages/AboutPage';
-import { BlogPage } from './pages/BlogPage';
-import { ContactPage } from './pages/ContactPage';
-import { NotFoundPage } from './pages/NotFoundPage';
+const MenuPage = lazy(() =>
+  import('./pages/MenuPage').then((m) => ({ default: m.MenuPage }))
+);
+const OffersPage = lazy(() =>
+  import('./pages/OffersPage').then((m) => ({ default: m.OffersPage }))
+);
+const AboutPage = lazy(() =>
+  import('./pages/AboutPage').then((m) => ({ default: m.AboutPage }))
+);
+const BlogPage = lazy(() =>
+  import('./pages/BlogPage').then((m) => ({ default: m.BlogPage }))
+);
+const ContactPage = lazy(() =>
+  import('./pages/ContactPage').then((m) => ({ default: m.ContactPage }))
+);
+const NotFoundPage = lazy(() =>
+  import('./pages/NotFoundPage').then((m) => ({ default: m.NotFoundPage }))
+);
 import { FaqSection } from './components/FaqSection';
 import {
   applyNotFoundSeo,
@@ -277,8 +289,15 @@ export default function App() {
     return map;
   }, [enquiryItems]);
 
+  const pageFallback = (
+    <div className="min-h-screen flex items-center justify-center bg-surface-canvas text-brand-navy">
+      <p className="text-sm font-semibold tracking-wide">Loading The Crave Club…</p>
+    </div>
+  );
+
   return (
     <>
+      <Suspense fallback={pageFallback}>
       {isNotFound ? (
         <NotFoundPage onNavigate={handleNavigate} />
       ) : currentPage === 'menu' ? (
@@ -364,6 +383,7 @@ export default function App() {
           <Footer onNavigate={handleNavigate} />
         </div>
       )}
+      </Suspense>
 
       <EnquiryDrawer
         open={drawerOpen}

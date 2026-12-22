@@ -25,6 +25,32 @@ export default defineConfig(() => {
           if (fs.existsSync(distDir) && fs.existsSync(srcAssets)) {
             fs.cpSync(srcAssets, distAssets, {recursive: true, force: true});
           }
+
+          const rawOrigin =
+            process.env.SITE_URL ||
+            process.env.VITE_SITE_URL ||
+            (process.env.VERCEL_PROJECT_PRODUCTION_URL
+              ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}`
+              : '') ||
+            (process.env.VERCEL_URL ? `https://${process.env.VERCEL_URL}` : '');
+          const siteOrigin = rawOrigin.trim().replace(/\/+$/, '');
+          const defaultOrigin =
+            'https://ais-pre-pojh4ak5fin6gw4ys6ekat-924505390653.asia-southeast1.run.app';
+          if (siteOrigin && /^https?:\/\//i.test(siteOrigin) && siteOrigin !== defaultOrigin) {
+            for (const fileName of ['sitemap.xml', 'robots.txt', 'index.html']) {
+              const filePath = path.join(distDir, fileName);
+              if (fs.existsSync(filePath)) {
+                const content = fs.readFileSync(filePath, 'utf-8');
+                if (content.includes(defaultOrigin)) {
+                  fs.writeFileSync(
+                    filePath,
+                    content.replaceAll(defaultOrigin, siteOrigin),
+                    'utf-8'
+                  );
+                }
+              }
+            }
+          }
         },
       },
       // Enforces real HTTP 301 redirects for legacy paths and HTTP 404 for

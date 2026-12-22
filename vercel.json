@@ -1,4 +1,5 @@
 {
+  "buildCommand": "vite build && rm -f dist/sitemap.xml dist/robots.txt",
   "redirects": [
     { "source": "/home", "destination": "/", "permanent": true },
     { "source": "/offers", "destination": "/offers-and-combos", "permanent": true },
@@ -6,6 +7,8 @@
     { "source": "/contact", "destination": "/contact-us", "permanent": true }
   ],
   "rewrites": [
+    { "source": "/sitemap.xml", "destination": "/api/sitemap" },
+    { "source": "/robots.txt", "destination": "/api/robots" },
     { "source": "/menu", "destination": "/index.html" },
     { "source": "/offers-and-combos", "destination": "/index.html" },
     { "source": "/about-us", "destination": "/index.html" },

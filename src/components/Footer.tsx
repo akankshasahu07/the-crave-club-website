@@ -43,48 +43,48 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate }) => {
         <div className="md:col-span-4 flex flex-col gap-3">
           <p className="text-sm font-bold text-brand-gold">Pages</p>
           <div className="grid grid-cols-2 gap-y-2 gap-x-4">
-            <button
-              type="button"
-              onClick={() => onNavigate('home')}
-              className="text-left text-sm text-brand-cream/90 hover:text-brand-gold transition-colors cursor-pointer"
+            <a
+              href="/"
+              onClick={(e) => { e.preventDefault(); onNavigate('home'); }}
+              className="text-left text-sm text-brand-cream/90 hover:text-brand-gold transition-colors"
             >
               Home
-            </button>
-            <button
-              type="button"
-              onClick={() => onNavigate('menu')}
-              className="text-left text-sm text-brand-cream/90 hover:text-brand-gold transition-colors cursor-pointer"
+            </a>
+            <a
+              href="/menu"
+              onClick={(e) => { e.preventDefault(); onNavigate('menu'); }}
+              className="text-left text-sm text-brand-cream/90 hover:text-brand-gold transition-colors"
             >
               Menu
-            </button>
-            <button
-              type="button"
-              onClick={() => onNavigate('offers')}
-              className="text-left text-sm text-brand-cream/90 hover:text-brand-gold transition-colors cursor-pointer"
+            </a>
+            <a
+              href="/offers-and-combos"
+              onClick={(e) => { e.preventDefault(); onNavigate('offers'); }}
+              className="text-left text-sm text-brand-cream/90 hover:text-brand-gold transition-colors"
             >
               Offers &amp; Combos
-            </button>
-            <button
-              type="button"
-              onClick={() => onNavigate('about')}
-              className="text-left text-sm text-brand-cream/90 hover:text-brand-gold transition-colors cursor-pointer"
+            </a>
+            <a
+              href="/about-us"
+              onClick={(e) => { e.preventDefault(); onNavigate('about'); }}
+              className="text-left text-sm text-brand-cream/90 hover:text-brand-gold transition-colors"
             >
               About Us
-            </button>
-            <button
-              type="button"
-              onClick={() => onNavigate('blog')}
-              className="text-left text-sm text-brand-cream/90 hover:text-brand-gold transition-colors cursor-pointer"
+            </a>
+            <a
+              href="/blog"
+              onClick={(e) => { e.preventDefault(); onNavigate('blog'); }}
+              className="text-left text-sm text-brand-cream/90 hover:text-brand-gold transition-colors"
             >
               Blog
-            </button>
-            <button
-              type="button"
-              onClick={() => onNavigate('contact')}
-              className="text-left text-sm text-brand-cream/90 hover:text-brand-gold transition-colors cursor-pointer"
+            </a>
+            <a
+              href="/contact-us"
+              onClick={(e) => { e.preventDefault(); onNavigate('contact'); }}
+              className="text-left text-sm text-brand-cream/90 hover:text-brand-gold transition-colors"
             >
               Contact Us
-            </button>
+            </a>
           </div>
         </div>
 

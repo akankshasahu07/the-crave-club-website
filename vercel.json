@@ -1,4 +1,5 @@
 {
+  "trailingSlash": false,
   "buildCommand": "vite build && rm -f dist/sitemap.xml dist/robots.txt",
   "redirects": [
     { "source": "/home", "destination": "/", "permanent": true },
@@ -9,11 +10,11 @@
   "rewrites": [
     { "source": "/sitemap.xml", "destination": "/api/sitemap" },
     { "source": "/robots.txt", "destination": "/api/robots" },
-    { "source": "/menu", "destination": "/index.html" },
-    { "source": "/offers-and-combos", "destination": "/index.html" },
-    { "source": "/about-us", "destination": "/index.html" },
-    { "source": "/contact-us", "destination": "/index.html" },
-    { "source": "/blog", "destination": "/index.html" }
+    { "source": "/menu", "destination": "/_seo/menu.html" },
+    { "source": "/offers-and-combos", "destination": "/_seo/offers-and-combos.html" },
+    { "source": "/about-us", "destination": "/_seo/about-us.html" },
+    { "source": "/contact-us", "destination": "/_seo/contact-us.html" },
+    { "source": "/blog", "destination": "/_seo/blog.html" }
   ],
   "headers": [
     {

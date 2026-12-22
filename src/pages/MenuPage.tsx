@@ -1112,24 +1112,24 @@ export const MenuPage: React.FC<MenuPageProps> = ({
           <div className="md:col-span-4 flex flex-col gap-3">
             <p className="font-mono text-xs uppercase tracking-widest text-mag-gold">Pages</p>
             <div className="grid grid-cols-2 gap-2 text-sm text-mag-sand">
-              <button type="button" onClick={() => navClick('home')} className="text-left hover:text-mag-gold cursor-pointer">
+              <a href="/" onClick={(e) => { e.preventDefault(); navClick('home'); }} className="text-left hover:text-mag-gold">
                 Home
-              </button>
-              <button type="button" onClick={() => navClick('menu')} className="text-left hover:text-mag-gold cursor-pointer">
+              </a>
+              <a href="/menu" onClick={(e) => { e.preventDefault(); navClick('menu'); }} className="text-left hover:text-mag-gold">
                 Menu
-              </button>
-              <button type="button" onClick={() => navClick('offers')} className="text-left hover:text-mag-gold cursor-pointer">
+              </a>
+              <a href="/offers-and-combos" onClick={(e) => { e.preventDefault(); navClick('offers'); }} className="text-left hover:text-mag-gold">
                 Offers &amp; Combos
-              </button>
-              <button type="button" onClick={() => navClick('about')} className="text-left hover:text-mag-gold cursor-pointer">
+              </a>
+              <a href="/about-us" onClick={(e) => { e.preventDefault(); navClick('about'); }} className="text-left hover:text-mag-gold">
                 About Us
-              </button>
-              <button type="button" onClick={() => navClick('blog')} className="text-left hover:text-mag-gold cursor-pointer">
+              </a>
+              <a href="/blog" onClick={(e) => { e.preventDefault(); navClick('blog'); }} className="text-left hover:text-mag-gold">
                 Blog
-              </button>
-              <button type="button" onClick={() => navClick('contact')} className="text-left hover:text-mag-gold cursor-pointer">
+              </a>
+              <a href="/contact-us" onClick={(e) => { e.preventDefault(); navClick('contact'); }} className="text-left hover:text-mag-gold">
                 Contact Us
-              </button>
+              </a>
             </div>
           </div>
           <div className="md:col-span-3 flex flex-col gap-3">

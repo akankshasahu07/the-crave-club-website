@@ -837,41 +837,41 @@ export const ContactPage: React.FC<ContactPageProps> = ({
           <div className="md:col-span-4 flex flex-col gap-2">
             <p className="text-[16px] font-bold text-brand-gold">Pages</p>
             <div className="grid grid-cols-2 gap-1 text-[14px]">
-              <button
-                type="button"
-                onClick={() => navClick('home')}
-                className="text-left text-brand-cream hover:text-brand-gold cursor-pointer"
+              <a
+                href="/"
+                onClick={(e) => { e.preventDefault(); navClick('home'); }}
+                className="text-left text-brand-cream hover:text-brand-gold"
               >
                 Home
-              </button>
-              <button
-                type="button"
-                onClick={() => navClick('menu')}
-                className="text-left text-brand-cream hover:text-brand-gold cursor-pointer"
+              </a>
+              <a
+                href="/menu"
+                onClick={(e) => { e.preventDefault(); navClick('menu'); }}
+                className="text-left text-brand-cream hover:text-brand-gold"
               >
                 Menu
-              </button>
-              <button
-                type="button"
-                onClick={() => navClick('offers')}
-                className="text-left text-brand-cream hover:text-brand-gold cursor-pointer"
+              </a>
+              <a
+                href="/offers-and-combos"
+                onClick={(e) => { e.preventDefault(); navClick('offers'); }}
+                className="text-left text-brand-cream hover:text-brand-gold"
               >
                 Offers &amp; Combos
-              </button>
-              <button
-                type="button"
-                onClick={() => navClick('about')}
-                className="text-left text-brand-cream hover:text-brand-gold cursor-pointer"
+              </a>
+              <a
+                href="/about-us"
+                onClick={(e) => { e.preventDefault(); navClick('about'); }}
+                className="text-left text-brand-cream hover:text-brand-gold"
               >
                 About Us
-              </button>
-              <button
-                type="button"
-                onClick={() => navClick('blog')}
-                className="text-left text-brand-cream hover:text-brand-gold cursor-pointer"
+              </a>
+              <a
+                href="/blog"
+                onClick={(e) => { e.preventDefault(); navClick('blog'); }}
+                className="text-left text-brand-cream hover:text-brand-gold"
               >
                 Blog
-              </button>
+              </a>
               <a
                 href="/contact-us"
                 onClick={(e) => {

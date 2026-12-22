@@ -391,9 +391,46 @@ export function applySeoForRoute(route: PageRoute): void {
     property: 'og:description',
     content: config.description,
   });
+  const ogImageMap: Record<PageRoute, { path: string; alt: string }> = {
+    home: {
+      path: '/src/assets/images/crave-club-hero-feast.webp',
+      alt: 'The Crave Club feast with smash burgers, pepperoni pizza, loaded fries, and pasta',
+    },
+    menu: {
+      path: '/src/assets/images/freshly-baked-pepperoni-pizza.webp',
+      alt: 'Stone-baked pepperoni pizza from The Crave Club cloud kitchen menu',
+    },
+    offers: {
+      path: '/src/assets/images/offers_combo_hero_1797907623263.jpg',
+      alt: 'The Crave Club combo meal spread featuring burgers, pizza, loaded fries, pasta, and desserts',
+    },
+    about: {
+      path: '/src/assets/images/crave-club-hero-feast.webp',
+      alt: 'The Crave Club craft kitchen spread in Lower Parel, Mumbai',
+    },
+    contact: {
+      path: '/src/assets/images/crave-club-hero-feast.webp',
+      alt: 'The Crave Club Lower Parel kitchen contact and delivery zones',
+    },
+    blog: {
+      path: '/src/assets/images/double-smash-burger.webp',
+      alt: 'Double smash burger with caramelized lace edges from The Crave Club journal',
+    },
+  };
+  const ogImg = ogImageMap[route];
+  const ogImgUrl = `${origin}${ogImg.path}`;
+
   upsertMeta('meta[property="og:url"]', {
     property: 'og:url',
     content: canonicalUrl,
+  });
+  upsertMeta('meta[property="og:image"]', {
+    property: 'og:image',
+    content: ogImgUrl,
+  });
+  upsertMeta('meta[property="og:image:alt"]', {
+    property: 'og:image:alt',
+    content: ogImg.alt,
   });
   upsertMeta('meta[name="twitter:card"]', {
     name: 'twitter:card',
@@ -406,6 +443,10 @@ export function applySeoForRoute(route: PageRoute): void {
   upsertMeta('meta[name="twitter:description"]', {
     name: 'twitter:description',
     content: config.description,
+  });
+  upsertMeta('meta[name="twitter:image"]', {
+    name: 'twitter:image',
+    content: ogImgUrl,
   });
 
   upsertLink('canonical', canonicalUrl);

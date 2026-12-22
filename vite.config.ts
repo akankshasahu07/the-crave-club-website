@@ -3,6 +3,7 @@ import react from '@vitejs/plugin-react';
 import fs from 'fs';
 import path from 'path';
 import {defineConfig} from 'vite';
+import {generatePrerenderedSeoFiles} from './vite-seo-prerender';
 
 export default defineConfig(() => {
   return {
@@ -51,6 +52,12 @@ export default defineConfig(() => {
               }
             }
           }
+
+          const effectiveOrigin =
+            siteOrigin && /^https?:\/\//i.test(siteOrigin)
+              ? siteOrigin
+              : defaultOrigin;
+          generatePrerenderedSeoFiles(distDir, effectiveOrigin);
         },
       },
       // Enforces real HTTP 301 redirects for legacy paths and HTTP 404 for

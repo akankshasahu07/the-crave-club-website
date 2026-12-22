@@ -52,10 +52,13 @@ export const Header: React.FC<HeaderProps> = ({
 
       <header className="sticky top-0 z-30 bg-surface-canvas/95 backdrop-blur-sm border-b border-outline-soft/70">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3 flex items-center justify-between gap-6">
-          <button
-            type="button"
-            onClick={() => handleLinkClick('home')}
-            className="flex items-center gap-2.5 shrink-0 whitespace-nowrap focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-navy rounded-md cursor-pointer"
+          <a
+            href="/"
+            onClick={(e) => {
+              e.preventDefault();
+              handleLinkClick('home');
+            }}
+            className="flex items-center gap-2.5 shrink-0 whitespace-nowrap focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-navy rounded-md"
           >
             {!logoError ? (
               <img
@@ -76,7 +79,7 @@ export const Header: React.FC<HeaderProps> = ({
             >
               The Crave Club
             </span>
-          </button>
+          </a>
 
           <nav aria-label="Main navigation" className="hidden md:flex items-center gap-4 lg:gap-7">
             {NAV_LINKS.map((link) => {

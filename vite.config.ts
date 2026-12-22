@@ -3,7 +3,11 @@ import react from '@vitejs/plugin-react';
 import fs from 'fs';
 import path from 'path';
 import {defineConfig} from 'vite';
-import {generatePrerenderedSeoFiles} from './vite-seo-prerender';
+import {
+  applySeoToHtml,
+  DEFAULT_ORIGIN,
+  generatePrerenderedSeoFiles,
+} from './vite-seo-prerender';
 
 export default defineConfig(() => {
   return {
@@ -35,17 +39,15 @@ export default defineConfig(() => {
               : '') ||
             (process.env.VERCEL_URL ? `https://${process.env.VERCEL_URL}` : '');
           const siteOrigin = rawOrigin.trim().replace(/\/+$/, '');
-          const defaultOrigin =
-            'https://ais-pre-pojh4ak5fin6gw4ys6ekat-924505390653.asia-southeast1.run.app';
-          if (siteOrigin && /^https?:\/\//i.test(siteOrigin) && siteOrigin !== defaultOrigin) {
+          if (siteOrigin && /^https?:\/\//i.test(siteOrigin) && siteOrigin !== DEFAULT_ORIGIN) {
             for (const fileName of ['sitemap.xml', 'robots.txt', 'index.html']) {
               const filePath = path.join(distDir, fileName);
               if (fs.existsSync(filePath)) {
                 const content = fs.readFileSync(filePath, 'utf-8');
-                if (content.includes(defaultOrigin)) {
+                if (content.includes(DEFAULT_ORIGIN)) {
                   fs.writeFileSync(
                     filePath,
-                    content.replaceAll(defaultOrigin, siteOrigin),
+                    content.replaceAll(DEFAULT_ORIGIN, siteOrigin),
                     'utf-8'
                   );
                 }
@@ -56,12 +58,12 @@ export default defineConfig(() => {
           const effectiveOrigin =
             siteOrigin && /^https?:\/\//i.test(siteOrigin)
               ? siteOrigin
-              : defaultOrigin;
+              : DEFAULT_ORIGIN;
           generatePrerenderedSeoFiles(distDir, effectiveOrigin);
         },
       },
-      // Enforces real HTTP 301 redirects for legacy paths and HTTP 404 for
-      // non-existent routes in dev/preview servers instead of soft-404 200s.
+      // Enforces real HTTP 301 redirects for legacy paths, HTTP 404 for
+      // non-existent routes, and route-specific SEO HTML for valid routes.
       {
         name: 'strict-spa-status-codes',
         configureServer(server) {
@@ -79,7 +81,7 @@ export default defineConfig(() => {
             '/about': '/about-us',
             '/contact': '/contact-us',
           };
-          server.middlewares.use((req, res, next) => {
+          server.middlewares.use(async (req, res, next) => {
             const rawUrl = (req.url || '/').split('?')[0];
             if (
               req.method !== 'GET' ||
@@ -98,7 +100,27 @@ export default defineConfig(() => {
               return res.end();
             }
             if (validRoutes.has(normalized)) {
-              return next();
+              try {
+                const indexPath = path.resolve(__dirname, 'index.html');
+                const rawHtml = fs.readFileSync(indexPath, 'utf-8');
+                const transformed = await server.transformIndexHtml(rawUrl, rawHtml);
+                const forwardedHost = req.headers['x-forwarded-host'];
+                const hostHeader = Array.isArray(forwardedHost)
+                  ? forwardedHost[0]
+                  : forwardedHost || req.headers.host;
+                const origin =
+                  hostHeader &&
+                  !hostHeader.startsWith('127.0.0.1') &&
+                  !hostHeader.startsWith('localhost')
+                    ? `https://${hostHeader.split(',')[0].trim()}`
+                    : DEFAULT_ORIGIN;
+                const seoHtml = applySeoToHtml(transformed, normalized, origin);
+                res.statusCode = 200;
+                res.setHeader('Content-Type', 'text/html; charset=utf-8');
+                return res.end(seoHtml);
+              } catch {
+                return next();
+              }
             }
             const notFoundPath = path.resolve(__dirname, 'public/404.html');
             if (fs.existsSync(notFoundPath)) {

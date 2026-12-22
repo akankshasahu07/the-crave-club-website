@@ -1,14 +1,17 @@
 import fs from 'fs';
 import path from 'path';
 
-interface StaticSeoRoute {
+export interface StaticSeoRoute {
   key: 'home' | 'menu' | 'offers' | 'about' | 'contact' | 'blog';
   routePath: string;
-  outFile: string; // relative to dist/
+  outFiles: string[]; // relative to dist/
   title: string;
   description: string;
   ogImage: string;
   ogImageAlt: string;
+  ogImageType: string;
+  ogImageWidth: number;
+  ogImageHeight: number;
   h1: string;
   lead: string;
   sections: Array<{ heading: string; paragraphs: string[] }>;
@@ -16,7 +19,7 @@ interface StaticSeoRoute {
   related: Array<{ href: string; label: string }>;
 }
 
-const DEFAULT_ORIGIN =
+export const DEFAULT_ORIGIN =
   'https://ais-pre-pojh4ak5fin6gw4ys6ekat-924505390653.asia-southeast1.run.app';
 
 const BUSINESS = {
@@ -48,12 +51,15 @@ export const STATIC_SEO_ROUTES: StaticSeoRoute[] = [
   {
     key: 'home',
     routePath: '/',
-    outFile: 'index.html',
+    outFiles: ['index.html'],
     title: 'The Crave Club | Cloud Kitchen Burgers, Pizza & Pasta',
     description:
       'Order fresh smash burgers, stone-baked pizzas, loaded fries, creamy pasta, and tiramisu from The Crave Club cloud kitchen in Mumbai. Explore our menu today.',
     ogImage: '/src/assets/images/crave-club-hero-feast.webp',
     ogImageAlt: 'The Crave Club feast with smash burgers, pepperoni pizza, loaded fries, and pasta',
+    ogImageType: 'image/webp',
+    ogImageWidth: 960,
+    ogImageHeight: 536,
     h1: 'Good Food. Great Mood. Crafted Fresh to Travel.',
     lead: 'The Crave Club is a delivery-first cloud kitchen at Bay 22, Kamala Mills Compound in Lower Parel, Mumbai. We serve double-seared smash burgers, toasted sourdough sandwiches, crispy double-fried loaded fries, roasted garlic bread, 48-hour cold-fermented stone-baked pizzas, bronze-die pastas, baked lasagna, cold brews, tiramisu, and fudge brownies.',
     sections: [
@@ -100,12 +106,15 @@ export const STATIC_SEO_ROUTES: StaticSeoRoute[] = [
   {
     key: 'menu',
     routePath: '/menu',
-    outFile: '_seo/menu.html',
+    outFiles: ['_seo/menu.html', 'menu/index.html'],
     title: 'Cloud Kitchen Menu: Burgers & Pizza | The Crave Club',
     description:
       'Explore The Crave Club menu featuring 20 handcrafted dishes across burgers, sandwiches, loaded fries, stone-baked pizza, pasta, and desserts. Order fresh today.',
     ogImage: '/src/assets/images/freshly-baked-pepperoni-pizza.webp',
     ogImageAlt: 'Stone-baked pepperoni pizza from The Crave Club cloud kitchen menu',
+    ogImageType: 'image/webp',
+    ogImageWidth: 640,
+    ogImageHeight: 478,
     h1: 'The Crave Club Full Food Menu',
     lead: 'Browse 20 handcrafted dishes organized across 10 culinary chapters—from double-seared smash burgers and sourdough club melts to 48-hour cold-fermented stone-baked pizzas, bronze-die pastas, chilled cold brews, and house-made Italian desserts.',
     sections: [
@@ -150,12 +159,15 @@ export const STATIC_SEO_ROUTES: StaticSeoRoute[] = [
   {
     key: 'offers',
     routePath: '/offers-and-combos',
-    outFile: '_seo/offers-and-combos.html',
+    outFiles: ['_seo/offers-and-combos.html', 'offers-and-combos/index.html'],
     title: 'Food Combo Deals & Offers in Mumbai | The Crave Club',
     description:
       'Save on meal combos for solo lunches, date nights, families, and office parties at The Crave Club. Use promo codes CRAVE20 or LUNCH15 and enquire online today.',
     ogImage: '/src/assets/images/offers_combo_hero_1797907623263.jpg',
     ogImageAlt: 'The Crave Club combo meal spread featuring burgers, pizza, loaded fries, pasta, and desserts',
+    ogImageType: 'image/jpeg',
+    ogImageWidth: 1376,
+    ogImageHeight: 768,
     h1: 'Offers & Combos Built to Share.',
     lead: 'Bundle our smash burgers, stone-baked pizzas, loaded fries, craft beverages, and house desserts for solo lunches, date nights, family dinners, or office feasts—with savings up to 25% compared to individual menu prices.',
     sections: [
@@ -200,12 +212,15 @@ export const STATIC_SEO_ROUTES: StaticSeoRoute[] = [
   {
     key: 'about',
     routePath: '/about-us',
-    outFile: '_seo/about-us.html',
+    outFiles: ['_seo/about-us.html', 'about-us/index.html'],
     title: 'About The Crave Club | Craft Cloud Kitchen in Mumbai',
     description:
       'Meet the chefs behind The Crave Club, our 48-hour cold-fermented pizza dough, 450°F smash burgers, and delivery-first kitchen standards. Read our story today.',
     ogImage: '/src/assets/images/crave-club-hero-feast.webp',
     ogImageAlt: 'The Crave Club craft kitchen spread in Lower Parel, Mumbai',
+    ogImageType: 'image/webp',
+    ogImageWidth: 960,
+    ogImageHeight: 536,
     h1: 'Good Food. Great Mood. Built for the Ride Home.',
     lead: 'Founded in 2023 in Lower Parel, Mumbai, The Crave Club is a delivery-first craft cloud kitchen built around one principle: restaurant-grade comfort food engineered so crisp edges, melted cheese, and bold flavours survive delivery intact.',
     sections: [
@@ -250,12 +265,15 @@ export const STATIC_SEO_ROUTES: StaticSeoRoute[] = [
   {
     key: 'contact',
     routePath: '/contact-us',
-    outFile: '_seo/contact-us.html',
+    outFiles: ['_seo/contact-us.html', 'contact-us/index.html'],
     title: 'Contact The Crave Club | Lower Parel Delivery & Help',
     description:
       'Call our Lower Parel kitchen desk, check Mumbai delivery zones and ETAs, or send catering and order enquiries directly. Reach The Crave Club team right now.',
     ogImage: '/src/assets/images/crave-club-hero-feast.webp',
     ogImageAlt: 'The Crave Club Lower Parel kitchen contact and delivery zones',
+    ogImageType: 'image/webp',
+    ogImageWidth: 960,
+    ogImageHeight: 536,
     h1: 'Contact Our Lower Parel Cloud Kitchen.',
     lead: 'Reach The Crave Club kitchen desk for order enquiries, combo box customisation, office catering quotes, dietary questions, or express curbside pickup from Bay 22, Kamala Mills Compound, Senapati Bapat Marg, Lower Parel, Mumbai 400013.',
     sections: [
@@ -300,12 +318,15 @@ export const STATIC_SEO_ROUTES: StaticSeoRoute[] = [
   {
     key: 'blog',
     routePath: '/blog',
-    outFile: '_seo/blog.html',
+    outFiles: ['_seo/blog.html', 'blog/index.html'],
     title: 'Food Blog & Kitchen Stories | The Crave Club Journal',
     description:
       'Read The Crave Club blog for smash burger craft, crispy fries packaging notes, pizza fermentation tips, and pairing guides straight from our chefs. Dive in now.',
     ogImage: '/src/assets/images/double-smash-burger.webp',
     ogImageAlt: 'Double smash burger with caramelized lace edges from The Crave Club journal',
+    ogImageType: 'image/webp',
+    ogImageWidth: 640,
+    ogImageHeight: 478,
     h1: 'The Crave Club Kitchen Journal & Food Stories',
     lead: 'Go behind the flat-top and stone deck oven with our chefs. Read practical notes on lace-crisp smash burgers, steam-vented loaded fries packaging, 48-hour cold-fermented pizza dough, reheating guides, and cold brew dessert pairings.',
     sections: [
@@ -348,6 +369,8 @@ export const STATIC_SEO_ROUTES: StaticSeoRoute[] = [
     ],
   },
 ];
+
+const ROUTE_BY_PATH = new Map(STATIC_SEO_ROUTES.map((r) => [r.routePath, r]));
 
 function escapeHtml(input: string): string {
   return input
@@ -455,8 +478,7 @@ function buildJsonLd(route: StaticSeoRoute, origin: string): string {
 
 function buildStaticBodyFallback(route: StaticSeoRoute): string {
   const navHtml = NAV_LINKS.map(
-    (link) =>
-      `<a href="${link.href}">${escapeHtml(link.label)}</a>`
+    (link) => `<a href="${link.href}">${escapeHtml(link.label)}</a>`
   ).join(' · ');
 
   const sectionsHtml = route.sections
@@ -506,72 +528,69 @@ ${faqsHtml}
     </div>`;
 }
 
+function upsertMetaTag(html: string, pattern: RegExp, replacement: string): string {
+  if (pattern.test(html)) {
+    return html.replace(pattern, replacement);
+  }
+  return html.replace('</head>', `    ${replacement}\n  </head>`);
+}
+
+export function applySeoToHtml(
+  baseHtml: string,
+  routePath: string,
+  siteOrigin: string
+): string {
+  const normalized = routePath.toLowerCase().replace(/\/+$/, '') || '/';
+  const route = ROUTE_BY_PATH.get(normalized);
+  if (!route) return baseHtml;
+
+  const origin = siteOrigin || DEFAULT_ORIGIN;
+  const canonical = `${origin}${route.routePath}`;
+  const ogImageAbs = `${origin}${route.ogImage}`;
+  const jsonLd = buildJsonLd(route, origin);
+
+  let html = baseHtml;
+  html = html.replace(/<title>[\s\S]*?<\/title>/, `<title>${escapeHtml(route.title)}</title>`);
+  html = upsertMetaTag(html, /<meta name="description" content="[^"]*"\s*\/?>/, `<meta name="description" content="${escapeHtml(route.description)}" />`);
+  html = upsertMetaTag(html, /<meta property="og:type" content="[^"]*"\s*\/?>/, `<meta property="og:type" content="website" />`);
+  html = upsertMetaTag(html, /<meta property="og:locale" content="[^"]*"\s*\/?>/, `<meta property="og:locale" content="en_IN" />`);
+  html = upsertMetaTag(html, /<meta property="og:site_name" content="[^"]*"\s*\/?>/, `<meta property="og:site_name" content="The Crave Club" />`);
+  html = upsertMetaTag(html, /<meta property="og:title" content="[^"]*"\s*\/?>/, `<meta property="og:title" content="${escapeHtml(route.title)}" />`);
+  html = upsertMetaTag(html, /<meta property="og:description" content="[^"]*"\s*\/?>/, `<meta property="og:description" content="${escapeHtml(route.description)}" />`);
+  html = upsertMetaTag(html, /<meta property="og:url" content="[^"]*"\s*\/?>/, `<meta property="og:url" content="${canonical}" />`);
+  html = upsertMetaTag(html, /<meta property="og:image" content="[^"]*"\s*\/?>/, `<meta property="og:image" content="${ogImageAbs}" />`);
+  html = upsertMetaTag(html, /<meta property="og:image:type" content="[^"]*"\s*\/?>/, `<meta property="og:image:type" content="${route.ogImageType}" />`);
+  html = upsertMetaTag(html, /<meta property="og:image:width" content="[^"]*"\s*\/?>/, `<meta property="og:image:width" content="${route.ogImageWidth}" />`);
+  html = upsertMetaTag(html, /<meta property="og:image:height" content="[^"]*"\s*\/?>/, `<meta property="og:image:height" content="${route.ogImageHeight}" />`);
+  html = upsertMetaTag(html, /<meta property="og:image:alt" content="[^"]*"\s*\/?>/, `<meta property="og:image:alt" content="${escapeHtml(route.ogImageAlt)}" />`);
+  html = upsertMetaTag(html, /<link rel="canonical" href="[^"]*"\s*\/?>/, `<link rel="canonical" href="${canonical}" />`);
+  html = upsertMetaTag(html, /<meta name="twitter:card" content="[^"]*"\s*\/?>/, `<meta name="twitter:card" content="summary_large_image" />`);
+  html = upsertMetaTag(html, /<meta name="twitter:title" content="[^"]*"\s*\/?>/, `<meta name="twitter:title" content="${escapeHtml(route.title)}" />`);
+  html = upsertMetaTag(html, /<meta name="twitter:description" content="[^"]*"\s*\/?>/, `<meta name="twitter:description" content="${escapeHtml(route.description)}" />`);
+  html = upsertMetaTag(html, /<meta name="twitter:image" content="[^"]*"\s*\/?>/, `<meta name="twitter:image" content="${ogImageAbs}" />`);
+  html = html.replace(
+    /<script id="crave-club-jsonld" type="application\/ld\+json">[\s\S]*?<\/script>/,
+    `<script id="crave-club-jsonld" type="application/ld+json">${jsonLd}</script>`
+  );
+  html = html.replace(
+    /<div id="root">[\s\S]*?<\/div>(?=\s*<script|\s*<\/body>)/,
+    buildStaticBodyFallback(route)
+  );
+
+  return html;
+}
+
 export function generatePrerenderedSeoFiles(distDir: string, siteOrigin: string): void {
   const baseIndexPath = path.join(distDir, 'index.html');
   if (!fs.existsSync(baseIndexPath)) return;
 
   const baseHtml = fs.readFileSync(baseIndexPath, 'utf-8');
-  const origin = siteOrigin || DEFAULT_ORIGIN;
-
   for (const route of STATIC_SEO_ROUTES) {
-    const canonical = `${origin}${route.routePath}`;
-    const ogImageAbs = `${origin}${route.ogImage}`;
-    const jsonLd = buildJsonLd(route, origin);
-
-    let html = baseHtml;
-
-    html = html.replace(/<title>[\s\S]*?<\/title>/, `<title>${escapeHtml(route.title)}</title>`);
-    html = html.replace(
-      /<meta name="description" content="[^"]*"\s*\/?>/,
-      `<meta name="description" content="${escapeHtml(route.description)}" />`
-    );
-    html = html.replace(
-      /<meta property="og:title" content="[^"]*"\s*\/?>/,
-      `<meta property="og:title" content="${escapeHtml(route.title)}" />`
-    );
-    html = html.replace(
-      /<meta property="og:description" content="[^"]*"\s*\/?>/,
-      `<meta property="og:description" content="${escapeHtml(route.description)}" />`
-    );
-    html = html.replace(
-      /<meta property="og:url" content="[^"]*"\s*\/?>/,
-      `<meta property="og:url" content="${canonical}" />`
-    );
-    html = html.replace(
-      /<meta property="og:image" content="[^"]*"\s*\/?>/,
-      `<meta property="og:image" content="${ogImageAbs}" />`
-    );
-    html = html.replace(
-      /<meta property="og:image:alt" content="[^"]*"\s*\/?>/,
-      `<meta property="og:image:alt" content="${escapeHtml(route.ogImageAlt)}" />`
-    );
-    html = html.replace(
-      /<link rel="canonical" href="[^"]*"\s*\/?>/,
-      `<link rel="canonical" href="${canonical}" />`
-    );
-    html = html.replace(
-      /<meta name="twitter:title" content="[^"]*"\s*\/?>/,
-      `<meta name="twitter:title" content="${escapeHtml(route.title)}" />`
-    );
-    html = html.replace(
-      /<meta name="twitter:description" content="[^"]*"\s*\/?>/,
-      `<meta name="twitter:description" content="${escapeHtml(route.description)}" />`
-    );
-    html = html.replace(
-      /<meta name="twitter:image" content="[^"]*"\s*\/?>/,
-      `<meta name="twitter:image" content="${ogImageAbs}" />`
-    );
-    html = html.replace(
-      /<script id="crave-club-jsonld" type="application\/ld\+json">[\s\S]*?<\/script>/,
-      `<script id="crave-club-jsonld" type="application/ld+json">${jsonLd}</script>`
-    );
-    html = html.replace(
-      /<div id="root"><\/div>/,
-      buildStaticBodyFallback(route)
-    );
-
-    const targetPath = path.join(distDir, route.outFile);
-    fs.mkdirSync(path.dirname(targetPath), { recursive: true });
-    fs.writeFileSync(targetPath, html, 'utf-8');
+    const html = applySeoToHtml(baseHtml, route.routePath, siteOrigin);
+    for (const relOut of route.outFiles) {
+      const targetPath = path.join(distDir, relOut);
+      fs.mkdirSync(path.dirname(targetPath), { recursive: true });
+      fs.writeFileSync(targetPath, html, 'utf-8');
+    }
   }
 }

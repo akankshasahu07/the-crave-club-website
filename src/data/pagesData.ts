@@ -396,7 +396,7 @@ export const OFFERS_PAGE_LOGO_URL =
   'https://lh3.googleusercontent.com/aida/ALJJyrCr3vZ8ksMk7W7BUsqRO37fQLEpHCZq6fndBL7nC2dwiye07HLhPa25QASpsXBU5RFBaY6EFoIVq8v2utMiZnZqQ37kOKgktIzKjhD2BM2sYKD_2E5w6amsVCn6Dtw8Ihy_pX82a2oNm0cn5Ols8-y7oUH1vr2ImorEz1h7CCgj5PoJ9-3KdP7rcwGIglgiAP6xzyX1BZKwkrND3wtIGMtKud9ZIr-qSotV0Z1FrNp0-KjeBU6KfAnKE6A';
 
 export const OFFERS_PAGE_HERO_IMAGE =
-  'https://lh3.googleusercontent.com/aida/ALJJyrCGvve7hrvw9irERzKLqyjSXtIvym_ior5m4IEjpUmkuDfYkDkxqi37QiSnBwsWl5p__-k038MzRXRnyuVkPOT1z3DOlOkZiEAEpg7K8YqcJccQ0NQPz7DjtPwKPz7bh_54JYkaHK0xMpfhJgFeTlJp116rL1hJLQYCbxwGrVmw10tkGtL9K0GoWB81-VOYJHyogcQw7To17M3gX5Esxn9rEzetzqhrrQYewH1eFG4VL1kSbA';
+  '/src/assets/images/offers_combo_hero_1797907623263.jpg';
 
 export const PROMO_CODES: PromoCodeItem[] = [
   {

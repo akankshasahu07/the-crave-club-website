@@ -172,8 +172,8 @@ export const MENU_DISHES: MenuDish[] = [
     note: 'Pairs with Garlic Bread',
     noteTone: 'muted',
     image:
-      'https://lh3.googleusercontent.com/aida/ALJJyrBpPB6W0fJavHRBHSVyi7I7bdkv_PNVs86LS0oElIm-jP_mTqhft5A3NYlszS09wBS2XsrXSyYG_2QeNo247rSUkJmnbJHXpAFo7KO_Pq-yi0JRsNY-QBag8YWZ43Fxen36qJLRWKjaHz2w8hAm32ibJ77CoaDM1c7VZMLjyTxhigYFfvPAiBd66gTvsW2TeuTKCKg2M080KvulpkprraLtcSYUtdJL8UpjWOFk8Ax39o45-Q',
-    imageAlt: 'Grilled sandwiches and cheesy garlic bread',
+      'https://lh3.googleusercontent.com/aida/ALJJyrA8MBzSd9c4Tlz1d-H60kDNgpcRnx2e8VUgwyofVKqmBVYXMb8kkgjSTYMVewcC2zd2EA8AtCSRONwpIQoW-zxTGLSLxDI3SY4g5Y7KCq69S9nUFVHIcmXyueeDMMqDqAOwOkSi4U-QR_JmPzpGwoYUXWaTAO8XULf5KTR2wfmVqV24p0uwTw21ufl2s_KsxKhHW6dDZJ2uS9gYuW81LckWtBICxdSLI7sniKfJ81ldA7uxUf8Kjg',
+    imageAlt: 'Crispy Chicken Club Melt sandwich',
     illustration: 'sandwich',
     featuredOnDefault: true,
   },

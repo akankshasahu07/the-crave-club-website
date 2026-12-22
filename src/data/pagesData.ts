@@ -157,8 +157,8 @@ export const MENU_CHAPTERS: EditorialChapter[] = [
     label: 'Chapter 03',
     title: 'Loaded Fries',
     image:
-      'https://lh3.googleusercontent.com/aida/ALJJyrBIu_v6bTKpvnQgvQDUiq0y8wFUzbhhWnfNIjqdlrWV0kbjO0CS8PHaoruzg-0AR5kp702J9ouHj0DolGfRwy3ytr9sUQ4U7VrVE167LOYQgBw9e_m429XzAg9cJnNq4-DPv01HE74u8QnHvjWXrYXath2XRS4AN4DAGp5nnSrKWkPl1ezrhoA7UkCFwd2fKJW6XilulOyDNYYx28njXjXjx4xCdDGCf9QmUTo9JmH_qesKqeQfA',
-    imageAlt: 'Loaded Fries',
+      '/src/assets/images/loaded-cheddar-fries.webp',
+    imageAlt: 'Crispy golden loaded fries topped with melted cheddar sauce, chipotle mayo, and scallions',
     dishes: [
       {
         id: 'cheddar-bomb-loaded-fries',

@@ -60,10 +60,10 @@ export interface PromoCodeItem {
 }
 
 export const MENU_PAGE_LOGO_URL =
-  'https://lh3.googleusercontent.com/aida/ALJJyrCHetAqq-sYDkW5qvfK7y2OP64ks9dvzgkXkzLSfY9usqBsmRp95sQ6p8hQKtkT9h9AwmFmdCMnDe7KFmL6kUk72uHilI3C0ojbEd5MQVARuxjd9E57PQCwoJt_HvTzn2-tTpVQ1gWDSDvBpVrdES87d_37KeDnKkshCKaEy8_-HE1mdtsHTEzIGDwrtyu2RuguOxMY9ELeZyihCxcQjG-3XQJaoq6mkzYhzk0lvz6TNqY58kM98tzE5Og';
+  '/assets/aistudio/Crave_Club_Culinary_Logo_3ff8bc61.png';
 
 export const MENU_PAGE_HERO_IMAGE =
-  'https://lh3.googleusercontent.com/aida/ALJJyrBwzlAKtorswdrTFjgp4lj9eMLIPbkNCihoyoKFEA1MKokA6Fukn0ug8hQzotiZfnsaqgsaVSsEDy7UHUuyGc0U2hdUAq2LW-Xhj6O3mblaR163XmnwoJgo4Xk-ogHZ3ppzsBeTe-s8u0lgRPuZehHAo4rj7P0K0avbQNGewes55SkYzP1C_f-LrAUdwb5NVZIwxTt3dMJtk3h4tkdN1cftvp3kct1moNQVelbjIFgomuPUpA';
+  '/src/assets/images/offers_combo_hero_1797907623263.jpg';
 
 export const MENU_CHAPTER_FILTER_LIST: Array<{
   category: 'All' | MenuChapterCategory;
@@ -95,8 +95,7 @@ export const MENU_CHAPTERS: EditorialChapter[] = [
     category: 'Burgers',
     label: 'Chapter 01 / Burgers',
     title: 'The Griddle & Brioche',
-    image:
-      'https://lh3.googleusercontent.com/aida/ALJJyrCZ4JqzcU4UosCg0CSttOop8sHp6gwri81StyPL-6JtOroKh_lMHuz4fGR8i-i4QAjFjljmIi8MS-sBpKeT_J5-XoTUlZgrhUDHMmzZpWeDIMuPq_Rc5Rb5PBBoabT2tJgMVALx89wkFyc8UY-GLjHyW4_hZyHGlKw3ioTaMHdw3A-qALU9gfXE1abWkfr0bfdeHl_iT86cFXi5E_KOP1i4f0_rDbKw3AxHPUyIN0QGOPW9jx8',
+    image: '/src/assets/images/double-smash-burger.webp',
     imageAlt: 'Double Smash Classic burger',
     captionBadge: 'Cover Feature • 01',
     captionQuote: 'Seared on cast iron at 450°F for lace-crisp edges.',
@@ -127,8 +126,7 @@ export const MENU_CHAPTERS: EditorialChapter[] = [
     label: 'Chapter 02 / Sandwiches',
     title: 'Sourdough & Ciabatta',
     quote: '“Layered for structural crunch—golden sourdough toasted in herb butter.”',
-    image:
-      'https://lh3.googleusercontent.com/aida/ALJJyrA8MBzSd9c4Tlz1d-H60kDNgpcRnx2e8VUgwyofVKqmBVYXMb8kkgjSTYMVewcC2zd2EA8AtCSRONwpIQoW-zxTGLSLxDI3SY4g5Y7KCq69S9nUFVHIcmXyueeDMMqDqAOwOkSi4U-QR_JmPzpGwoYUXWaTAO8XULf5KTR2wfmVqV24p0uwTw21ufl2s_KsxKhHW6dDZJ2uS9gYuW81LckWtBICxdSLI7sniKfJ81ldA7uxUf8Kjg',
+    image: '/src/assets/images/crispy_chicken_club_melt_1798010647157.jpg',
     imageAlt: 'Crispy Chicken Club Melt sandwich',
     dishes: [
       {
@@ -185,8 +183,7 @@ export const MENU_CHAPTERS: EditorialChapter[] = [
     category: 'Garlic Bread',
     label: 'Chapter 04',
     title: 'Garlic Bread',
-    image:
-      'https://lh3.googleusercontent.com/aida/ALJJyrCPmQeBLhph37xJXguuHPZjFYSHcem8U___jf4uYjey-0MS_QZ-UJodxgUxDHSVmqndRokOOJ81zpXJwexpcPvb8vmbcgn8Kj0Augi4PASELOGLJ2dXjN6JFK9JPNnfbRhvhm0YSIIymNrKCApasvBp_Ua9-I1oHmXEBrILSj470MRUIwPImwmjGNnbE_eGHkqdywAnPj6diz4ozhdnUV8FgUhvE4BpKDbP3bmXUSJQrrnINFNrnZPnvLlr',
+    image: '/src/assets/images/roasted_garlic_bread_1798010649071.jpg',
     imageAlt: 'Artisan Garlic Bread',
     dishes: [
       {
@@ -215,8 +212,7 @@ export const MENU_CHAPTERS: EditorialChapter[] = [
     label: 'Chapter 05 / Stone-Baked',
     title: '48-Hour Fermented Pies',
     quote: 'Blistered deck-oven crusts, San Marzano tomatoes, and cold-pressed oil.',
-    image:
-      'https://lh3.googleusercontent.com/aida/ALJJyrBhtCncjnTfJcA_CEW6-64z1x2nUWjvZOhw0ZZEQFNualnuRTpG9PM9qxF3d9PAlqobf0pUhi2uK0s-m9P4GTi2cOFAJWIgAMlog9vXfAoIM0rBOYIfRXk0Nylk39VyfZw-tUBhOHnnqTgb52OBclgnsGr-lpwPl9ctKgpVsy7tB61io6X2iFSOsPY4ZWDDuAT8jXG1tBTFYkMlvkKZsavrOqBKeFuC8x1GkPBX-U1Wxg8D',
+    image: '/src/assets/images/freshly-baked-pepperoni-pizza.webp',
     imageAlt: 'Stone-Baked Pizza',
     dishes: [
       {
@@ -244,8 +240,7 @@ export const MENU_CHAPTERS: EditorialChapter[] = [
     category: 'Pasta',
     label: 'Chapter 06 / Pasta',
     title: 'Bronze-Die Classics',
-    image:
-      'https://lh3.googleusercontent.com/aida/ALJJyrCcs4DrSItfY3N2vmaWXE0xVVix5XqGWaFsym42hK_z-Oi1mTOCU2NvXt2oI1AU2aeTcQUcTpXe4z4bhXXzEETC9Xd7tqg6mMf1PnsOlcgoUVif4UM9qvsmB658spRoQnS2g3rPW7Gk9QmQTJyDRxULc55l5kF7iyULHHsdlFBfJtfs-uTBfck-PGvc2R6Qioe_ORreIhtlrjLR0d4K9Y_DZjqBGavdGYz9EQ6RMKHm9hUnew',
+    image: '/src/assets/images/creamy-garlic-penne-alfredo.webp',
     imageAlt: 'Bronze-die Pasta',
     dishes: [
       {
@@ -273,8 +268,7 @@ export const MENU_CHAPTERS: EditorialChapter[] = [
     category: 'Lasagna',
     label: 'Chapter 07 / Lasagna',
     title: 'Five-Layer Hearth Bakes',
-    image:
-      'https://lh3.googleusercontent.com/aida/ALJJyrC4gHCNuDp6ot67hFU9hGs0FZaCyZhUWUUklB8VoF45JD2BI-u-f5j6Zxt-i6M4exy2yKOwg_1dhctHGPFvVDbd31vK_pi7l-iIk9VwcmQZgXIhPoRtktlQj_6vGu15bNJwa9PXYzcrZMCRFFN1uwiJJbwSpI7FRDnRZNMAy96JIplDvk0uerX3SF6wTWTT3fRi3-P3T46Bh20s7lqFAegxHQRhiarY6prVGbuvh6CxiiTefKg6',
+    image: '/src/assets/images/seven_layer_lasagna_1798010649709.jpg',
     imageAlt: 'Slow-Simmered Lasagna',
     dishes: [
       {
@@ -302,8 +296,7 @@ export const MENU_CHAPTERS: EditorialChapter[] = [
     category: 'Beverages',
     label: 'Chapter 08 / Cellar & Pour',
     title: 'Craft Beverages',
-    image:
-      'https://lh3.googleusercontent.com/aida/ALJJyrBkK9jBOU55Q-h3o-bzb323ORlVAEYk8qZ-sIXK4ki56jXrT5qs0ErfdnnuJZj4GPPCwVYgo-XENIUVEla9ZGf3ijw9axf5o074XXqDv7KDpavcRgJODmsSHFqlNk4uf_hakc7qWkNpEo1g3lYtDEdo3yWl8VQ1Bw3XLZM-YJe9C9aQs3OePxvFzFo8M2W5vTKKYjwjZa6AMBM7HbOHkBjza2rHKkiC-MBoUMN3n6d3Z8791SI9cqXi',
+    image: '/src/assets/images/craft_cold_brew_drinks_1798010650243.jpg',
     imageAlt: 'Craft Beverages',
     dishes: [
       {
@@ -332,8 +325,7 @@ export const MENU_CHAPTERS: EditorialChapter[] = [
     category: 'Tiramisu',
     label: 'Chapter 09',
     title: 'Tiramisu',
-    image:
-      'https://lh3.googleusercontent.com/aida/ALJJyrANDsD1HLFoGmFK_WfuQXoobkvxRnEIVu4Nkj6V5A77kDToDxiuA55sV5gCGXKk3NOkGyyItrsi5dnbdsjh8JLX25C1roFGX4_emnW-5COu9N1ynN6Ll9tK6LpOQppRonM0aCcUKFNeautFUam9WkpLQSaKhS_V9S2adPYBMywiPxZQzsLWacCrXbYlFv2RAHl72lN_N8LIX_Nimjhk9AeJ9NMd6oeOUmVB_enV4uGaOr3_Si1XoA',
+    image: '/src/assets/images/espresso-mascarpone-tiramisu.webp',
     imageAlt: 'House Tiramisu',
     dishes: [
       {
@@ -361,8 +353,7 @@ export const MENU_CHAPTERS: EditorialChapter[] = [
     category: 'Brownies',
     label: 'Chapter 10',
     title: 'Brownies',
-    image:
-      'https://lh3.googleusercontent.com/aida/ALJJyrAwO4PzkgF31GVsfSIzrOoCh9faXKJGTRSDY3gNuNJVPO42Sk30qwZ4B5io9cnUvDaacCnRi9iWnu3AAVAW2-jo4AlkNzbUOcNwK8WzDDqQTxns5WHOAiMEGPfzQ218xeowvZtx_mpatheeD0l2odSwIrEiDblJ6gZ4e1olm6f9ef2LZc1yK33tZflXHAoWJy0ZSH9DfJPwxtw9TFryqP_Vf81TAuRYgaIWfvaoazr2VAziPPB7',
+    image: '/src/assets/images/sea_salt_fudge_brownie_1798010651072.jpg',
     imageAlt: 'Fudge Brownies',
     dishes: [
       {
@@ -393,7 +384,7 @@ export const ALL_EDITORIAL_DISHES: EditorialMenuDish[] = MENU_CHAPTERS.flatMap(
 
 // === OFFERS & COMBOS — BENTO GRID DATA ===
 export const OFFERS_PAGE_LOGO_URL =
-  'https://lh3.googleusercontent.com/aida/ALJJyrCr3vZ8ksMk7W7BUsqRO37fQLEpHCZq6fndBL7nC2dwiye07HLhPa25QASpsXBU5RFBaY6EFoIVq8v2utMiZnZqQ37kOKgktIzKjhD2BM2sYKD_2E5w6amsVCn6Dtw8Ihy_pX82a2oNm0cn5Ols8-y7oUH1vr2ImorEz1h7CCgj5PoJ9-3KdP7rcwGIglgiAP6xzyX1BZKwkrND3wtIGMtKud9ZIr-qSotV0Z1FrNp0-KjeBU6KfAnKE6A';
+  '/assets/aistudio/Crave_Club_Culinary_Logo_3ff8bc61.png';
 
 export const OFFERS_PAGE_HERO_IMAGE =
   '/src/assets/images/offers_combo_hero_1797907623263.jpg';
@@ -430,8 +421,7 @@ export const OFFERS_COMBOS: OffersComboItem[] = [
     price: 959,
     description:
       '2 Double Smash Burgers, 1 Cheddar Bomb Loaded Fries, 2 Cold Beverages, and 2 Salted Fudge Brownies.',
-    image:
-      'https://lh3.googleusercontent.com/aida/ALJJyrBEm2AP4LiEUWjuC1V2EKjpQsuxhl9EU1l3ePcZ7ib0fYy0vSczKYyXC1nPfg_A-ZlkoPN9DmrOqnOa1fLGOhx099Yj6lyU--MVkaBCwDBFpFT0XvxXTel_1GRKcg7B4PJmrEoB2L9ZUTNcDO2Xd8lPrDcpIjbaOg5kQ8E276gosn6B83XrOwU97_GHh2_2JlcCxUdg3pa3dX2nqcKlmNX1aAInKkNjrF9zsDnQ_Bdrh13d0uE',
+    image: '/src/assets/images/double-smash-burger.webp',
     imageAlt: 'The Crave Box for Two',
   },
   {
@@ -444,8 +434,7 @@ export const OFFERS_COMBOS: OffersComboItem[] = [
     price: 1499,
     description:
       '1 Firehouse Pepperoni Pie, 1 Truffle Penne Alfredo, 1 Baked Lasagna, 4 Garlic Breads, and 2 Tiramisus.',
-    image:
-      'https://lh3.googleusercontent.com/aida/ALJJyrCHGPtWgLIWegIH5EvzmeFXOi35jkvZ1wYmui_cyksz2M3LgEBsatLamcvQBWhkXfTFiudqtojrVrmOGqLyETC7Jb58yZFsE3RThfpokiKJcUymLqXUbt7st2NV0m925oGTrOGhf2u5vsPV0Gd0KXa11iULpBtdqTyqpYylk7WKRT4dS6cxRfj9uDrB0heYKs33suSsJkDKlP1FYD5L9N5u7mtWTbU4WypdeqE752vuw0jvho1q',
+    image: '/src/assets/images/freshly-baked-pepperoni-pizza.webp',
     imageAlt: 'Italian Comfort Night',
   },
   {
@@ -458,8 +447,7 @@ export const OFFERS_COMBOS: OffersComboItem[] = [
     price: 569,
     description:
       '1 Crispy Chicken Club Melt, 1 Half Loaded Fries, and 1 Chilled Cold Brew or Blood Orange Fizz.',
-    image:
-      'https://lh3.googleusercontent.com/aida/ALJJyrCtrgNEJp1bsB_R3ehZ8C_qmc9HsSO6crkQcV-OZI1kDq9jI422vS_yBosSzmEYniiV83NYcB51WeJHgyhNgCLchy6Ca5MlE8MyDCB3DD1hf2M7pPSZKOGCLlV1Xi_ghhQGBGqNEyMbrMKkP2hno6FKO6---UQP7AX9gbFu1uL7tLfbCjla5KcaHv1ICRdWfoJTw-2WTmALEd2xZAAhXkD5OrudTMtF5u9euIrqfGBYeKt0YQhPGg6M',
+    image: '/src/assets/images/crispy_chicken_club_melt_1798010647157.jpg',
     imageAlt: 'Midday Melt and Sip',
   },
   {
@@ -472,8 +460,7 @@ export const OFFERS_COMBOS: OffersComboItem[] = [
     price: 999,
     description:
       '1 Truffle Garlic Penne Alfredo, 1 Spicy Vodka Rigatoni, and 1 Roasted Garlic Cheese Loaf to share.',
-    image:
-      'https://lh3.googleusercontent.com/aida/ALJJyrC1n2LBbX1DdWb99clNw1z6ZDjKN7FCTQGaVh7yox2rF7DgVo8eIynphf3VxMZYKngB5jeielIsy97qCIwUvsKp5_VAAL8v1lZTbExMFS43b22-MlS6AYpD2EIZmYUHjpW5trk0ZZklWFv1oI0OTPY7sIFxiy98c0DgjF2PqChIfDKQb5GuZcvdwJwK7e2l2s3-qRG8IKABEQuz-ZLd8az4yZNmanHewNH0vYjMLQ2mm-JlPApIaawojb8-',
+    image: '/src/assets/images/creamy-garlic-penne-alfredo.webp',
     imageAlt: 'Pasta and Garlic Bread Duo',
   },
   {
@@ -484,8 +471,7 @@ export const OFFERS_COMBOS: OffersComboItem[] = [
     price: 639,
     description:
       '2 Espresso Mascarpone Tiramisus, 2 Salted Fudge Walnut Brownies, and 2 Vanilla Bean Cold Brews.',
-    image:
-      'https://lh3.googleusercontent.com/aida/ALJJyrB4Jd-iHFPUgfgD3A7PDxCBMS7Ag7EJAo_U47pUO0iqf9lQ8stGbfoGq221a3Us6pBTDm_RoYW_mjelWq1J1JS3UuBugXEuHw-69XcekHRAzBguWD5zY1MHMBFBsGN1uQZMqSJs7a1L6GzxaAnIfUCcn6zAK84q-6bZMc_Z89IgxAKs4Nn3O54E0ULlVpGKxq0vs1TMzVhjOtw-fFyhCNtL8LALlBcrgtbuG4vS1Zo4ZNcUbYDN',
+    image: '/src/assets/images/espresso-mascarpone-tiramisu.webp',
     imageAlt: 'Sweet Finale Dessert Box',
   },
   {
@@ -498,8 +484,7 @@ export const OFFERS_COMBOS: OffersComboItem[] = [
     price: 2999,
     description:
       '4 Smash Burgers, 2 Stone-Baked Pizzas, 2 Large Loaded Fries, 8 Garlic Breads, and 6 Assorted Desserts—packed hot for team lunches and house parties.',
-    image:
-      'https://lh3.googleusercontent.com/aida/ALJJyrDEKunQ84fOuSjQv5iqyJzabSvbBEuAY-NQ1rtQ3TCb0RFctDA7yb303Rqjd0eP4C7sK6y6Af82pMLUQHrsIOfhmssR8CZxps3N6sL82lsrbPvgldtJQqazhdbGk00ThrINfU7tugSIa7P6sIosv4_8wFy5rG8E-fisV1DegacMLPtz0dI6nWIv2BDxoLdxZ8vFsen3Io-dzLNgJCbTuBtpS1dZr8tP_qzKZu84WtZBMZP25ayeJRKKceFG',
+    image: '/src/assets/images/crave-club-hero-feast.webp',
     imageAlt: 'Office and Party Spread',
   },
 ];
@@ -512,11 +497,9 @@ export const WEEKEND_DROP_OFFER: OffersComboItem = {
   price: 699,
   description:
     'Order Peri-Peri Smash Fries, two Biscoff Swirl Blondie Brownies, and two Sparkling Blood Orange Fizzes for ₹699—baked and fried fresh to order.',
-  image:
-    'https://lh3.googleusercontent.com/aida/ALJJyrBMhe6IX4OuoaaOCECn1sxtx0W8oNsv4o77hkFPaT-6sdVP7UWUoyGqJX___JjjFx-bXexnC7Sq30zkP-gnlUum-_1zolzNn2Ozbyq85G0DeHolT2zTNXDfLU_ZiCaXy4JT-A26uK4AQ86yrF5maeqwc1xm03kJtQr8avaxK9BV6QtEX1s5-4cwWcSsyTSVQ9LLZVXa4yq4lAMtO8vxnkuCmcV8kSZBIEHHSgBBGc_1U7B3FA',
+  image: '/src/assets/images/loaded-cheddar-fries.webp',
   imageAlt: 'Peri-Peri Smash Fries',
-  secondaryImage:
-    'https://lh3.googleusercontent.com/aida/ALJJyrB4Jd-iHFPUgfgD3A7PDxCBMS7Ag7EJAo_U47pUO0iqf9lQ8stGbfoGq221a3Us6pBTDm_RoYW_mjelWq1J1JS3UuBugXEuHw-69XcekHRAzBguWD5zY1MHMBFBsGN1uQZMqSJs7a1L6GzxaAnIfUCcn6zAK84q-6bZMc_Z89IgxAKs4Nn3O54E0ULlVpGKxq0vs1TMzVhjOtw-fFyhCNtL8LALlBcrgtbuG4vS1Zo4ZNcUbYDN',
+  secondaryImage: '/src/assets/images/sea_salt_fudge_brownie_1798010651072.jpg',
   secondaryImageAlt: 'Biscoff Swirl Blondie Brownies',
 };
 
@@ -543,8 +526,7 @@ export const BLOG_COVER_STORY = {
   author: 'Chef Aarav Mehta',
   datePublished: '2026-12-18',
   publishedLabel: 'Dec 18, 2026',
-  image:
-    'https://lh3.googleusercontent.com/aida/ALJJyrCqAER1RgRFqR6ry0hn76bfifDKtguCLhael1LBNdegQrOh3eeyfvNWsEoW3nI0GL6Si8g6mu4VaywmGoRR69RnWDwG5lHuY-xhOGUyLlRqti8bsU_QmOIxUJXbfaMfpaa9wwMckuH0d9l4Mh3lsDKhoDqNLrK4ODnas-Q-7IWrw_CItYrdp7DL5oHxGyzP_etQNDXGprynHRPVG_qYUNPnLyMhwaF3qdLVB_hmN_6vNncXPfQ',
+  image: '/src/assets/images/double-smash-burger.webp',
   imageAlt: 'Double smash burger with crisp lace edges seared fresh at The Crave Club',
 };
 
@@ -558,8 +540,7 @@ export const BLOG_DISPATCHES: BlogDispatchCard[] = [
     excerpt:
       'Steam vents, double-fry timing, and why cheddar sauce rides in its own insulated cup when needed.',
     author: 'Rohan Deshmukh',
-    image:
-      'https://lh3.googleusercontent.com/aida/ALJJyrCGU1k-PfgRxt0eMjcONfoxSkngjX1cNECMRwV3I-obLcir0NI60MLXKZKjAkvfHIp_XXfOkLHypGYxQcDFvvzhAuOSmNURrU8G8vkTStyNHSEZdDbqb2sbmn-MkipWzPPTVc2W_h3LORaxf_rYdWTBJWx_WkFgDfR3DG50h0gWvNFShSD34KUYxcxuwWyYQsbeldpROHtVdXI9sjmvvGMltpnm9xLCVsgHNkFB9VaKoZbG_VKx6be3',
+    image: '/src/assets/images/loaded-cheddar-fries.webp',
     imageAlt: 'Insulated packaging for crispy loaded fries',
     targetPage: 'offers',
   },
@@ -572,8 +553,7 @@ export const BLOG_DISPATCHES: BlogDispatchCard[] = [
     excerpt:
       'How dark-roast espresso balances mascarpone richness for the ultimate late-night sweet finish.',
     author: 'Nadia Kapoor',
-    image:
-      'https://lh3.googleusercontent.com/aida/ALJJyrAcFrk54rSS6RndRlrH1EUW6gjACIUSsJ55WfeEzBhgLc9sSJD8gg-YpLlHB-y1TC0QejflYO9ppUuc7-X2MVqC-Mi7pPoAC9GLwleSzt_3_OMVubsz9CzLxDczZ-mNmfIv-PtHVN8LhadBqPPgIgvCD7cVE7_scSt8KUGWDxOzTYbrxuqfinB8xBC747SVOU8Krw-g_cXl_lVX61IGUzg9I6oS4H_YSfJAj9z8VU26UW6o6-Sp5NvD',
+    image: '/src/assets/images/espresso-mascarpone-tiramisu.webp',
     imageAlt: 'Cold brew espresso pairing with house tiramisu',
     targetPage: 'menu',
   },
@@ -586,8 +566,7 @@ export const BLOG_DISPATCHES: BlogDispatchCard[] = [
     excerpt:
       'Why patience in the walk-in cooler creates airy, blistered edges that stay crisp from oven to table.',
     author: 'Chef Aarav Mehta',
-    image:
-      'https://lh3.googleusercontent.com/aida/ALJJyrDxXrnhNiFp2UQPKr5ZrAocgpmkItansJKS944kfRo0r2OcMOHFpJFLyzxjNDTU1o6siOP7AImCSZJ2qOAV4s7kof2VB_FEJeOpNor23-LU-cVvgMMo6fk0gyvcZabGraed3HkcIqHZkYeqmDWUY-mTVF5d96UhJKseLJe7zR07OE5AgJ4oQsS1Za1w-NchmAOgS7eDDVDFMgGCA8z5gpzSCYAsSjCR-vSwJpqYBi14pn3Btb52KyQs-kuV',
+    image: '/src/assets/images/freshly-baked-pepperoni-pizza.webp',
     imageAlt: 'Fresh ingredients for 48-hour cold fermented pizza dough',
     targetPage: 'menu',
   },

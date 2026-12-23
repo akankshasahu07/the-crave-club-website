@@ -35,7 +35,7 @@ interface DeliveryZone {
 }
 
 const CONTACT_LOGO_URL =
-  'https://lh3.googleusercontent.com/aida/ALJJyrBlBgWs76UfVQGkPojku5Dc-MMzH9kb0gLMdtqhyfXvBsk0D0iMO1yRU67evEVu4VsboQFxM2Jh5FDYz_QDiODQDukLNv0wS73x4fabbcjDGi6iK6gZD38srFaC-Bs8LOlL-aikuGb54OOKw1G894PTowd5yCBIlwAhvCUPcg7E-4pKgy5W4uBVGRTvJJyqlVQpnxfe5A8Ehd1chVgZZp6riF2UX3EgDYZEbeH3YspJbcGxbWXpvwYl7Vs';
+  '/assets/aistudio/Crave_Club_Culinary_Logo_3ff8bc61.png';
 
 const KITCHEN_ADDRESS =
   'Bay 22, Kamala Mills Compound, Senapati Bapat Marg, Lower Parel, Mumbai, Maharashtra 400013';

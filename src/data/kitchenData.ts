@@ -59,10 +59,9 @@ export interface BlogArticle {
 }
 
 export const BRAND_LOGO_URL =
-  'https://lh3.googleusercontent.com/aida/ALJJyrCr3vZ8ksMk7W7BUsqRO37fQLEpHCZq6fndBL7nC2dwiye07HLhPa25QASpsXBU5RFBaY6EFoIVq8v2utMiZnZqQ37kOKgktIzKjhD2BM2sYKD_2E5w6amsVCn6Dtw8Ihy_pX82a2oNm0cn5Ols8-y7oUH1vr2ImorEz1h7CCgj5PoJ9-3KdP7rcwGIglgiAP6xzyX1BZKwkrND3wtIGMtKud9ZIr-qSotV0Z1FrNp0-KjeBU6KfAnKE6A';
+  '/assets/aistudio/Crave_Club_Culinary_Logo_3ff8bc61.png';
 
-export const HERO_IMAGE =
-  'https://lh3.googleusercontent.com/aida/ALJJyrCFeSfNfTV5sYSCq0UN5VgEXlt2YMMZ7hBWaR2RZxLPtBhitfcOSqDWDL6qQmI_8d3IyHbZ4r0xJ88y1rluzPtX1FVOZhOQE8fDA80S8_ETxHsGRNNVHinSfiUk5XpGi6FkZ6h_tEK4IhPlZqE3Sqjd51D-k1cB0XljQu6Q__yWTQJxmCO2k1V2k4TSwCXMEdMRgxMKLUzvHOFmq5vOv6xc69buCAY2BYeRJBxHZmlxJc4L23La59RcrD-s';
+export const HERO_IMAGE = '/src/assets/images/crave-club-hero-feast.webp';
 
 export const HERO_FALLBACK_IMAGE = '/src/assets/images/crave-club-hero-feast.webp';
 
@@ -91,8 +90,7 @@ export const MENU_DISHES: MenuDish[] = [
       'Two seared beef patties, aged cheddar, crisp pickles, and smoky club sauce on toasted brioche.',
     note: 'Bestseller',
     noteTone: 'gold',
-    image:
-      'https://lh3.googleusercontent.com/aida/ALJJyrB-hwow56MdETnnVKJBNacXs97hFJZrbF1FePST7TdInmqkb5Nn9yzytd2pacf0qBg8Cvd9MzP4AxFnMRSUiBRtfuuej5soL7XguTJgaJ2_beycN67V2O9LfbiA2QfUjp16br5kOJ3xJRR1IpKgvhMmLnqDosrpm83-WiHX0msLB0sahmTwWK1HseMrQ2l5hWWqVvTaRcAbKN9Ms2hdZudo5ZYrjIWnG0dvZfdfuWbDpHlnzPI',
+    image: '/src/assets/images/double-smash-burger.webp',
     fallbackImage: '/src/assets/images/double-smash-burger.webp',
     imageAlt: 'Double Smash Classic burger with melted cheddar',
     featuredOnDefault: true,
@@ -107,8 +105,7 @@ export const MENU_DISHES: MenuDish[] = [
       '48-hour fermented dough, crushed San Marzano tomatoes, crispy cup pepperoni, and hot honey drizzle.',
     note: 'Spicy',
     noteTone: 'red',
-    image:
-      'https://lh3.googleusercontent.com/aida/ALJJyrBe-4jSIl43vDgUXL2YBSXZ229fXZMdLj0tRGHgveaskn5n13MDLWNjK7dTZa8ZQS2tZ5Obo-LnndZrpAVH-eVGPDKZuVTiPTRhWJzRUrxhcP51CwgOT__1C4W3b78KQijAfeXrHqnxFjElmDf6TAKmpaFS-hOta1ugI532N4_jLSefO1jzicy-7PGUr2HS-yQ_o_4uGwiyIhmSU6xo_d-JQAPEUsAcNySJaSF_ZJzgJPYg',
+    image: '/src/assets/images/freshly-baked-pepperoni-pizza.webp',
     fallbackImage: '/src/assets/images/freshly-baked-pepperoni-pizza.webp',
     imageAlt: 'Stone-baked pepperoni pizza with basil',
     featuredOnDefault: true,
@@ -123,8 +120,7 @@ export const MENU_DISHES: MenuDish[] = [
       'Double-fried skin-on shoestring fries smothered in warm aged cheddar sauce, scallions, and chipotle mayo.',
     note: 'Crowd Pick',
     noteTone: 'gold',
-    image:
-      'https://lh3.googleusercontent.com/aida/ALJJyrBap7N0YoQoQAJ2ETKZpv7L_5DnfMA0T4UFiSptTl76Ne7eawtxAHnerKVt4OMn1YQEQ2qjwicMOQMs-h_TT36sRKqOhOlnxmKBfVCy043JEzfgHcsgIFFwwAHx_6gK6TF0tVkilRTmTCyqfrOLnkZvT6WNx2SzUCwciTdgFBgSPWLjrMBrrTaU6Y_0hIVi93-r1vxvP-uWljEk7S6POwtpf4FTNs8cl_hKsEkc3vGeBVqRlw',
+    image: '/src/assets/images/loaded-cheddar-fries.webp',
     fallbackImage: '/src/assets/images/loaded-cheddar-fries.webp',
     imageAlt: 'Crispy golden loaded fries with cheese sauce',
     featuredOnDefault: true,
@@ -139,8 +135,7 @@ export const MENU_DISHES: MenuDish[] = [
       'Al dente bronze-die penne tossed in roasted garlic cream, aged parmigiano, and cracked black pepper.',
     note: 'Vegetarian',
     noteTone: 'muted',
-    image:
-      'https://lh3.googleusercontent.com/aida/ALJJyrA6ovivQemYHtefsxYud0amtH_mTFCQZkKYutEnYCTpMsH-09xhF_WZpKR4ZIaz8xfLTtUOhg2LWEDopN7nA-XQJE2Quh7HPgphdatmbAS-pdNoVozxcOTnnp-iRmjjfLbvZLs7_59haDBCmdDey--94rgsSc3OJsKVLRKPbJB_79-ialAimcUbEDz0w-fV7wbWkDypjAL-8dfJE-I2cmx_j_pPysk0yrVbB_rD_LBtgD8CGg',
+    image: '/src/assets/images/creamy-garlic-penne-alfredo.webp',
     fallbackImage: '/src/assets/images/creamy-garlic-penne-alfredo.webp',
     imageAlt: 'Creamy penne alfredo pasta with parmesan',
     featuredOnDefault: true,
@@ -155,8 +150,7 @@ export const MENU_DISHES: MenuDish[] = [
       'Espresso-soaked savoiardi layered with whipped mascarpone cream and Dutch-process cocoa.',
     note: "Chef's Pick",
     noteTone: 'gold',
-    image:
-      'https://lh3.googleusercontent.com/aida/ALJJyrCJCn97ndeY8TTTqXc8QVhMh0gxONbkmUDCSZJL_u_RXAi4GS3oEWAl6KtyrKgNWsN2DUddULtPd6WlqKfJgQ134GHY8mWygLnAI2uFw2wtykjoe3hSYzZubD5Xw5p85kWDZIQsQ59e6kpzXiOg_0zj5euso3azVc7gaFKWCaKx7nEv1CqIYsjWjXEALZtfbBxYu1SVnvUuo06i_ud34rLMTSI1K9FZgLnrhwOBWTs5E7qaMOBKDA',
+    image: '/src/assets/images/espresso-mascarpone-tiramisu.webp',
     fallbackImage: '/src/assets/images/espresso-mascarpone-tiramisu.webp',
     imageAlt: 'Layered tiramisu dusted with cocoa beside chocolate brownie',
     featuredOnDefault: true,
@@ -171,9 +165,9 @@ export const MENU_DISHES: MenuDish[] = [
       'Buttermilk-fried chicken breast, smoked turkey bacon, provolone, and herb aioli on toasted sourdough.',
     note: 'Pairs with Garlic Bread',
     noteTone: 'muted',
-    image:
-      'https://lh3.googleusercontent.com/aida/ALJJyrA8MBzSd9c4Tlz1d-H60kDNgpcRnx2e8VUgwyofVKqmBVYXMb8kkgjSTYMVewcC2zd2EA8AtCSRONwpIQoW-zxTGLSLxDI3SY4g5Y7KCq69S9nUFVHIcmXyueeDMMqDqAOwOkSi4U-QR_JmPzpGwoYUXWaTAO8XULf5KTR2wfmVqV24p0uwTw21ufl2s_KsxKhHW6dDZJ2uS9gYuW81LckWtBICxdSLI7sniKfJ81ldA7uxUf8Kjg',
-    imageAlt: 'Crispy Chicken Club Melt sandwich',
+    image: '/src/assets/images/crispy_chicken_club_melt_1798010647157.jpg',
+    fallbackImage: '/src/assets/images/crispy_chicken_club_melt_1798010647157.jpg',
+    imageAlt: 'Crispy Chicken Club Melt sandwich on toasted sourdough',
     illustration: 'sandwich',
     featuredOnDefault: true,
   },
@@ -187,6 +181,8 @@ export const MENU_DISHES: MenuDish[] = [
       'Warm hearth-baked loaf brushed with confit garlic herb butter, charred mozzarella, and flaky sea salt.',
     note: 'Vegetarian',
     noteTone: 'muted',
+    image: '/src/assets/images/roasted_garlic_bread_1798010649071.jpg',
+    imageAlt: 'Warm roasted garlic pull-apart cheese bread in cast iron skillet',
     illustration: 'garlic-bread',
   },
   {
@@ -199,6 +195,8 @@ export const MENU_DISHES: MenuDish[] = [
       'Fresh pasta sheets layered with slow-simmered ragu, whipped ricotta, nutmeg bechamel, and blistered mozzarella.',
     note: 'House Specialty',
     noteTone: 'gold',
+    image: '/src/assets/images/seven_layer_lasagna_1798010649709.jpg',
+    imageAlt: 'Seven-layer baked lasagna with blistered mozzarella and fresh basil',
     illustration: 'lasagna',
   },
   {
@@ -211,6 +209,8 @@ export const MENU_DISHES: MenuDish[] = [
       '18-hour steeped dark-roast cold brew served over clear ice with optional sweet cream or blood orange spritz.',
     note: 'Chilled to Order',
     noteTone: 'muted',
+    image: '/src/assets/images/craft_cold_brew_drinks_1798010650243.jpg',
+    imageAlt: 'Iced cold brew coffee and sparkling blood orange citrus fizz',
     illustration: 'beverage',
   },
   {
@@ -223,6 +223,8 @@ export const MENU_DISHES: MenuDish[] = [
       'Dense 70% dark chocolate center with crackled meringue-like top, finished with flaky Maldon sea salt.',
     note: 'Freshly Baked',
     noteTone: 'gold',
+    image: '/src/assets/images/sea_salt_fudge_brownie_1798010651072.jpg',
+    imageAlt: 'Dark chocolate sea-salt fudge brownies on ceramic plate',
     illustration: 'brownie',
   },
 ];

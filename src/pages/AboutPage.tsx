@@ -12,19 +12,15 @@ interface AboutPageProps {
 }
 
 const ABOUT_LOGO_URL =
-  'https://lh3.googleusercontent.com/aida/ALJJyrCr3vZ8ksMk7W7BUsqRO37fQLEpHCZq6fndBL7nC2dwiye07HLhPa25QASpsXBU5RFBaY6EFoIVq8v2utMiZnZqQ37kOKgktIzKjhD2BM2sYKD_2E5w6amsVCn6Dtw8Ihy_pX82a2oNm0cn5Ols8-y7oUH1vr2ImorEz1h7CCgj5PoJ9-3KdP7rcwGIglgiAP6xzyX1BZKwkrND3wtIGMtKud9ZIr-qSotV0Z1FrNp0-KjeBU6KfAnKE6A';
+  '/assets/aistudio/Crave_Club_Culinary_Logo_3ff8bc61.png';
 
-const ABOUT_HERO_IMAGE =
-  'https://lh3.googleusercontent.com/aida/ALJJyrA9s5Iyvjj8nz0HlKY4I6UxbDf-LcqlcsXyVc6V7Q0OO9Dd8pyphKKbttXFqVKIGOpEdrCE4mPvQ9JWlxtWqiLPM34gl-JjzAws7qfTXaMzPEmTer_Bdw8GFAUAPkvbezVWawxGbnBXa707Zrl-11fBhRTWTsrMiA7MXmYcZjb6lzRuHHMbEVHX8WmG7lvlAdpYSy06yj1_r3VxxoFa2hX5iGpy7JXwR9pHzEfnsEHQFF5mtQ';
+const ABOUT_HERO_IMAGE = '/src/assets/images/about_kitchen_hero_1798010651209.jpg';
 
-const CHAPTER_1_IMAGE =
-  'https://lh3.googleusercontent.com/aida/ALJJyrDxXrnhNiFp2UQPKr5ZrAocgpmkItansJKS944kfRo0r2OcMOHFpJFLyzxjNDTU1o6siOP7AImCSZJ2qOAV4s7kof2VB_FEJeOpNor23-LU-cVvgMMo6fk0gyvcZabGraed3HkcIqHZkYeqmDWUY-mTVF5d96UhJKseLJe7zR07OE5AgJ4oQsS1Za1w-NchmAOgS7eDDVDFMgGCA8z5gpzSCYAsSjCR-vSwJpqYBi14pn3Btb52KyQs-kuV';
+const CHAPTER_1_IMAGE = '/src/assets/images/crave-club-hero-feast.webp';
 
-const CHAPTER_2_PIZZA_IMAGE =
-  'https://lh3.googleusercontent.com/aida/ALJJyrBJPQ4cTSTTQDllnmDPcC1HdXCLb3p7GhA1_cINlT3ELooD0dQrTkn0UxUMl0OpUljR4SB23BTfrL0lx4zbMRkiWSfy8Mn22LCjAGtmuV10EgXAdMbcSywDICKR8_QYj-D12i4AXUDPpRSdiVj0S7y0iXTlDjLixwD_RL8saZxqACWRNXmWTEPt_0Nk9ueCOMUFJIYK_CEHlEg_A6sp8Fv2N24-MnRRyFtOgpIhOad1_hPm';
+const CHAPTER_2_PIZZA_IMAGE = '/src/assets/images/freshly-baked-pepperoni-pizza.webp';
 
-const CHAPTER_2_TIRAMISU_IMAGE =
-  'https://lh3.googleusercontent.com/aida/ALJJyrC25BFnnOCZB1m5b4JkS1e-bUvJ6lqCIR9eH9imtcGV_giKaWR8fNyu7BzRHwQU0jCz3JU6QRjSe2GEUzVtTmqEKxo36qR1_k6vOegGN7GS0DSBKJsOgIkxVWRcD5PCYVzvqMnAMOsIInu2oYXcOXz5u2a68r6mQdANKic6So0HD_FoDx9EAAINJRwaBrxu0WVKhWU72-ii5VCWQ_dT2ZGOAIyZbjVyD_ylyxTt-7X2x6GKxO-mBA';
+const CHAPTER_2_TIRAMISU_IMAGE = '/src/assets/images/espresso-mascarpone-tiramisu.webp';
 
 const TEAM_LEADS = [
   {

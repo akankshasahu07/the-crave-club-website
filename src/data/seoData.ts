@@ -485,7 +485,7 @@ export function buildJsonLdForRoute(
     name: BUSINESS_INFO.name,
     alternateName: BUSINESS_INFO.alternateName,
     url: `${origin}/`,
-    logo: BRAND_LOGO_URL,
+    logo: `${origin}${BRAND_LOGO_URL}`,
     image: HERO_IMAGE,
     description: BUSINESS_INFO.description,
     servesCuisine: BUSINESS_INFO.servesCuisine,
@@ -669,7 +669,7 @@ export function buildJsonLdForRoute(
           '@id': restaurantId,
           name: BUSINESS_INFO.name,
           url: `${origin}/`,
-          logo: BRAND_LOGO_URL,
+          logo: `${origin}${BRAND_LOGO_URL}`,
           foundingDate: BUSINESS_INFO.foundingDate,
           address: postalAddress,
           employee: [
@@ -723,7 +723,7 @@ export function buildJsonLdForRoute(
             name: BUSINESS_INFO.name,
             logo: {
               '@type': 'ImageObject',
-              url: BRAND_LOGO_URL,
+              url: `${origin}${BRAND_LOGO_URL}`,
             },
           },
           blogPost: [
